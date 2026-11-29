@@ -28,7 +28,7 @@ try {
   setHealth("maharashtra_rtdas", "Maharashtra WRD River & Dam RTDAS", current ? "healthy" : "stale", checkedAt, current ? null : "RTDAS responded, but all configured readings are older than the freshness limit.");
   log("Maharashtra RTDAS river collection completed.", { items: rtdasItems.length, current });
 } catch (error) {
-  rtdasItems = (previous.items || []).filter(item => item.source === "Maharashtra WRD RTDAS");
+  rtdasItems = markPreservedStale((previous.items || []).filter(item => item.source === "Maharashtra WRD RTDAS"));
   errors.push(`RTDAS: ${error.message}`);
   setHealth("maharashtra_rtdas", "Maharashtra WRD River & Dam RTDAS", rtdasItems.length ? "stale" : "unavailable", previous.lastSuccessfulAt || null, error.message);
   log("Maharashtra RTDAS collection failed; preserving last successful data.", { error: error.message });
@@ -44,7 +44,7 @@ try {
   setHealth("maharashtra_pravah", "Maharashtra WRD Pravah Daily Storage", current ? "healthy" : "stale", checkedAt, current ? null : `Latest official daily report is dated ${parsed.reportDay}.`);
   log("Maharashtra Pravah daily storage collection completed.", { items: pravahItems.length, current, reportDay: parsed.reportDay });
 } catch (error) {
-  pravahItems = (previous.items || []).filter(item => item.source === "Maharashtra WRD Pravah Daily Report");
+  pravahItems = markPreservedStale((previous.items || []).filter(item => item.source === "Maharashtra WRD Pravah Daily Report"));
   errors.push(`Pravah: ${error.message}`);
   setHealth("maharashtra_pravah", "Maharashtra WRD Pravah Daily Storage", pravahItems.length ? "stale" : "unavailable", previous.lastSuccessfulAt || null, error.message);
   log("Maharashtra Pravah collection failed; preserving last successful data.", { error: error.message });
@@ -78,6 +78,10 @@ function mergeOfficialItems(rtdas = [], pravah = []) {
   const merged = rtdas.filter(item => item.kind !== "reservoir" || item.freshness === "current" || !currentPravah.has(item.dam));
   const currentRtdasDams = new Set(rtdas.filter(item => item.kind === "reservoir" && item.freshness === "current").map(item => item.dam));
   return [...merged, ...pravah.filter(item => !currentRtdasDams.has(item.dam))];
+}
+
+function markPreservedStale(items) {
+  return items.map(item => ({ ...item, freshness: "stale" }));
 }
 
 function setHealth(id, name, status, lastSuccessfulAt, error) {

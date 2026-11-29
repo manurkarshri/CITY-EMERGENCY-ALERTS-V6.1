@@ -25,7 +25,7 @@ export async function fetchPravahDailyReport(url = SOURCE_URL, options = {}) {
       if (!response.ok) throw new Error(`Pravah daily report request failed with HTTP ${response.status}`);
       return new Uint8Array(await response.arrayBuffer());
     } catch (error) {
-      if (options.fetchImpl || !["UNABLE_TO_VERIFY_LEAF_SIGNATURE", "SELF_SIGNED_CERT_IN_CHAIN"].includes(error?.cause?.code)) throw error;
+      if (options.fetchImpl || error?.message?.includes("HTTP")) throw error;
       return fetchWithSystemCurl(url, options.timeoutMs || 45000);
     }
   } finally {

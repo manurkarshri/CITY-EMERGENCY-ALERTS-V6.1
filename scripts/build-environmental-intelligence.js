@@ -23,7 +23,7 @@ const environmentalImpact = buildEnvironmentalImpact({ weatherIntelligence, rive
 const story = buildEmergencyStory({ weatherIntelligence, riverIntelligence, environmentalImpact, activeEvents });
 const generatedAt = new Date().toISOString();
 const riverSource = {
-  status: river.status || (river.items?.length ? "current" : "unavailable"),
+  status: river.error ? (river.items?.length ? "stale" : "unavailable") : river.status || (river.items?.length ? "current" : "unavailable"),
   sourceCheckedAt: river.sourceCheckedAt || null,
   lastSuccessfulAt: river.lastSuccessfulAt || null,
   error: river.error || (!river.items?.length ? "No live river or dam collector is connected." : null)

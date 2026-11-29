@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.1.0",
-  "generatedAt": "2026-11-29T09:59:25.289Z",
+  "generatedAt": "2026-11-29T10:11:16.467Z",
   "status": "current",
   "releaseMode": "production-user-testing",
   "policy": {
@@ -11,97 +11,6 @@
   },
   "sourceHealth": {
     "collected": [
-      {
-        "id": "open_meteo",
-        "name": "Open-Meteo",
-        "type": "weather",
-        "status": "healthy",
-        "sourceCheckedAt": "2026-11-29T09:59:08.644Z",
-        "lastSuccessfulAt": "2026-11-29T09:59:08.644Z",
-        "error": null
-      },
-      {
-        "id": "maharashtra_rtdas",
-        "name": "Maharashtra WRD River & Dam RTDAS",
-        "type": "river",
-        "status": "stale",
-        "sourceCheckedAt": "2026-11-29T09:59:13.501Z",
-        "lastSuccessfulAt": "2026-11-29T09:59:13.501Z",
-        "error": "RTDAS responded, but all configured readings are older than the freshness limit."
-      },
-      {
-        "id": "maharashtra_pravah",
-        "name": "Maharashtra WRD Pravah Daily Storage",
-        "type": "river",
-        "status": "stale",
-        "sourceCheckedAt": "2026-11-29T09:59:13.501Z",
-        "lastSuccessfulAt": "2026-11-29T01:55:03.954Z",
-        "error": "fetch failed"
-      },
-      {
-        "id": "event_feeds",
-        "name": "Alert and incident sources",
-        "type": "events",
-        "status": "healthy",
-        "sourceCheckedAt": "2026-11-29T09:59:09.946Z",
-        "lastSuccessfulAt": "2026-11-29T09:59:09.946Z",
-        "error": null
-      },
-      {
-        "id": "imd_nowcast",
-        "name": "IMD Pune Nowcast",
-        "status": "healthy",
-        "sourceCheckedAt": "2026-11-29T09:59:09.946Z",
-        "lastSuccessfulAt": "2026-11-29T09:59:09.946Z",
-        "error": null,
-        "etag": null,
-        "itemsCollected": 0,
-        "type": "alerts"
-      },
-      {
-        "id": "ndma_sachet",
-        "name": "NDMA SACHET Maharashtra CAP",
-        "status": "healthy",
-        "sourceCheckedAt": "2026-11-29T09:59:09.946Z",
-        "lastSuccessfulAt": "2026-11-29T09:59:09.946Z",
-        "error": null,
-        "etag": "W/\"8902-1795783948839\"",
-        "itemsCollected": 0,
-        "type": "alerts"
-      },
-      {
-        "id": "indian_express_pune",
-        "name": "Indian Express Pune",
-        "status": "healthy",
-        "sourceCheckedAt": "2026-11-29T09:59:09.946Z",
-        "lastSuccessfulAt": "2026-11-29T09:59:09.946Z",
-        "error": null,
-        "etag": null,
-        "itemsCollected": 0,
-        "type": "incidents"
-      },
-      {
-        "id": "hindustan_times_pune",
-        "name": "Hindustan Times Pune",
-        "status": "healthy",
-        "sourceCheckedAt": "2026-11-29T09:59:09.946Z",
-        "lastSuccessfulAt": "2026-11-29T09:59:09.946Z",
-        "error": null,
-        "etag": null,
-        "itemsCollected": 0,
-        "type": "incidents"
-      },
-      {
-        "id": "pune_metro",
-        "name": "Pune Metro Official Updates",
-        "status": "healthy",
-        "sourceCheckedAt": "2026-11-29T09:59:09.946Z",
-        "lastSuccessfulAt": "2026-11-29T09:59:09.946Z",
-        "error": null,
-        "etag": null,
-        "itemsCollected": 0,
-        "type": "incidents"
-      },
       {
         "id": "free_news_api",
         "name": "FreeNewsAPI trusted-media discovery",
@@ -125,14 +34,106 @@
         "type": "incidents"
       },
       {
+        "id": "open_meteo",
+        "name": "Open-Meteo",
+        "type": "weather",
+        "status": "healthy",
+        "sourceCheckedAt": "2026-11-29T10:09:09.351Z",
+        "lastSuccessfulAt": "2026-11-29T10:09:09.351Z",
+        "error": null
+      },
+      {
+        "id": "maharashtra_rtdas",
+        "name": "Maharashtra WRD River & Dam RTDAS",
+        "type": "river",
+        "status": "stale",
+        "sourceCheckedAt": "2026-11-29T10:09:12.193Z",
+        "lastSuccessfulAt": "2026-11-29T10:09:12.193Z",
+        "error": "RTDAS responded, but all configured readings are older than the freshness limit."
+      },
+      {
+        "id": "maharashtra_pravah",
+        "name": "Maharashtra WRD Pravah Daily Storage",
+        "type": "river",
+        "status": "healthy",
+        "sourceCheckedAt": "2026-11-29T10:09:12.193Z",
+        "lastSuccessfulAt": "2026-11-29T10:09:12.193Z",
+        "error": null
+      },
+      {
+        "id": "event_feeds",
+        "name": "Alert and incident sources",
+        "type": "events",
+        "status": "healthy",
+        "sourceCheckedAt": "2026-11-29T10:11:14.120Z",
+        "lastSuccessfulAt": "2026-11-29T10:11:14.120Z",
+        "error": null
+      },
+      {
+        "id": "imd_nowcast",
+        "name": "IMD Pune Nowcast",
+        "status": "healthy",
+        "sourceCheckedAt": "2026-11-29T10:11:14.120Z",
+        "lastSuccessfulAt": "2026-11-29T10:11:14.120Z",
+        "error": null,
+        "etag": null,
+        "itemsCollected": 0,
+        "type": "alerts"
+      },
+      {
+        "id": "ndma_sachet",
+        "name": "NDMA SACHET Maharashtra CAP",
+        "status": "healthy",
+        "sourceCheckedAt": "2026-11-29T10:11:14.120Z",
+        "lastSuccessfulAt": "2026-11-29T10:11:14.120Z",
+        "error": null,
+        "etag": "W/\"8902-1795783948839\"",
+        "itemsCollected": 0,
+        "type": "alerts"
+      },
+      {
+        "id": "indian_express_pune",
+        "name": "Indian Express Pune",
+        "status": "healthy",
+        "sourceCheckedAt": "2026-11-29T10:11:14.120Z",
+        "lastSuccessfulAt": "2026-11-29T10:11:14.120Z",
+        "error": null,
+        "etag": null,
+        "itemsCollected": 0,
+        "type": "incidents"
+      },
+      {
+        "id": "hindustan_times_pune",
+        "name": "Hindustan Times Pune",
+        "status": "healthy",
+        "sourceCheckedAt": "2026-11-29T10:11:14.120Z",
+        "lastSuccessfulAt": "2026-11-29T10:11:14.120Z",
+        "error": null,
+        "etag": null,
+        "itemsCollected": 0,
+        "type": "incidents"
+      },
+      {
+        "id": "pune_metro",
+        "name": "Pune Metro Official Updates",
+        "status": "healthy",
+        "sourceCheckedAt": "2026-11-29T10:11:14.120Z",
+        "lastSuccessfulAt": "2026-11-29T10:11:14.120Z",
+        "error": null,
+        "etag": null,
+        "itemsCollected": 0,
+        "type": "incidents"
+      },
+      {
         "id": "google_news_discovery",
         "name": "Google News trusted-media discovery",
         "status": "healthy",
-        "sourceCheckedAt": "2026-11-29T09:59:09.946Z",
-        "lastSuccessfulAt": "2026-11-29T09:59:09.946Z",
+        "sourceCheckedAt": "2026-11-29T10:11:14.120Z",
+        "lastSuccessfulAt": "2026-11-29T10:11:14.120Z",
         "error": null,
-        "itemsCollected": 2,
-        "itemsQualified": 2,
+        "itemsCollected": 0,
+        "itemsQualified": 0,
+        "itemsMaterialized": 0,
         "type": "incidents"
       },
       {
@@ -140,9 +141,9 @@
         "name": "Official River & Dam Intelligence",
         "type": "river",
         "status": "current",
-        "sourceCheckedAt": "2026-11-29T09:59:13.501Z",
-        "lastSuccessfulAt": "2026-11-29T09:59:13.501Z",
-        "error": "Pravah: fetch failed"
+        "sourceCheckedAt": "2026-11-29T10:09:12.193Z",
+        "lastSuccessfulAt": "2026-11-29T10:09:12.193Z",
+        "error": null
       }
     ],
     "official": [

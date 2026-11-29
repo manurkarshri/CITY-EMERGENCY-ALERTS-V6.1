@@ -1,11 +1,11 @@
 {
   "schemaVersion": "6.1.0",
-  "generatedAt": "2026-11-29T09:59:25.064Z",
+  "generatedAt": "2026-11-29T10:11:16.309Z",
   "status": "current",
   "situation": {
     "snapshot": "No major environmental disruption indicated from current data.",
     "weather": {
-      "generatedAt": "2026-11-29T09:59:25.108Z",
+      "generatedAt": "2026-11-29T10:11:16.359Z",
       "regions": {
         "pune_city": {
           "label": "Pune City",
@@ -13,15 +13,15 @@
           "longitude": 73.86876,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-11-29T09:59:08.644Z",
-          "observedAt": "2026-11-29T15:15:00+05:30",
-          "temp": 30.6,
+          "sourceCheckedAt": "2026-11-29T10:09:09.351Z",
+          "observedAt": "2026-11-29T15:30:00+05:30",
+          "temp": 30.5,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 26.3,
-          "gust": 26.3,
+          "wind": 26.6,
+          "gust": 26.6,
           "humidity": 33,
           "visibility": 14.1,
           "weatherCode": 3,
@@ -40,15 +40,15 @@
           "longitude": 73.76471,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-11-29T09:59:08.644Z",
-          "observedAt": "2026-11-29T15:15:00+05:30",
-          "temp": 31.3,
+          "sourceCheckedAt": "2026-11-29T10:09:09.351Z",
+          "observedAt": "2026-11-29T15:30:00+05:30",
+          "temp": 31.2,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 16.9,
-          "gust": 16.9,
+          "wind": 16.6,
+          "gust": 16.6,
           "humidity": 30,
           "visibility": 14,
           "weatherCode": 3,
@@ -67,15 +67,15 @@
           "longitude": 73.86876,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-11-29T09:59:08.644Z",
-          "observedAt": "2026-11-29T15:15:00+05:30",
-          "temp": 30.6,
+          "sourceCheckedAt": "2026-11-29T10:09:09.351Z",
+          "observedAt": "2026-11-29T15:30:00+05:30",
+          "temp": 30.5,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 26.3,
-          "gust": 26.3,
+          "wind": 26.6,
+          "gust": 26.6,
           "humidity": 33,
           "visibility": 14.1,
           "weatherCode": 3,
@@ -94,15 +94,15 @@
           "longitude": 73.51617,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-11-29T09:59:08.644Z",
-          "observedAt": "2026-11-29T15:15:00+05:30",
+          "sourceCheckedAt": "2026-11-29T10:09:09.351Z",
+          "observedAt": "2026-11-29T15:30:00+05:30",
           "temp": 28.6,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 20.2,
-          "gust": 20.2,
+          "wind": 20.5,
+          "gust": 20.5,
           "humidity": 44,
           "visibility": 10.7,
           "weatherCode": 3,
@@ -121,15 +121,15 @@
           "longitude": 73.451324,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-11-29T09:59:08.644Z",
-          "observedAt": "2026-11-29T15:15:00+05:30",
-          "temp": 28.5,
+          "sourceCheckedAt": "2026-11-29T10:09:09.351Z",
+          "observedAt": "2026-11-29T15:30:00+05:30",
+          "temp": 28.4,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 12.6,
-          "gust": 12.6,
+          "wind": 12.2,
+          "gust": 12.2,
           "humidity": 44,
           "visibility": 12.5,
           "weatherCode": 3,
@@ -146,7 +146,7 @@
     },
     "changes": [],
     "environmentalImpact": {
-      "generatedAt": "2026-11-29T09:59:25.212Z",
+      "generatedAt": "2026-11-29T10:11:16.375Z",
       "riskLevel": "Normal",
       "impacts": [],
       "citizenSummary": "No major environmental disruption indicated from current data.",
@@ -158,121 +158,353 @@
   "journeyContext": {
     "activeRiskEvents": []
   },
-  "expiredEvents": [
-    {
-      "id": "accident-developing-3-students-dead-decade-of-warnings-tragedy-at-pune-bus-stop-sparks-ang",
-      "eventKind": "incident",
-      "sourceId": "times_of_india",
-      "title": "Developing: 3 students dead, decade of warnings: Tragedy at Pune bus stop sparks anger over unsafe road",
-      "summary": "A current trusted-media report relevant to Pune District.",
-      "category": "accident",
-      "severity": "watch",
-      "source": "Times of India",
-      "sourceTrust": "B",
-      "sources": [
-        {
-          "name": "Times of India",
-          "trust": "B",
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPNlZOS3B4ZHFQWWU2QmFWcGNYLWhOeXpvMzV6RGVVSzJ6anZMR1h2b1gySXU4SGladmFxLWlxbm1WM3hkUl9XYUs5czRiQVdOb1h5dzVvMklCeWJZUHN4WmJxWTduRzkwbFpHa3pkclpsclNLN29oWGFELXlWZWN6ZmY3OXVYbjV4RE9FeDNac1YwQVhySEFIN3ZEU0dIRkEtVzA3Uk5HTEVfWXZ3NGtlRUc1OVRSWHRtVUtzbjR0UDBmN2pNTk1MdFE5UFB0S2dLdHJVOTZLRjhhOFlKTVFBOFNYN3RuNmdRbU92V1RGRXZhc3REbDR3Q1BzQXByWVXSAYQCQVVfeXFMTXNyWGZocGEtMXJzdjRyUkxlU1ktaGlIRGpPQ2VvV091ZzduS3YzSHNjektkSnNOd3JURUYtRmpFaDVEMzVVNnlaSGwySElFNWk5b0F3cFd2TFZoNEJkelVQZ2xIaGZrMGJSVXRxNWF5by1kWVhKemxhcGlsd1VnbGh5TW03VDl5MG8xZm4xb0x6b2p3QTRuUFlBQ1B5dk1QTEcyaGktem96RHNjWUtfS3duZFRyUjdEaDlpTkN6OXdnQjdIOVk4VlFyY2dqTEdLLXV3WUxsZ09YQkZTdl9jS2hGNWg5a1kzdmlPbnAwUUlfZHpyRDFwb2M1NVdfQUVERTZBN1E?oc=5",
-          "origin": ""
-        }
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPNlZOS3B4ZHFQWWU2QmFWcGNYLWhOeXpvMzV6RGVVSzJ6anZMR1h2b1gySXU4SGladmFxLWlxbm1WM3hkUl9XYUs5czRiQVdOb1h5dzVvMklCeWJZUHN4WmJxWTduRzkwbFpHa3pkclpsclNLN29oWGFELXlWZWN6ZmY3OXVYbjV4RE9FeDNac1YwQVhySEFIN3ZEU0dIRkEtVzA3Uk5HTEVfWXZ3NGtlRUc1OVRSWHRtVUtzbjR0UDBmN2pNTk1MdFE5UFB0S2dLdHJVOTZLRjhhOFlKTVFBOFNYN3RuNmdRbU92V1RGRXZhc3REbDR3Q1BzQXByWVXSAYQCQVVfeXFMTXNyWGZocGEtMXJzdjRyUkxlU1ktaGlIRGpPQ2VvV091ZzduS3YzSHNjektkSnNOd3JURUYtRmpFaDVEMzVVNnlaSGwySElFNWk5b0F3cFd2TFZoNEJkelVQZ2xIaGZrMGJSVXRxNWF5by1kWVhKemxhcGlsd1VnbGh5TW03VDl5MG8xZm4xb0x6b2p3QTRuUFlBQ1B5dk1QTEcyaGktem96RHNjWUtfS3duZFRyUjdEaDlpTkN6OXdnQjdIOVk4VlFyY2dqTEdLLXV3WUxsZ09YQkZTdl9jS2hGNWg5a1kzdmlPbnAwUUlfZHpyRDFwb2M1NVdfQUVERTZBN1E?oc=5",
-      "talukas": [],
-      "localities": [],
-      "operationalZones": [],
-      "publishedAt": "2026-11-27T01:35:00.000Z",
-      "lastUpdated": "2026-11-27T01:35:00.000Z",
-      "sourceCheckedAt": "2026-11-29T09:59:09.946Z",
-      "lastVerifiedAt": "2026-11-29T09:59:09.946Z",
-      "intelligenceGeneratedAt": "2026-11-29T09:59:25.064Z",
-      "expiresAt": "2026-11-29T01:35:00.000Z",
-      "lifecycle": "expired",
-      "confidence": "Low",
-      "confidenceScore": 35,
-      "impact": "Traffic delays are likely near the incident location.",
-      "recommendedAction": "Avoid the affected stretch if possible.",
-      "affectedArea": "Pune District",
-      "upstreamId": "google-news-c965b03a",
-      "collectionProvider": "Google News RSS",
-      "discoveryOnly": true,
-      "reportedAuthority": "",
-      "alertBasis": "",
-      "discoveredAt": "2026-11-29T09:59:09.946Z",
-      "capMessageType": "",
-      "capReferences": "",
-      "coordinates": [],
-      "roadNumbers": [],
-      "geographicScope": "pune_district",
-      "relatedEventIds": [],
-      "independentSourceCount": 1,
-      "corroboratedByIndependentSources": false
-    },
-    {
-      "id": "public-safety-developing-maharashtra-deputy-cm-sunetra-pawar-reviews-law-and-order-directs",
-      "eventKind": "incident",
-      "sourceId": "ani",
-      "title": "Developing: Maharashtra Deputy CM Sunetra Pawar reviews law and order, directs crackdown on Koyta gangs after Pune firing incident",
-      "summary": "A current trusted-media report relevant to Pune District.",
-      "category": "public_safety",
-      "severity": "warning",
-      "source": "ANI",
-      "sourceTrust": "B",
-      "sources": [
-        {
-          "name": "ANI",
-          "trust": "B",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQcFhrWEZTR3FreUUwMDJqeTZpZmlEWGEydGJrSDd4R0JaUnJQWVMwbTdhTVdYQlVCbmphOV9MQnRia1U3RVJlRE5yZy1kN3duMW9KNU1mUncySThQeGcyaEladDB1OVhkTWhyeHo5NmZQbkZCazVOM3lyVktrb0xhVWtWZklCYlM4b1poelF2UUx3NUJ3RWRaM01CeVJjb184OUtkWlBXbWJxcmE0c3VON1VubmFvY1YxV1M5Um5pc2JJTnlRbWxkT3lVcHJBWkpkbEdFZmxoWXZYRGhPbWd4M1FkRmFIN043Q1BsRzhsbHFqTV8zeFAzenVDMXpKSEw1QVh5ODRaY2Q?oc=5",
-          "origin": "ani"
-        }
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQcFhrWEZTR3FreUUwMDJqeTZpZmlEWGEydGJrSDd4R0JaUnJQWVMwbTdhTVdYQlVCbmphOV9MQnRia1U3RVJlRE5yZy1kN3duMW9KNU1mUncySThQeGcyaEladDB1OVhkTWhyeHo5NmZQbkZCazVOM3lyVktrb0xhVWtWZklCYlM4b1poelF2UUx3NUJ3RWRaM01CeVJjb184OUtkWlBXbWJxcmE0c3VON1VubmFvY1YxV1M5Um5pc2JJTnlRbWxkT3lVcHJBWkpkbEdFZmxoWXZYRGhPbWd4M1FkRmFIN043Q1BsRzhsbHFqTV8zeFAzenVDMXpKSEw1QVh5ODRaY2Q?oc=5",
-      "talukas": [],
-      "localities": [],
-      "operationalZones": [],
-      "publishedAt": "2026-11-27T10:26:00.000Z",
-      "lastUpdated": "2026-11-27T10:26:00.000Z",
-      "sourceCheckedAt": "2026-11-29T09:59:09.946Z",
-      "lastVerifiedAt": "2026-11-29T09:59:09.946Z",
-      "intelligenceGeneratedAt": "2026-11-29T09:59:25.064Z",
-      "expiresAt": "2026-11-28T22:26:00.000Z",
-      "lifecycle": "expired",
-      "confidence": "Low",
-      "confidenceScore": 35,
-      "impact": "The incident may create an immediate safety risk in the affected area.",
-      "recommendedAction": "Avoid the area and follow police or emergency-service instructions.",
-      "affectedArea": "Pune District",
-      "upstreamId": "google-news-dec94a6d",
-      "collectionProvider": "Google News RSS",
-      "discoveryOnly": true,
-      "reportedAuthority": "",
-      "alertBasis": "",
-      "discoveredAt": "2026-11-29T09:59:09.946Z",
-      "capMessageType": "",
-      "capReferences": "",
-      "coordinates": [],
-      "roadNumbers": [],
-      "geographicScope": "pune_district",
-      "relatedEventIds": [],
-      "independentSourceCount": 1,
-      "corroboratedByIndependentSources": false
-    }
-  ],
+  "expiredEvents": [],
   "sourceHealth": {
     "events": {
       "id": "event_feeds",
       "name": "Alert and incident sources",
       "type": "events",
       "status": "healthy",
-      "sourceCheckedAt": "2026-11-29T09:59:09.946Z",
-      "lastSuccessfulAt": "2026-11-29T09:59:09.946Z",
+      "sourceCheckedAt": "2026-11-29T10:11:14.120Z",
+      "lastSuccessfulAt": "2026-11-29T10:11:14.120Z",
       "error": null
     }
   },
   "environmentalContext": {
-    "riverIntelligence": [],
+    "riverIntelligence": [
+      {
+        "id": "pravah-reservoir-khadakwasla",
+        "kind": "reservoir",
+        "dam": "khadakwasla",
+        "damLabel": "Khadakwasla Dam",
+        "river": "Mutha River",
+        "status": "normal",
+        "trend": "unknown",
+        "storagePercent": 62.17,
+        "dischargeCumecs": null,
+        "dataFreshness": "current",
+        "lastUpdated": "2026-11-29T05:52:00+05:30",
+        "source": "Maharashtra WRD Pravah Daily Report",
+        "sourceUrl": "https://mwrdpravah.in/damsafety/control/pdfLatestReportEng",
+        "measurementType": "daily_official_storage",
+        "storageOnly": true,
+        "rsi": 10,
+        "severity": "advisory",
+        "downstreamLocalities": [
+          "Sinhagad Road",
+          "Dhayari",
+          "Vitthalwadi",
+          "Erandwane",
+          "Deccan",
+          "Sangamwadi"
+        ],
+        "talukas": [
+          "haveli",
+          "pune_city"
+        ],
+        "bridges": [
+          "Rajaram Bridge",
+          "Sangam Bridge"
+        ],
+        "travelSensitivity": "high",
+        "timeline": {
+          "state": "monitoring",
+          "note": "Khadakwasla Dam: 62.17% storage.",
+          "updatedAt": "2026-11-29T10:11:16.374Z"
+        },
+        "evidence": [
+          {
+            "source": "Maharashtra WRD Pravah Daily Report",
+            "sourceTrust": "A",
+            "type": "official",
+            "observedAt": "2026-11-29T05:52:00+05:30",
+            "link": "",
+            "note": ""
+          }
+        ],
+        "impact": "Khadakwasla Dam has 62.17% storage. Storage alone is not treated as a flood warning.",
+        "recommendedAction": "Monitor official discharge and downstream warnings."
+      },
+      {
+        "id": "pravah-reservoir-panshet",
+        "kind": "reservoir",
+        "dam": "panshet",
+        "damLabel": "Panshet Dam",
+        "river": "Mutha River",
+        "status": "normal",
+        "trend": "unknown",
+        "storagePercent": 66.01,
+        "dischargeCumecs": null,
+        "dataFreshness": "current",
+        "lastUpdated": "2026-11-29T05:10:00+05:30",
+        "source": "Maharashtra WRD Pravah Daily Report",
+        "sourceUrl": "https://mwrdpravah.in/damsafety/control/pdfLatestReportEng",
+        "measurementType": "daily_official_storage",
+        "storageOnly": true,
+        "rsi": 10,
+        "severity": "advisory",
+        "downstreamLocalities": [
+          "Khadakwasla",
+          "Sinhagad Road",
+          "Dhayari"
+        ],
+        "talukas": [
+          "velhe",
+          "haveli"
+        ],
+        "bridges": [],
+        "travelSensitivity": "medium",
+        "timeline": {
+          "state": "monitoring",
+          "note": "Panshet Dam: 66.01% storage.",
+          "updatedAt": "2026-11-29T10:11:16.374Z"
+        },
+        "evidence": [
+          {
+            "source": "Maharashtra WRD Pravah Daily Report",
+            "sourceTrust": "A",
+            "type": "official",
+            "observedAt": "2026-11-29T05:10:00+05:30",
+            "link": "",
+            "note": ""
+          }
+        ],
+        "impact": "Panshet Dam has 66.01% storage. Storage alone is not treated as a flood warning.",
+        "recommendedAction": "Monitor official discharge and downstream warnings."
+      },
+      {
+        "id": "pravah-reservoir-temghar",
+        "kind": "reservoir",
+        "dam": "temghar",
+        "damLabel": "Temghar Dam",
+        "river": "Mutha River",
+        "status": "normal",
+        "trend": "unknown",
+        "storagePercent": 63.09,
+        "dischargeCumecs": null,
+        "dataFreshness": "current",
+        "lastUpdated": "2026-11-29T07:17:00+05:30",
+        "source": "Maharashtra WRD Pravah Daily Report",
+        "sourceUrl": "https://mwrdpravah.in/damsafety/control/pdfLatestReportEng",
+        "measurementType": "daily_official_storage",
+        "storageOnly": true,
+        "rsi": 10,
+        "severity": "advisory",
+        "downstreamLocalities": [
+          "Lavasa",
+          "Mulshi",
+          "Khadakwasla"
+        ],
+        "talukas": [
+          "mulshi",
+          "velhe"
+        ],
+        "bridges": [],
+        "travelSensitivity": "medium",
+        "timeline": {
+          "state": "monitoring",
+          "note": "Temghar Dam: 63.09% storage.",
+          "updatedAt": "2026-11-29T10:11:16.374Z"
+        },
+        "evidence": [
+          {
+            "source": "Maharashtra WRD Pravah Daily Report",
+            "sourceTrust": "A",
+            "type": "official",
+            "observedAt": "2026-11-29T07:17:00+05:30",
+            "link": "",
+            "note": ""
+          }
+        ],
+        "impact": "Temghar Dam has 63.09% storage. Storage alone is not treated as a flood warning.",
+        "recommendedAction": "Monitor official discharge and downstream warnings."
+      },
+      {
+        "id": "pravah-reservoir-pawna",
+        "kind": "reservoir",
+        "dam": "pawna",
+        "damLabel": "Pawna Dam",
+        "river": "Pavana River",
+        "status": "normal",
+        "trend": "unknown",
+        "storagePercent": 81.7,
+        "dischargeCumecs": null,
+        "dataFreshness": "current",
+        "lastUpdated": "2026-11-29T07:00:00+05:30",
+        "source": "Maharashtra WRD Pravah Daily Report",
+        "sourceUrl": "https://mwrdpravah.in/damsafety/control/pdfLatestReportEng",
+        "measurementType": "daily_official_storage",
+        "storageOnly": true,
+        "rsi": 10,
+        "severity": "advisory",
+        "downstreamLocalities": [
+          "Ravet",
+          "Pimpri",
+          "Chinchwad"
+        ],
+        "talukas": [
+          "maval",
+          "pcmc"
+        ],
+        "bridges": [],
+        "travelSensitivity": "medium",
+        "timeline": {
+          "state": "monitoring",
+          "note": "Pawna Dam: 81.7% storage.",
+          "updatedAt": "2026-11-29T10:11:16.374Z"
+        },
+        "evidence": [
+          {
+            "source": "Maharashtra WRD Pravah Daily Report",
+            "sourceTrust": "A",
+            "type": "official",
+            "observedAt": "2026-11-29T07:00:00+05:30",
+            "link": "",
+            "note": ""
+          }
+        ],
+        "impact": "Pawna Dam has 81.7% storage. Storage alone is not treated as a flood warning.",
+        "recommendedAction": "Monitor official discharge and downstream warnings."
+      },
+      {
+        "id": "pravah-reservoir-mulshi",
+        "kind": "reservoir",
+        "dam": "mulshi",
+        "damLabel": "Mulshi Dam",
+        "river": "Mula River",
+        "status": "normal",
+        "trend": "unknown",
+        "storagePercent": 73.08,
+        "dischargeCumecs": null,
+        "dataFreshness": "current",
+        "lastUpdated": "2026-11-29T07:00:00+05:30",
+        "source": "Maharashtra WRD Pravah Daily Report",
+        "sourceUrl": "https://mwrdpravah.in/damsafety/control/pdfLatestReportEng",
+        "measurementType": "daily_official_storage",
+        "storageOnly": true,
+        "rsi": 10,
+        "severity": "advisory",
+        "downstreamLocalities": [
+          "Paud",
+          "Pirangut",
+          "Mulshi"
+        ],
+        "talukas": [
+          "mulshi"
+        ],
+        "bridges": [],
+        "travelSensitivity": "medium",
+        "timeline": {
+          "state": "monitoring",
+          "note": "Mulshi Dam: 73.08% storage.",
+          "updatedAt": "2026-11-29T10:11:16.374Z"
+        },
+        "evidence": [
+          {
+            "source": "Maharashtra WRD Pravah Daily Report",
+            "sourceTrust": "A",
+            "type": "official",
+            "observedAt": "2026-11-29T07:00:00+05:30",
+            "link": "",
+            "note": ""
+          }
+        ],
+        "impact": "Mulshi Dam has 73.08% storage. Storage alone is not treated as a flood warning.",
+        "recommendedAction": "Monitor official discharge and downstream warnings."
+      },
+      {
+        "id": "pravah-reservoir-bhatghar",
+        "kind": "reservoir",
+        "dam": "bhatghar",
+        "damLabel": "Bhatghar Dam",
+        "river": "Nira River",
+        "status": "normal",
+        "trend": "unknown",
+        "storagePercent": 86.51,
+        "dischargeCumecs": null,
+        "dataFreshness": "current",
+        "lastUpdated": "2026-11-29T05:30:00+05:30",
+        "source": "Maharashtra WRD Pravah Daily Report",
+        "sourceUrl": "https://mwrdpravah.in/damsafety/control/pdfLatestReportEng",
+        "measurementType": "daily_official_storage",
+        "storageOnly": true,
+        "rsi": 10,
+        "severity": "advisory",
+        "downstreamLocalities": [
+          "Bhor"
+        ],
+        "talukas": [
+          "bhor"
+        ],
+        "bridges": [],
+        "travelSensitivity": "low",
+        "timeline": {
+          "state": "monitoring",
+          "note": "Bhatghar Dam: 86.51% storage.",
+          "updatedAt": "2026-11-29T10:11:16.374Z"
+        },
+        "evidence": [
+          {
+            "source": "Maharashtra WRD Pravah Daily Report",
+            "sourceTrust": "A",
+            "type": "official",
+            "observedAt": "2026-11-29T05:30:00+05:30",
+            "link": "",
+            "note": ""
+          }
+        ],
+        "impact": "Bhatghar Dam has 86.51% storage. Storage alone is not treated as a flood warning.",
+        "recommendedAction": "Monitor official discharge and downstream warnings."
+      },
+      {
+        "id": "pravah-reservoir-veer",
+        "kind": "reservoir",
+        "dam": "veer",
+        "damLabel": "Veer Dam",
+        "river": "Nira River",
+        "status": "normal",
+        "trend": "unknown",
+        "storagePercent": 41.85,
+        "dischargeCumecs": null,
+        "dataFreshness": "current",
+        "lastUpdated": "2026-11-29T07:43:00+05:30",
+        "source": "Maharashtra WRD Pravah Daily Report",
+        "sourceUrl": "https://mwrdpravah.in/damsafety/control/pdfLatestReportEng",
+        "measurementType": "daily_official_storage",
+        "storageOnly": true,
+        "rsi": 10,
+        "severity": "advisory",
+        "downstreamLocalities": [
+          "Purandar",
+          "Baramati"
+        ],
+        "talukas": [
+          "purandar",
+          "baramati"
+        ],
+        "bridges": [],
+        "travelSensitivity": "medium",
+        "timeline": {
+          "state": "monitoring",
+          "note": "Veer Dam: 41.85% storage.",
+          "updatedAt": "2026-11-29T10:11:16.374Z"
+        },
+        "evidence": [
+          {
+            "source": "Maharashtra WRD Pravah Daily Report",
+            "sourceTrust": "A",
+            "type": "official",
+            "observedAt": "2026-11-29T07:43:00+05:30",
+            "link": "",
+            "note": ""
+          }
+        ],
+        "impact": "Veer Dam has 41.85% storage. Storage alone is not treated as a flood warning.",
+        "recommendedAction": "Monitor official discharge and downstream warnings."
+      }
+    ],
     "seasonalIntelligence": {
-      "generatedAt": "2026-11-29T09:59:25.212Z",
+      "generatedAt": "2026-11-29T10:11:16.375Z",
       "activeSeason": "winter",
       "priorityHazards": [
         "fog",
@@ -283,7 +515,7 @@
       "advice": "Monitor fog, low visibility, cold wave and air quality."
     },
     "geographicIntelligence": {
-      "generatedAt": "2026-11-29T09:59:25.211Z",
+      "generatedAt": "2026-11-29T10:11:16.375Z",
       "model": "administrative-ui-operational-backend",
       "operationalZones": {
         "river_corridors": [
@@ -364,7 +596,7 @@
       "note": "UI remains Region → Taluka → Locality. Operational geography is used only by intelligence engines."
     },
     "criticalInfrastructure": {
-      "generatedAt": "2026-11-29T09:59:25.212Z",
+      "generatedAt": "2026-11-29T10:11:16.375Z",
       "mode": "on-demand",
       "relevantDomains": [],
       "infrastructure": {
@@ -407,7 +639,7 @@
         "start": "Kharadi",
         "destination": "Hinjawadi",
         "departure": "now",
-        "generatedAt": "2026-11-29T09:59:25.255Z",
+        "generatedAt": "2026-11-29T10:11:16.424Z",
         "bestRoute": {
           "id": "kharadi-hinjawadi-nh48",
           "label": "Kharadi to Hinjawadi via NH48",
@@ -545,7 +777,7 @@
         "start": "Pune",
         "destination": "Lonavala",
         "departure": "now",
-        "generatedAt": "2026-11-29T09:59:25.255Z",
+        "generatedAt": "2026-11-29T10:11:16.424Z",
         "bestRoute": {
           "id": "pune-lonavala-expressway",
           "label": "Pune to Lonavala via Mumbai-Pune Expressway",
@@ -638,7 +870,7 @@
         "start": "Swargate",
         "destination": "Sinhagad Road",
         "departure": "now",
-        "generatedAt": "2026-11-29T09:59:25.255Z",
+        "generatedAt": "2026-11-29T10:11:16.424Z",
         "bestRoute": {
           "id": "swargate-sinhagad-road",
           "label": "Swargate to Sinhagad Road",
@@ -667,18 +899,67 @@
           "mapsQuery": "Swargate to Sinhagad Road Dhayari",
           "routeType": "known-corridor",
           "journeySuitability": {
-            "score": 100,
-            "label": "Excellent",
-            "recommendation": "Travel conditions look suitable.",
-            "reasons": [],
-            "penalties": []
+            "score": 0,
+            "label": "Avoid if Possible",
+            "recommendation": "Avoid this route if possible unless travel is essential.",
+            "reasons": [
+              "Khadakwasla Dam may cause delays or safety concerns.",
+              "Panshet Dam may cause delays or safety concerns.",
+              "Temghar Dam may cause delays or safety concerns.",
+              "Pawna Dam may cause delays or safety concerns.",
+              "Mulshi Dam may cause delays or safety concerns."
+            ],
+            "penalties": [
+              {
+                "eventId": "pravah-reservoir-khadakwasla",
+                "category": "dam_release",
+                "penalty": 25,
+                "title": "Khadakwasla Dam"
+              },
+              {
+                "eventId": "pravah-reservoir-panshet",
+                "category": "dam_release",
+                "penalty": 25,
+                "title": "Panshet Dam"
+              },
+              {
+                "eventId": "pravah-reservoir-temghar",
+                "category": "dam_release",
+                "penalty": 25,
+                "title": "Temghar Dam"
+              },
+              {
+                "eventId": "pravah-reservoir-pawna",
+                "category": "dam_release",
+                "penalty": 25,
+                "title": "Pawna Dam"
+              },
+              {
+                "eventId": "pravah-reservoir-mulshi",
+                "category": "dam_release",
+                "penalty": 25,
+                "title": "Mulshi Dam"
+              },
+              {
+                "eventId": "pravah-reservoir-bhatghar",
+                "category": "dam_release",
+                "penalty": 25,
+                "title": "Bhatghar Dam"
+              },
+              {
+                "eventId": "pravah-reservoir-veer",
+                "category": "dam_release",
+                "penalty": 25,
+                "title": "Veer Dam"
+              }
+            ]
           },
-          "estimatedTimeMin": 35,
-          "estimatedDelayMin": 0,
+          "estimatedTimeMin": 80,
+          "estimatedDelayMin": 45,
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Swargate%20to%20Sinhagad%20Road%20Dhayari",
           "rank": 1,
           "recommended": true,
-          "explanation": "Best route: Swargate to Sinhagad Road. Journey suitability is Excellent (100/100). Estimated travel time is about 35 minutes. No major route-specific disruption detected."
+          "explanation": "Best route: Swargate to Sinhagad Road. Journey suitability is Avoid if Possible (0/100). Estimated travel time is about 80 minutes including around 45 minutes delay. Main reason: Khadakwasla Dam may cause delays or safety concerns."
         },
         "routes": [
           {
@@ -709,18 +990,67 @@
             "mapsQuery": "Swargate to Sinhagad Road Dhayari",
             "routeType": "known-corridor",
             "journeySuitability": {
-              "score": 100,
-              "label": "Excellent",
-              "recommendation": "Travel conditions look suitable.",
-              "reasons": [],
-              "penalties": []
+              "score": 0,
+              "label": "Avoid if Possible",
+              "recommendation": "Avoid this route if possible unless travel is essential.",
+              "reasons": [
+                "Khadakwasla Dam may cause delays or safety concerns.",
+                "Panshet Dam may cause delays or safety concerns.",
+                "Temghar Dam may cause delays or safety concerns.",
+                "Pawna Dam may cause delays or safety concerns.",
+                "Mulshi Dam may cause delays or safety concerns."
+              ],
+              "penalties": [
+                {
+                  "eventId": "pravah-reservoir-khadakwasla",
+                  "category": "dam_release",
+                  "penalty": 25,
+                  "title": "Khadakwasla Dam"
+                },
+                {
+                  "eventId": "pravah-reservoir-panshet",
+                  "category": "dam_release",
+                  "penalty": 25,
+                  "title": "Panshet Dam"
+                },
+                {
+                  "eventId": "pravah-reservoir-temghar",
+                  "category": "dam_release",
+                  "penalty": 25,
+                  "title": "Temghar Dam"
+                },
+                {
+                  "eventId": "pravah-reservoir-pawna",
+                  "category": "dam_release",
+                  "penalty": 25,
+                  "title": "Pawna Dam"
+                },
+                {
+                  "eventId": "pravah-reservoir-mulshi",
+                  "category": "dam_release",
+                  "penalty": 25,
+                  "title": "Mulshi Dam"
+                },
+                {
+                  "eventId": "pravah-reservoir-bhatghar",
+                  "category": "dam_release",
+                  "penalty": 25,
+                  "title": "Bhatghar Dam"
+                },
+                {
+                  "eventId": "pravah-reservoir-veer",
+                  "category": "dam_release",
+                  "penalty": 25,
+                  "title": "Veer Dam"
+                }
+              ]
             },
-            "estimatedTimeMin": 35,
-            "estimatedDelayMin": 0,
+            "estimatedTimeMin": 80,
+            "estimatedDelayMin": 45,
             "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Swargate%20to%20Sinhagad%20Road%20Dhayari",
             "rank": 1,
             "recommended": true,
-            "explanation": "Best route: Swargate to Sinhagad Road. Journey suitability is Excellent (100/100). Estimated travel time is about 35 minutes. No major route-specific disruption detected."
+            "explanation": "Best route: Swargate to Sinhagad Road. Journey suitability is Avoid if Possible (0/100). Estimated travel time is about 80 minutes including around 45 minutes delay. Main reason: Khadakwasla Dam may cause delays or safety concerns."
           }
         ]
       }

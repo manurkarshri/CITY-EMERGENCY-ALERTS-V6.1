@@ -32,6 +32,7 @@ export function incidentFreshnessHours(classification = {}) {
   if (["dam_release", "health_emergency", "food_safety", "medical_advisory", "environmental_hazard"].includes(classification.category)) return 72;
   if (["structural_collapse", "rescue_operation", "explosion", "chemical_hazard", "infrastructure_failure", "public_safety", "health_emergency", "water_rescue"].includes(classification.category)) return 36;
   if (classification.severity === "warning") return 48;
+  if (classification.category === "accident") return 72;
   if (classification.severity === "watch") return 48;
   return 24;
 }

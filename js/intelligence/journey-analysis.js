@@ -2,20 +2,25 @@ const INCIDENT_LABELS = { 1: "Accident", 2: "Fog", 3: "Dangerous conditions", 4:
 
 export function analyseJourneyRoutes(routes = [], context = {}) {
   const analysed = routes.map(route => analyseRoute(route, context));
-  analysed.sort((a, b) => b.journeySuitability.score - a.journeySuitability.score || a.travelTimeSeconds - b.travelTimeSeconds);
+  analysed.sort((a, b) => numericScore(b) - numericScore(a) || a.travelTimeSeconds - b.travelTimeSeconds);
   const fastest = Math.min(...analysed.map(route => route.travelTimeSeconds));
   const slowest = Math.max(...analysed.map(route => route.travelTimeSeconds));
-  const safest = Math.max(...analysed.map(route => route.journeySuitability.score));
+  const safest = Math.max(...analysed.map(numericScore));
   return analysed.map((route, index) => {
     const comparisonLabels = [];
     if (analysed.length > 1 && route.travelTimeSeconds === fastest) comparisonLabels.push("Quicker route");
-    if (analysed.length > 1 && route.journeySuitability.score === safest) comparisonLabels.push("Comparatively safer route");
+    if (route.journeySuitability.score !== null && analysed.length > 1 && route.journeySuitability.score === safest) comparisonLabels.push("Comparatively safer route");
     if (analysed.length > 1 && slowest > fastest && route.travelTimeSeconds === slowest) comparisonLabels.push("Slower route");
-    return { ...route, rank: index + 1, recommended: index === 0, comparisonLabels };
+    return { ...route, rank: index + 1, recommended: index === 0 && route.journeySuitability.score !== null, comparisonLabels };
   });
 }
 
 export function analyseRoute(route, context = {}) {
+  const availability = context.dataAvailability || {};
+  const unavailable = [availability.trafficIncidents === false ? "road-closure and incident data" : null, availability.routeWeather === false ? "route weather" : null].filter(Boolean);
+  if (unavailable.length) {
+    return result(route, null, [`Journey Suitability is withheld because ${unavailable.join(" and ")} could not be refreshed.`], [], [], {}, "insufficient_data");
+  }
   const nearbyIncidents = (context.trafficIncidents || []).filter(incident => incidentNearRoute(incident, route.points || []));
   const routeClosure = (route.sections || []).some(section => String(section.simpleCategory || "").toUpperCase().includes("CLOSURE"));
   if (routeClosure) return result(route, 0, ["TomTom routing reports a current closure on this route."], nearbyIncidents, [penalty("road_closure", 100)]);
@@ -64,9 +69,10 @@ export function analyseRoute(route, context = {}) {
   return result(route, score, reasons, nearbyIncidents, penalties, weather);
 }
 
-function result(route, score, reasons, trafficIncidents, penalties, weather = {}) {
-  return { ...route, routeTrafficIncidents: trafficIncidents, routeWeather: weather, journeySuitability: { score, label: label(score), recommendation: recommendation(score), reasons: [...new Set(reasons)].slice(0, 6), penalties } };
+function result(route, score, reasons, trafficIncidents, penalties, weather = {}, status = "complete") {
+  return { ...route, routeTrafficIncidents: trafficIncidents, routeWeather: weather, journeySuitability: { score, status, label: score === null ? "Insufficient data" : label(score), recommendation: score === null ? "Do not rely on a suitability score until missing live inputs recover." : recommendation(score), reasons: [...new Set(reasons)].slice(0, 6), penalties } };
 }
+function numericScore(route) { return Number.isFinite(route?.journeySuitability?.score) ? route.journeySuitability.score : -1; }
 function addPenalty(type, value, reason, penalties, reasons) { penalties.push(penalty(type, value)); reasons.push(reason); }
 function penalty(type, value) { return { type, value }; }
 function label(score) { return score >= 90 ? "Excellent" : score >= 75 ? "Good to Go" : score >= 60 ? "Proceed with Caution" : score >= 40 ? "Consider Delaying" : "Avoid if Possible"; }

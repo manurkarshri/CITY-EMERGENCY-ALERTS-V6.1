@@ -61,12 +61,21 @@ export async function fetchOpenMeteo(locations, options = {}) {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), timeoutMs);
   try {
-    const response = await fetchImpl(buildOpenMeteoUrl(locations, options.timezone), {
-      headers: { "User-Agent": "CITY-EMERGENCY-ALERTS/6.1" },
-      signal: controller.signal
-    });
-    if (!response.ok) throw new Error(`Open-Meteo request failed with HTTP ${response.status}`);
-    return await response.json();
+    let lastError;
+    const attempts = options.attempts || 3;
+    for (let attempt = 1; attempt <= attempts; attempt += 1) {
+      try {
+        const response = await fetchImpl(buildOpenMeteoUrl(locations, options.timezone), {
+          headers: { "User-Agent": "CITY-EMERGENCY-ALERTS/6.1" }, signal: controller.signal
+        });
+        if (!response.ok) throw new Error(`Open-Meteo request failed with HTTP ${response.status}`);
+        return await response.json();
+      } catch (error) {
+        lastError = error;
+        if (attempt < attempts) await new Promise(resolve => setTimeout(resolve, attempt * 750));
+      }
+    }
+    throw lastError;
   } finally {
     clearTimeout(timeout);
   }

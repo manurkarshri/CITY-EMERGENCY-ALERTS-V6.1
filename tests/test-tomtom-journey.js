@@ -41,5 +41,8 @@ assert(nearbyClosure[0].journeySuitability.score > 0, "Nearby closure must be a 
 const nearbySideRoadClosure = { ...closure, geometry: { type: "Point", coordinates: [73.8, 18.556] } };
 const notBlocked = analyseJourneyRoutes([routes[1]], { trafficIncidents: [nearbySideRoadClosure], environmental: { weatherIntelligence: { regions: {} } } });
 assert(notBlocked[0].journeySuitability.score > 0, "Nearby side-road closure must not automatically block the route");
+const missingTraffic = analyseJourneyRoutes(routes, { trafficIncidents: [], routeWeatherById, dataAvailability: { trafficIncidents: false, routeWeather: true }, environmental: { weatherIntelligence: { regions: {} } } });
+assert(missingTraffic.every(route => route.journeySuitability.score === null && route.journeySuitability.status === "insufficient_data"), "Missing closure data must withhold favourable Journey Suitability scores");
+assert(missingTraffic.every(route => !route.recommended), "A route with incomplete safety inputs must not be recommended");
 
 console.log("TomTom Journey integration tests passed.");

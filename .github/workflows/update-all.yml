@@ -3,7 +3,13 @@ name: V6.1 Update All Intelligence
 on:
   workflow_dispatch:
   schedule:
-    - cron: "*/15 * * * *"
+    # Avoid the top-of-hour GitHub Actions congestion window. Scheduled runs are
+    # best-effort, so the UI must still disclose actual source freshness.
+    - cron: "7,22,37,52 * * * *"
+
+concurrency:
+  group: intelligence-update
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -46,6 +52,8 @@ jobs:
         run: node scripts/build-live-intelligence.js
       - name: Generate Build Status
         run: node scripts/builders/build-status.js
+      - name: Record Operational Observation
+        run: node scripts/monitor-operational-health.js
       - name: Validate Generated Data
         run: node scripts/validation/validate-build.js
       - name: Commit Generated Intelligence

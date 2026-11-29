@@ -17,6 +17,7 @@ const files = [
   "data/build-status.json",
   "data/environmental-context.json",
   "data/journey-intelligence.json"
+  ,"data/operational-observations.json"
 ];
 
 for (const file of files) {

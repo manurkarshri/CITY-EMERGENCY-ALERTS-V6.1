@@ -1,10 +1,10 @@
 {
   "schemaVersion": "6.1.0",
-  "generatedAt": "2026-11-29T09:59:25.212Z",
+  "generatedAt": "2026-11-29T10:11:16.375Z",
   "weatherSource": {
     "status": "current",
-    "sourceCheckedAt": "2026-11-29T09:59:08.644Z",
-    "lastSuccessfulAt": "2026-11-29T09:59:08.644Z",
+    "sourceCheckedAt": "2026-11-29T10:09:09.351Z",
+    "lastSuccessfulAt": "2026-11-29T10:09:09.351Z",
     "staleAfterMinutes": 60,
     "attribution": {
       "name": "Open-Meteo",
@@ -14,12 +14,12 @@
   },
   "riverSource": {
     "status": "current",
-    "sourceCheckedAt": "2026-11-29T09:59:13.501Z",
-    "lastSuccessfulAt": "2026-11-29T09:59:13.501Z",
-    "error": "Pravah: fetch failed"
+    "sourceCheckedAt": "2026-11-29T10:09:12.193Z",
+    "lastSuccessfulAt": "2026-11-29T10:09:12.193Z",
+    "error": null
   },
   "weatherIntelligence": {
-    "generatedAt": "2026-11-29T09:59:25.108Z",
+    "generatedAt": "2026-11-29T10:11:16.359Z",
     "regions": {
       "pune_city": {
         "label": "Pune City",
@@ -27,15 +27,15 @@
         "longitude": 73.86876,
         "source": "Open-Meteo",
         "sourceUrl": "https://open-meteo.com/",
-        "sourceCheckedAt": "2026-11-29T09:59:08.644Z",
-        "observedAt": "2026-11-29T15:15:00+05:30",
-        "temp": 30.6,
+        "sourceCheckedAt": "2026-11-29T10:09:09.351Z",
+        "observedAt": "2026-11-29T15:30:00+05:30",
+        "temp": 30.5,
         "currentRain": 0,
         "rain6h": 0,
         "rain24h": 0,
         "precipitationProbability": 0,
-        "wind": 26.3,
-        "gust": 26.3,
+        "wind": 26.6,
+        "gust": 26.6,
         "humidity": 33,
         "visibility": 14.1,
         "weatherCode": 3,
@@ -54,15 +54,15 @@
         "longitude": 73.76471,
         "source": "Open-Meteo",
         "sourceUrl": "https://open-meteo.com/",
-        "sourceCheckedAt": "2026-11-29T09:59:08.644Z",
-        "observedAt": "2026-11-29T15:15:00+05:30",
-        "temp": 31.3,
+        "sourceCheckedAt": "2026-11-29T10:09:09.351Z",
+        "observedAt": "2026-11-29T15:30:00+05:30",
+        "temp": 31.2,
         "currentRain": 0,
         "rain6h": 0,
         "rain24h": 0,
         "precipitationProbability": 0,
-        "wind": 16.9,
-        "gust": 16.9,
+        "wind": 16.6,
+        "gust": 16.6,
         "humidity": 30,
         "visibility": 14,
         "weatherCode": 3,
@@ -81,15 +81,15 @@
         "longitude": 73.86876,
         "source": "Open-Meteo",
         "sourceUrl": "https://open-meteo.com/",
-        "sourceCheckedAt": "2026-11-29T09:59:08.644Z",
-        "observedAt": "2026-11-29T15:15:00+05:30",
-        "temp": 30.6,
+        "sourceCheckedAt": "2026-11-29T10:09:09.351Z",
+        "observedAt": "2026-11-29T15:30:00+05:30",
+        "temp": 30.5,
         "currentRain": 0,
         "rain6h": 0,
         "rain24h": 0,
         "precipitationProbability": 0,
-        "wind": 26.3,
-        "gust": 26.3,
+        "wind": 26.6,
+        "gust": 26.6,
         "humidity": 33,
         "visibility": 14.1,
         "weatherCode": 3,
@@ -108,15 +108,15 @@
         "longitude": 73.51617,
         "source": "Open-Meteo",
         "sourceUrl": "https://open-meteo.com/",
-        "sourceCheckedAt": "2026-11-29T09:59:08.644Z",
-        "observedAt": "2026-11-29T15:15:00+05:30",
+        "sourceCheckedAt": "2026-11-29T10:09:09.351Z",
+        "observedAt": "2026-11-29T15:30:00+05:30",
         "temp": 28.6,
         "currentRain": 0,
         "rain6h": 0,
         "rain24h": 0,
         "precipitationProbability": 0,
-        "wind": 20.2,
-        "gust": 20.2,
+        "wind": 20.5,
+        "gust": 20.5,
         "humidity": 44,
         "visibility": 10.7,
         "weatherCode": 3,
@@ -135,15 +135,15 @@
         "longitude": 73.451324,
         "source": "Open-Meteo",
         "sourceUrl": "https://open-meteo.com/",
-        "sourceCheckedAt": "2026-11-29T09:59:08.644Z",
-        "observedAt": "2026-11-29T15:15:00+05:30",
-        "temp": 28.5,
+        "sourceCheckedAt": "2026-11-29T10:09:09.351Z",
+        "observedAt": "2026-11-29T15:30:00+05:30",
+        "temp": 28.4,
         "currentRain": 0,
         "rain6h": 0,
         "rain24h": 0,
         "precipitationProbability": 0,
-        "wind": 12.6,
-        "gust": 12.6,
+        "wind": 12.2,
+        "gust": 12.2,
         "humidity": 44,
         "visibility": 12.5,
         "weatherCode": 3,
@@ -158,9 +158,340 @@
       }
     }
   },
-  "riverIntelligence": [],
+  "riverIntelligence": [
+    {
+      "id": "pravah-reservoir-khadakwasla",
+      "kind": "reservoir",
+      "dam": "khadakwasla",
+      "damLabel": "Khadakwasla Dam",
+      "river": "Mutha River",
+      "status": "normal",
+      "trend": "unknown",
+      "storagePercent": 62.17,
+      "dischargeCumecs": null,
+      "dataFreshness": "current",
+      "lastUpdated": "2026-11-29T05:52:00+05:30",
+      "source": "Maharashtra WRD Pravah Daily Report",
+      "sourceUrl": "https://mwrdpravah.in/damsafety/control/pdfLatestReportEng",
+      "measurementType": "daily_official_storage",
+      "storageOnly": true,
+      "rsi": 10,
+      "severity": "advisory",
+      "downstreamLocalities": [
+        "Sinhagad Road",
+        "Dhayari",
+        "Vitthalwadi",
+        "Erandwane",
+        "Deccan",
+        "Sangamwadi"
+      ],
+      "talukas": [
+        "haveli",
+        "pune_city"
+      ],
+      "bridges": [
+        "Rajaram Bridge",
+        "Sangam Bridge"
+      ],
+      "travelSensitivity": "high",
+      "timeline": {
+        "state": "monitoring",
+        "note": "Khadakwasla Dam: 62.17% storage.",
+        "updatedAt": "2026-11-29T10:11:16.374Z"
+      },
+      "evidence": [
+        {
+          "source": "Maharashtra WRD Pravah Daily Report",
+          "sourceTrust": "A",
+          "type": "official",
+          "observedAt": "2026-11-29T05:52:00+05:30",
+          "link": "",
+          "note": ""
+        }
+      ],
+      "impact": "Khadakwasla Dam has 62.17% storage. Storage alone is not treated as a flood warning.",
+      "recommendedAction": "Monitor official discharge and downstream warnings."
+    },
+    {
+      "id": "pravah-reservoir-panshet",
+      "kind": "reservoir",
+      "dam": "panshet",
+      "damLabel": "Panshet Dam",
+      "river": "Mutha River",
+      "status": "normal",
+      "trend": "unknown",
+      "storagePercent": 66.01,
+      "dischargeCumecs": null,
+      "dataFreshness": "current",
+      "lastUpdated": "2026-11-29T05:10:00+05:30",
+      "source": "Maharashtra WRD Pravah Daily Report",
+      "sourceUrl": "https://mwrdpravah.in/damsafety/control/pdfLatestReportEng",
+      "measurementType": "daily_official_storage",
+      "storageOnly": true,
+      "rsi": 10,
+      "severity": "advisory",
+      "downstreamLocalities": [
+        "Khadakwasla",
+        "Sinhagad Road",
+        "Dhayari"
+      ],
+      "talukas": [
+        "velhe",
+        "haveli"
+      ],
+      "bridges": [],
+      "travelSensitivity": "medium",
+      "timeline": {
+        "state": "monitoring",
+        "note": "Panshet Dam: 66.01% storage.",
+        "updatedAt": "2026-11-29T10:11:16.374Z"
+      },
+      "evidence": [
+        {
+          "source": "Maharashtra WRD Pravah Daily Report",
+          "sourceTrust": "A",
+          "type": "official",
+          "observedAt": "2026-11-29T05:10:00+05:30",
+          "link": "",
+          "note": ""
+        }
+      ],
+      "impact": "Panshet Dam has 66.01% storage. Storage alone is not treated as a flood warning.",
+      "recommendedAction": "Monitor official discharge and downstream warnings."
+    },
+    {
+      "id": "pravah-reservoir-temghar",
+      "kind": "reservoir",
+      "dam": "temghar",
+      "damLabel": "Temghar Dam",
+      "river": "Mutha River",
+      "status": "normal",
+      "trend": "unknown",
+      "storagePercent": 63.09,
+      "dischargeCumecs": null,
+      "dataFreshness": "current",
+      "lastUpdated": "2026-11-29T07:17:00+05:30",
+      "source": "Maharashtra WRD Pravah Daily Report",
+      "sourceUrl": "https://mwrdpravah.in/damsafety/control/pdfLatestReportEng",
+      "measurementType": "daily_official_storage",
+      "storageOnly": true,
+      "rsi": 10,
+      "severity": "advisory",
+      "downstreamLocalities": [
+        "Lavasa",
+        "Mulshi",
+        "Khadakwasla"
+      ],
+      "talukas": [
+        "mulshi",
+        "velhe"
+      ],
+      "bridges": [],
+      "travelSensitivity": "medium",
+      "timeline": {
+        "state": "monitoring",
+        "note": "Temghar Dam: 63.09% storage.",
+        "updatedAt": "2026-11-29T10:11:16.374Z"
+      },
+      "evidence": [
+        {
+          "source": "Maharashtra WRD Pravah Daily Report",
+          "sourceTrust": "A",
+          "type": "official",
+          "observedAt": "2026-11-29T07:17:00+05:30",
+          "link": "",
+          "note": ""
+        }
+      ],
+      "impact": "Temghar Dam has 63.09% storage. Storage alone is not treated as a flood warning.",
+      "recommendedAction": "Monitor official discharge and downstream warnings."
+    },
+    {
+      "id": "pravah-reservoir-pawna",
+      "kind": "reservoir",
+      "dam": "pawna",
+      "damLabel": "Pawna Dam",
+      "river": "Pavana River",
+      "status": "normal",
+      "trend": "unknown",
+      "storagePercent": 81.7,
+      "dischargeCumecs": null,
+      "dataFreshness": "current",
+      "lastUpdated": "2026-11-29T07:00:00+05:30",
+      "source": "Maharashtra WRD Pravah Daily Report",
+      "sourceUrl": "https://mwrdpravah.in/damsafety/control/pdfLatestReportEng",
+      "measurementType": "daily_official_storage",
+      "storageOnly": true,
+      "rsi": 10,
+      "severity": "advisory",
+      "downstreamLocalities": [
+        "Ravet",
+        "Pimpri",
+        "Chinchwad"
+      ],
+      "talukas": [
+        "maval",
+        "pcmc"
+      ],
+      "bridges": [],
+      "travelSensitivity": "medium",
+      "timeline": {
+        "state": "monitoring",
+        "note": "Pawna Dam: 81.7% storage.",
+        "updatedAt": "2026-11-29T10:11:16.374Z"
+      },
+      "evidence": [
+        {
+          "source": "Maharashtra WRD Pravah Daily Report",
+          "sourceTrust": "A",
+          "type": "official",
+          "observedAt": "2026-11-29T07:00:00+05:30",
+          "link": "",
+          "note": ""
+        }
+      ],
+      "impact": "Pawna Dam has 81.7% storage. Storage alone is not treated as a flood warning.",
+      "recommendedAction": "Monitor official discharge and downstream warnings."
+    },
+    {
+      "id": "pravah-reservoir-mulshi",
+      "kind": "reservoir",
+      "dam": "mulshi",
+      "damLabel": "Mulshi Dam",
+      "river": "Mula River",
+      "status": "normal",
+      "trend": "unknown",
+      "storagePercent": 73.08,
+      "dischargeCumecs": null,
+      "dataFreshness": "current",
+      "lastUpdated": "2026-11-29T07:00:00+05:30",
+      "source": "Maharashtra WRD Pravah Daily Report",
+      "sourceUrl": "https://mwrdpravah.in/damsafety/control/pdfLatestReportEng",
+      "measurementType": "daily_official_storage",
+      "storageOnly": true,
+      "rsi": 10,
+      "severity": "advisory",
+      "downstreamLocalities": [
+        "Paud",
+        "Pirangut",
+        "Mulshi"
+      ],
+      "talukas": [
+        "mulshi"
+      ],
+      "bridges": [],
+      "travelSensitivity": "medium",
+      "timeline": {
+        "state": "monitoring",
+        "note": "Mulshi Dam: 73.08% storage.",
+        "updatedAt": "2026-11-29T10:11:16.374Z"
+      },
+      "evidence": [
+        {
+          "source": "Maharashtra WRD Pravah Daily Report",
+          "sourceTrust": "A",
+          "type": "official",
+          "observedAt": "2026-11-29T07:00:00+05:30",
+          "link": "",
+          "note": ""
+        }
+      ],
+      "impact": "Mulshi Dam has 73.08% storage. Storage alone is not treated as a flood warning.",
+      "recommendedAction": "Monitor official discharge and downstream warnings."
+    },
+    {
+      "id": "pravah-reservoir-bhatghar",
+      "kind": "reservoir",
+      "dam": "bhatghar",
+      "damLabel": "Bhatghar Dam",
+      "river": "Nira River",
+      "status": "normal",
+      "trend": "unknown",
+      "storagePercent": 86.51,
+      "dischargeCumecs": null,
+      "dataFreshness": "current",
+      "lastUpdated": "2026-11-29T05:30:00+05:30",
+      "source": "Maharashtra WRD Pravah Daily Report",
+      "sourceUrl": "https://mwrdpravah.in/damsafety/control/pdfLatestReportEng",
+      "measurementType": "daily_official_storage",
+      "storageOnly": true,
+      "rsi": 10,
+      "severity": "advisory",
+      "downstreamLocalities": [
+        "Bhor"
+      ],
+      "talukas": [
+        "bhor"
+      ],
+      "bridges": [],
+      "travelSensitivity": "low",
+      "timeline": {
+        "state": "monitoring",
+        "note": "Bhatghar Dam: 86.51% storage.",
+        "updatedAt": "2026-11-29T10:11:16.374Z"
+      },
+      "evidence": [
+        {
+          "source": "Maharashtra WRD Pravah Daily Report",
+          "sourceTrust": "A",
+          "type": "official",
+          "observedAt": "2026-11-29T05:30:00+05:30",
+          "link": "",
+          "note": ""
+        }
+      ],
+      "impact": "Bhatghar Dam has 86.51% storage. Storage alone is not treated as a flood warning.",
+      "recommendedAction": "Monitor official discharge and downstream warnings."
+    },
+    {
+      "id": "pravah-reservoir-veer",
+      "kind": "reservoir",
+      "dam": "veer",
+      "damLabel": "Veer Dam",
+      "river": "Nira River",
+      "status": "normal",
+      "trend": "unknown",
+      "storagePercent": 41.85,
+      "dischargeCumecs": null,
+      "dataFreshness": "current",
+      "lastUpdated": "2026-11-29T07:43:00+05:30",
+      "source": "Maharashtra WRD Pravah Daily Report",
+      "sourceUrl": "https://mwrdpravah.in/damsafety/control/pdfLatestReportEng",
+      "measurementType": "daily_official_storage",
+      "storageOnly": true,
+      "rsi": 10,
+      "severity": "advisory",
+      "downstreamLocalities": [
+        "Purandar",
+        "Baramati"
+      ],
+      "talukas": [
+        "purandar",
+        "baramati"
+      ],
+      "bridges": [],
+      "travelSensitivity": "medium",
+      "timeline": {
+        "state": "monitoring",
+        "note": "Veer Dam: 41.85% storage.",
+        "updatedAt": "2026-11-29T10:11:16.374Z"
+      },
+      "evidence": [
+        {
+          "source": "Maharashtra WRD Pravah Daily Report",
+          "sourceTrust": "A",
+          "type": "official",
+          "observedAt": "2026-11-29T07:43:00+05:30",
+          "link": "",
+          "note": ""
+        }
+      ],
+      "impact": "Veer Dam has 41.85% storage. Storage alone is not treated as a flood warning.",
+      "recommendedAction": "Monitor official discharge and downstream warnings."
+    }
+  ],
   "seasonalIntelligence": {
-    "generatedAt": "2026-11-29T09:59:25.212Z",
+    "generatedAt": "2026-11-29T10:11:16.375Z",
     "activeSeason": "winter",
     "priorityHazards": [
       "fog",
@@ -171,7 +502,7 @@
     "advice": "Monitor fog, low visibility, cold wave and air quality."
   },
   "geographicIntelligence": {
-    "generatedAt": "2026-11-29T09:59:25.211Z",
+    "generatedAt": "2026-11-29T10:11:16.375Z",
     "model": "administrative-ui-operational-backend",
     "operationalZones": {
       "river_corridors": [
@@ -252,7 +583,7 @@
     "note": "UI remains Region → Taluka → Locality. Operational geography is used only by intelligence engines."
   },
   "criticalInfrastructure": {
-    "generatedAt": "2026-11-29T09:59:25.212Z",
+    "generatedAt": "2026-11-29T10:11:16.375Z",
     "mode": "on-demand",
     "relevantDomains": [],
     "infrastructure": {
@@ -288,7 +619,7 @@
     }
   },
   "environmentalImpact": {
-    "generatedAt": "2026-11-29T09:59:25.212Z",
+    "generatedAt": "2026-11-29T10:11:16.375Z",
     "riskLevel": "Normal",
     "impacts": [],
     "citizenSummary": "No major environmental disruption indicated from current data.",

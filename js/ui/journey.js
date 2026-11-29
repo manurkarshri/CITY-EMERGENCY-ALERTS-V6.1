@@ -11,7 +11,9 @@ let selectedDestination = null;
 let analysedRoutes = [];
 let statusMessage = "";
 let statusKind = "info";
-let searchTimer = null;
+const searchTimers = { start: null, destination: null };
+const searchControllers = { start: null, destination: null };
+const searchSequences = { start: 0, destination: 0 };
 
 export function renderJourney() {
   const panel = document.getElementById("tab-journey");
@@ -46,7 +48,9 @@ export function renderJourney() {
 
 function renderRoadClosurePanel() {
   const closures = (state.incidents || []).filter(isTomTomRoadClosure);
-  if (!closures.length) return `<section class="card"><div class="section-kicker">Road Conditions</div><h2>Current Road Closures</h2><p class="small">No current road closure was reported by TomTom for the monitored Pune District area.</p></section>`;
+  const health = (state.sourceHealth?.sources || []).find(source => source.id === "tomtom_traffic");
+  if (!health || !["healthy", "current"].includes(health.status)) return `<section class="card"><div class="section-kicker">Road Conditions</div><h2>Current Road Closures</h2><p class="small"><strong>Road-closure information is unavailable.</strong> This is not confirmation that roads are clear.${health?.error ? ` ${escapeHtml(health.error)}` : ""}</p></section>`;
+  if (!closures.length) return `<section class="card"><div class="section-kicker">Road Conditions</div><h2>Current Road Closures</h2><p class="small">TomTom was checked successfully and reported zero qualifying current road closures in the monitored Pune District area.</p></section>`;
   return `<section class="card"><div class="section-kicker">Road Conditions</div><h2>Current Road Closures</h2>
     <p><strong>${closures.length} closure${closures.length === 1 ? "" : "s"} currently reported.</strong> Analyse a journey to check which ones may affect your route.</p>
     <details><summary>View reported closures</summary><ul class="compact-list">${closures.slice(0, 15).map(closure => `<li><strong>${escapeHtml(closure.affectedArea || closure.title.replace(/^Traffic:\s*/i, ""))}</strong>${closure.lastVerifiedAt ? ` · verified ${relativeTime(closure.lastVerifiedAt)}` : ""}</li>`).join("")}</ul>${closures.length > 15 ? `<p class="small">Showing 15 highest-priority closures. Journey analysis checks the current route-specific feed.</p>` : ""}</details>
@@ -69,9 +73,11 @@ function bindJourneyControls() {
   document.getElementById("journeyDestinationClear")?.addEventListener("click", () => clearLocation("destination"));
   document.getElementById("journeyCurrentLocation")?.addEventListener("click", useCurrentLocation);
   document.getElementById("journeyDeparture")?.addEventListener("change", event => {
+    invalidateAnalysis("Journey inputs changed. Analyse again for current conditions.");
     const custom = document.getElementById("journeyCustomTime");
     if (custom) custom.hidden = event.target.value !== "custom";
   });
+  document.getElementById("journeyCustomTime")?.addEventListener("change", () => invalidateAnalysis("Departure time changed. Analyse again for current conditions."));
   document.getElementById("journeyBtn")?.addEventListener("click", analyseJourney);
 }
 
@@ -81,27 +87,33 @@ function clearLocation(type) {
   const input = document.getElementById(id);
   if (input) { input.value = ""; input.focus(); }
   showSuggestions(document.getElementById(`${id}Suggestions`), []);
-  analysedRoutes = [];
-  renderResultsIntoPage();
-  setStatus("");
+  invalidateAnalysis("");
 }
 
 function handleLocationInput(event, type) {
   const input = event.target;
   if (type === "start") selectedStart = null; else selectedDestination = null;
-  clearTimeout(searchTimer);
+  invalidateAnalysis("Journey inputs changed. Select a suggestion and analyse again.");
+  searchControllers[type]?.abort();
+  const sequence = ++searchSequences[type];
+  clearTimeout(searchTimers[type]);
   const container = document.getElementById(`${input.id}Suggestions`);
   if (input.value.trim().length < 2) { showSuggestions(container, []); return; }
-  searchTimer = setTimeout(async () => {
+  searchTimers[type] = setTimeout(async () => {
+    const query = input.value.trim();
+    const controller = new AbortController();
+    searchControllers[type] = controller;
     try {
-      const results = await searchPlaces(input.value);
+      const results = await searchPlaces(query, { signal: controller.signal });
+      if (sequence !== searchSequences[type] || input.value.trim() !== query) return;
       showSuggestions(container, results, place => {
         if (type === "start") selectedStart = place; else selectedDestination = place;
         input.value = place.label;
         showSuggestions(container, []);
-        setStatus("");
+        invalidateAnalysis("Location selected. Analyse the journey for current conditions.");
       });
     } catch (error) {
+      if (controller.signal.aborted || sequence !== searchSequences[type]) return;
       showSuggestions(container, []);
       setStatus(`Location search unavailable: ${error.message}`, "error");
     }
@@ -123,7 +135,7 @@ async function useCurrentLocation() {
       selectedStart = await reverseGeocode(position.coords.latitude, position.coords.longitude);
       const input = document.getElementById("journeyStart");
       if (input) input.value = selectedStart.label;
-      setStatus("Current location selected.", "success");
+      invalidateAnalysis("Current location selected. Analyse the journey for current conditions.");
     } catch (error) { setStatus(`Location found, but its address could not be loaded: ${error.message}`, "error"); }
   }, () => setStatus("Location permission was denied or unavailable. Enter your start location manually.", "error"), { enableHighAccuracy: true, timeout: 12000, maximumAge: 60000 });
 }
@@ -142,15 +154,16 @@ async function analyseJourney() {
     let trafficIncidents = [];
     let routeWeatherById = {};
     const warnings = [];
+    const dataAvailability = { trafficIncidents: true, routeWeather: true };
     try { trafficIncidents = await trafficIncidentsForRoutes(routes); }
-    catch (error) { warnings.push("Traffic incidents could not be refreshed."); }
+    catch (error) { dataAvailability.trafficIncidents = false; warnings.push("Traffic incidents and road closures could not be refreshed."); }
     try {
       const weatherResults = await Promise.all(routes.map(route => fetchRouteWeather(route.points || [])));
       routeWeatherById = Object.fromEntries(routes.map((route, index) => [route.id, weatherResults[index]]));
     }
-    catch (error) { warnings.push("Route weather could not be refreshed; the latest scheduled weather was used."); }
-    analysedRoutes = analyseJourneyRoutes(routes, { trafficIncidents, routeWeatherById, environmental: state.environmental, alerts: state.alerts, incidents: state.incidents });
-    setStatus(`${analysedRoutes.length} route${analysedRoutes.length === 1 ? "" : "s"} analysed with fresh traffic incidents and route weather.${warnings.length ? ` ${warnings.join(" ")}` : ""}`, warnings.length ? "warning" : "success");
+    catch (error) { dataAvailability.routeWeather = false; warnings.push("Route weather could not be refreshed."); }
+    analysedRoutes = analyseJourneyRoutes(routes, { trafficIncidents, routeWeatherById, dataAvailability, environmental: state.environmental, alerts: state.alerts, incidents: state.incidents });
+    setStatus(warnings.length ? `${analysedRoutes.length} route option${analysedRoutes.length === 1 ? "" : "s"} loaded, but Journey Suitability is withheld. ${warnings.join(" ")}` : `${analysedRoutes.length} route${analysedRoutes.length === 1 ? "" : "s"} analysed with fresh traffic incidents and route weather.`, warnings.length ? "warning" : "success");
     renderResultsIntoPage();
   } catch (error) {
     setStatus(`Journey analysis unavailable: ${error.message} No suitability score has been fabricated.`, "error");
@@ -186,7 +199,7 @@ function renderRoute(route) {
     <h2>${escapeHtml(route.label)}</h2>
     ${(route.comparisonLabels || []).length ? `<div class="route-comparison-labels">${route.comparisonLabels.map(label => `<span>${escapeHtml(label)}</span>`).join("")}</div>` : ""}
     <div class="grid journey-metrics">
-      <div class="metric"><strong>${score.score}/100</strong><span>Journey Suitability</span></div>
+      <div class="metric"><strong>${score.score === null ? "Not scored" : `${score.score}/100`}</strong><span>Journey Suitability</span></div>
       <div class="metric"><strong>${escapeHtml(score.label)}</strong><span>Recommendation</span></div>
       <div class="metric"><strong>${duration} min</strong><span>Estimated travel time (with current traffic)</span></div>
       <div class="metric"><strong>${delay} min</strong><span>Traffic delay</span></div>
@@ -195,11 +208,13 @@ function renderRoute(route) {
     </div>
     <p><strong>${escapeHtml(score.recommendation)}</strong></p>
     <ul class="compact-list">${score.reasons.map(reason => `<li>${escapeHtml(reason)}</li>`).join("")}</ul>
-    <a class="primary-btn navigation-link" href="${escapeAttr(navigationUrl)}" target="_blank" rel="noopener">Navigate this route</a>
+    <a class="primary-btn navigation-link" href="${escapeAttr(navigationUrl)}" target="_blank" rel="noopener">Open route in Google Maps</a>
+    <p class="small">Google Maps recalculates the route from the supplied origin, destination and guide points. Its final path may differ from the TomTom route analysed above; re-check conditions if it changes materially.</p>
   </article>`;
 }
 
 function renderResultsIntoPage() { const results = document.getElementById("journeyResults"); if (results) results.innerHTML = renderResults(); }
+function invalidateAnalysis(message) { analysedRoutes = []; renderResultsIntoPage(); setStatus(message); }
 function setStatus(message, kind = "info") { statusMessage = message; statusKind = kind; const element = document.getElementById("journeyStatus"); if (element) { element.textContent = message; element.className = `journey-status ${kind}`; } }
 function buildNavigationUrl(route) {
   const params = new URLSearchParams({ api: "1", origin: `${route.start.lat},${route.start.lon}`, destination: `${route.destination.lat},${route.destination.lon}`, travelmode: "driving" });

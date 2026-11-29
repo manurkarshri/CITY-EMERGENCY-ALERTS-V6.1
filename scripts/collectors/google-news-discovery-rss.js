@@ -89,6 +89,7 @@ export async function materializeGoogleDiscoveries(discoveries = [], checkedAt =
   for (const discovery of discoveries) {
     const publishedAt = new Date(discovery.publishedAt);
     if (!Number.isFinite(publishedAt.getTime()) || new Date(checkedAt) - publishedAt > 72 * 36e5) continue;
+    if (new Date(publishedAt.getTime() + incidentFreshnessHours(discovery) * 36e5) <= new Date(checkedAt)) continue;
     const location = await detectLocality(localitySearchText(discovery.title));
     items.push({
       eventKind: "incident", sourceId: discovery.publisherId, collectionSourceId: "google_news_discovery", upstreamId: discovery.id,

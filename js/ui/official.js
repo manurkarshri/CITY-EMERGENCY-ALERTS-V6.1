@@ -11,6 +11,7 @@ export const OFFICIAL_SOURCE_GROUPS = [
   ]],
   ["Rivers and dams", [
     ["Maharashtra WRD RTDAS", "https://mahahp.gov.in/RTDAS_backgd.aspx", "maharashtra_rtdas", "Live river and dam readings used by this app"],
+    ["Maharashtra WRD Pravah Daily Storage", "https://mwrdpravah.in/damsafety/control/pdfLatestReportEng", "maharashtra_pravah", "Official daily dam-storage report used when current"],
     ["Maharashtra Water Resources Department", "https://wrd.mahaonline.gov.in/", null, "State water-resource authority"],
     ["Central Water Commission", "https://cwc.gov.in/", null, "National river and flood authority"],
     ["CWC Flood Forecast", "https://ffs.india-water.gov.in/", null, "Flood forecasting and river information"],

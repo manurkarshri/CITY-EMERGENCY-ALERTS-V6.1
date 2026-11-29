@@ -1,5 +1,8 @@
 import { classifyLifeSafetyText } from "../intelligence/life-safety-classification.js";
-const FEED_URL = "https://indianexpress.com/section/cities/pune/feed/";
+// The publisher RSS currently returns HTTP 403 to automated clients. Google's
+// public News RSS index is an authorized discovery path and retains the
+// original Indian Express article link without bypassing publisher controls.
+const FEED_URL = "https://news.google.com/rss/search?q=site%3Aindianexpress.com%2Farticle%2Fcities%2Fpune%20Pune&hl=en-IN&gl=IN&ceid=IN%3Aen";
 
 export async function fetchIndianExpressIncidents(options = {}) {
   const fetchImpl = options.fetchImpl || globalThis.fetch;
@@ -8,13 +11,13 @@ export async function fetchIndianExpressIncidents(options = {}) {
   const timeout = setTimeout(() => controller.abort(), options.timeoutMs || 20000);
   try {
     const response = await fetchImpl(FEED_URL, { headers: { "User-Agent": "CITY-EMERGENCY-ALERTS/6.1" }, signal: controller.signal });
-    if (!response.ok) throw new Error(`Indian Express RSS request failed with HTTP ${response.status}`);
+    if (!response.ok) throw new Error(`Indian Express indexed RSS request failed with HTTP ${response.status}`);
     return normalizeIndianExpressRss(await response.text(), checkedAt);
   } finally { clearTimeout(timeout); }
 }
 
 export function normalizeIndianExpressRss(xml, checkedAt) {
-  if (!/<rss\b/i.test(xml || "")) throw new Error("Indian Express returned an invalid RSS document");
+  if (!/<rss\b/i.test(xml || "")) throw new Error("Indian Express indexed RSS returned an invalid document");
   return [...String(xml).matchAll(/<item\b[^>]*>([\s\S]*?)<\/item>/gi)].map(match => parseItem(match[1], checkedAt)).filter(Boolean);
 }
 
@@ -25,7 +28,8 @@ function parseItem(xml, checkedAt) {
   const publishedAt = isoDate(field(xml, "pubDate"));
   if (!classification || !publishedAt || new Date(checkedAt) - new Date(publishedAt) > 24 * 36e5) return null;
   return { sourceId: "indian_express_pune", title: `Developing: ${title}`, summary: description || title, category: classification.category,
-    severity: classification.severity, source: "Indian Express Pune", sourceTrust: "B", link: field(xml, "link"), publishedAt,
+    severity: classification.severity, source: "Indian Express Pune (via Google News index)", sourceTrust: "B", link: field(xml, "link"), publishedAt,
+    collectionProvider: "Google News RSS publisher index",
     lastUpdated: publishedAt, sourceCheckedAt: checkedAt, lastVerifiedAt: checkedAt,
     expiresAt: new Date(new Date(publishedAt).getTime() + (classification.severity === "watch" ? 24 : 12) * 36e5).toISOString() };
 }

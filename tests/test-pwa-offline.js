@@ -15,3 +15,4 @@ assert(app.includes('updateViaCache: "none"') && app.includes("registration.upda
 assert(app.includes('window.addEventListener("focus", checkForUpdate)') && app.includes('visibilitychange'), "Installed PWA must check for updates when users return to it");
 assert(connectivity.includes("You are offline. Showing the last safely cached intelligence."), "Offline status must explain cached intelligence");
 assert(connectivity.includes("window.addEventListener(\"online\""), "Connectivity module must refresh when online");
+assert(connectivity.includes("connectivity-check") && connectivity.includes("probeOrigin"), "Offline status must verify origin reachability instead of trusting navigator.onLine alone");

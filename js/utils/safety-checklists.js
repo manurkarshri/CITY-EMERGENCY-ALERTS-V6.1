@@ -41,6 +41,28 @@ export const SAFETY_CHECKLISTS = [
     ]
   },
   {
+    id: "heatwave",
+    label: "Heatwave",
+    items: [
+      "Drink water regularly even if you do not feel thirsty.",
+      "Avoid strenuous outdoor activity during the hottest part of the day.",
+      "Wear light clothing and use shade, a hat or an umbrella outdoors.",
+      "Check children, older adults and people who are unwell or living alone.",
+      "Seek urgent medical help for confusion, fainting, very hot skin or breathing difficulty."
+    ]
+  },
+  {
+    id: "earthquake",
+    label: "Earthquake",
+    items: [
+      "Drop to your hands and knees, cover your head and neck, and hold on.",
+      "Stay away from windows, unsecured furniture and exterior walls.",
+      "If outdoors, move to an open area away from buildings, trees and power lines.",
+      "After shaking stops, use stairs, check for injuries and expect aftershocks.",
+      "Do not enter a visibly damaged building until authorities declare it safe."
+    ]
+  },
+  {
     id: "emergency-kit",
     label: "Emergency kit",
     items: [
@@ -48,6 +70,17 @@ export const SAFETY_CHECKLISTS = [
       "Keep a torch, power bank, spare batteries and a whistle accessible.",
       "Store ID copies and essential contacts in a waterproof pouch.",
       "Plan a safe meeting point and know how to contact family members."
+    ]
+  },
+  {
+    id: "family-check",
+    label: "Family check",
+    items: [
+      "Confirm every household member is safe and note anyone who needs assistance.",
+      "Use a pre-agreed out-of-area contact if local phone networks are congested.",
+      "Confirm the family meeting point and an alternative location.",
+      "Keep children's, older adults' and pets' essential medicines and needs ready.",
+      "Share only verified official updates and avoid forwarding rumours."
     ]
   }
 ];

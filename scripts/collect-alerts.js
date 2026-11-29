@@ -10,6 +10,7 @@ import { readJson, writeJson } from "./lib/io.js";
 import { log } from "./lib/logger.js";
 import { summarizeCollection } from "./collectors/collection-health.js";
 import { classifyQualifyingMediaArticle } from "./intelligence/media-article-qualification.js";
+import { incidentFreshnessHours } from "./intelligence/life-safety-classification.js";
 
 const previous = await readJson("data/raw-events.json", { items: [] });
 const checkedAt = new Date().toISOString();
@@ -67,8 +68,14 @@ try {
   const verifiedDiscoveries = corroborateGoogleDiscoveries(discoveries, items);
   const developingIncidents = await materializeGoogleDiscoveries(verifiedDiscoveries, checkedAt);
   items.push(...developingIncidents);
-  discoveryData = { ...discoveryData, status: "healthy", items: verifiedDiscoveries, collectedItems: discoveries.length, qualifiedItems: developingIncidents.length };
-  sourceStates.push({ id: "google_news_discovery", name: "Google News trusted-media discovery", status: "healthy", sourceCheckedAt: checkedAt, lastSuccessfulAt: checkedAt, error: null, itemsCollected: discoveries.length, itemsQualified: developingIncidents.length });
+  const materializedIds = new Set(developingIncidents.map(item => item.upstreamId));
+  const auditedDiscoveries = verifiedDiscoveries.map(discovery => ({
+    ...discovery,
+    finalDecision: materializedIds.has(discovery.id) ? "materialized" : "rejected",
+    rejectionReason: materializedIds.has(discovery.id) ? null : discoveryRejectionReason(discovery, checkedAt)
+  }));
+  discoveryData = { ...discoveryData, generatedAt: checkedAt, status: "healthy", items: auditedDiscoveries, collectedItems: discoveries.length, qualifiedItems: verifiedDiscoveries.length, materializedItems: developingIncidents.length };
+  sourceStates.push({ id: "google_news_discovery", name: "Google News trusted-media discovery", status: "healthy", sourceCheckedAt: checkedAt, lastSuccessfulAt: checkedAt, error: null, itemsCollected: discoveries.length, itemsQualified: verifiedDiscoveries.length, itemsMaterialized: developingIncidents.length });
 } catch (error) {
   const preserved = preservedItems(previous.items, "google_news_discovery");
   items.push(...preserved);
@@ -79,3 +86,12 @@ await writeJson("data/google-news-discovery.json", discoveryData);
 await writeJson("data/raw-events.json", { schemaVersion: "6.1.0", mode: "live", status: collectionHealth.status,
   sourceCheckedAt: checkedAt, lastSuccessfulAt: successful ? checkedAt : previous.lastSuccessfulAt || null, error: collectionHealth.error, optionalErrors: collectionHealth.optionalErrors, sources: sourceStates, items });
 log("Live alert and incident collection completed.", { activeItems: items.length, successfulSources: successful, errors: errors.length });
+
+function discoveryRejectionReason(discovery, now) {
+  const published = new Date(discovery.publishedAt);
+  if (!Number.isFinite(published.getTime())) return "invalid_published_timestamp";
+  if (new Date(now) - published > 72 * 36e5) return "older_than_discovery_window_72h";
+  const hours = incidentFreshnessHours(discovery);
+  if (new Date(published.getTime() + hours * 36e5) <= new Date(now)) return `expired_by_category_policy_${hours}h`;
+  return "not_materialized_unknown";
+}

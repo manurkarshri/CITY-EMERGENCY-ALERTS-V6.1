@@ -8,7 +8,7 @@ export function tomTomConfigured() {
 export async function searchPlaces(query, options = {}) {
   const text = String(query || "").trim();
   if (text.length < 2) return [];
-  const payload = await request(buildSearchUrl(text, { ...options, key: requireKey() }));
+  const payload = await request(buildSearchUrl(text, { ...options, key: requireKey() }), 15000, options.signal);
   return normalizeSearchResults(payload);
 }
 
@@ -107,8 +107,10 @@ export function normalizeRoutes(payload = {}, start, destination) {
   });
 }
 
-async function request(url, timeoutMs = 15000) {
+async function request(url, timeoutMs = 15000, externalSignal) {
   const controller = new AbortController();
+  const abort = () => controller.abort();
+  externalSignal?.addEventListener("abort", abort, { once: true });
   const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
     const response = await fetch(url, { signal: controller.signal });
@@ -119,6 +121,7 @@ async function request(url, timeoutMs = 15000) {
     throw error;
   } finally {
     clearTimeout(timer);
+    externalSignal?.removeEventListener("abort", abort);
   }
 }
 
