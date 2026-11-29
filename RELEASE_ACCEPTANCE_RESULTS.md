@@ -53,7 +53,7 @@ The candidate is not production-ready. Repository checks pass and the corrected 
 | PER-01–PER-02, PER-06 | Load/responsiveness/accessibility are acceptable | Basic responsive and labelled-control inspection passed; timing, keyboard and assistive-technology matrix incomplete. | NOT TESTED |
 | PER-03 | Scheduled workflow runs and commits generated data | Controlled run `46252593384` passed the complete collect → validate → commit → package → deploy chain after deployment jobs were separated to eliminate an artifact-visibility race. | PASS |
 | PER-04 | Schedule delay displays actual source freshness | UI displays actual timestamps, and observations retain source age/status. Cadence over the full seven-day window remains incomplete. | NOT TESTED |
-| PER-05 | PWA update activates cleanly | Cache name is `city-emergency-alerts-v6-1-20261129-stabilization-2`; offline installation/revisit passes, but an installed-client upgrade across deployed versions has not yet been observed. | NOT TESTED |
+| PER-05 | PWA update activates cleanly | A real browser installed the pre-stabilization build and service worker, the served files were replaced with the stabilization build, and reload activated the new cache/content automatically. All eight new checklist categories rendered and the browser recorded no console errors. Cache name: `city-emergency-alerts-v6-1-20261129-stabilization-2`. | PASS |
 
 ## Automated and live validation executed
 
