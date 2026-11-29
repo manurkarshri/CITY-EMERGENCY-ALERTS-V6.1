@@ -1,9 +1,9 @@
 {
   "schemaVersion": "6.1.0",
   "windowStartedAt": "2026-11-29T06:41:37.308Z",
-  "generatedAt": "2026-11-29T10:30:35.093Z",
+  "generatedAt": "2026-11-29T13:07:13.125Z",
   "requiredWindowHours": 168,
-  "observedWindowHours": 3.8,
+  "observedWindowHours": 6.4,
   "observations": [
     {
       "observedAt": "2026-11-29T06:41:37.308Z",
@@ -459,6 +459,122 @@
           "lastSuccessfulAt": "2026-11-29T10:30:08.170Z",
           "ageMinutes": 0,
           "error": "Pravah: Command failed: curl -fL --connect-timeout 15 --max-time 45 --user-agent CITY-EMERGENCY-ALERTS/6.1 https://mwrdpravah.in/damsafety/control/pdfLatestReportEng\n  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current\n                                 Dload  Upload  Total   Spent   Left   Speed\n\r  0      0   0      0   0      0      0      0                              0\r  0      0   0      0   0      0      0      0           00:01              0\r  0      0   0      0   0      0      0      0           00:02              0\r  0      0   0      0   0      0      0      0           00:03              0\r  0      0   0      0   0      0      0      0           00:04              0\r  0      0   0      0   0      0      0      0           00:05              0\r  0      0   0      0   0      0      0      0           00:06              0\r  0      0   0      0   0      0      0      0           00:07              0\r  0      0   0      0   0      0      0      0           00:08              0\r  0      0   0      0   0      0      0      0           00:09              0\r  0      0   0      0   0      0      0      0           00:10              0\r  0      0   0      0   0      0      0      0           00:11              0\r  0      0   0      0   0      0      0      0           00:12              0\r  0      0   0      0   0      0      0      0           00:13              0\r  0      0   0      0   0      0      0      0           00:14              0\ncurl: (28) Connection timed out after 15001 milliseconds\n"
+        }
+      ],
+      "counts": {
+        "alerts": 0,
+        "incidents": 0,
+        "googleDiscoveries": 1,
+        "googleMaterialized": 0,
+        "googleRejected": 1
+      }
+    },
+    {
+      "observedAt": "2026-11-29T13:07:13.125Z",
+      "sources": [
+        {
+          "id": "open_meteo",
+          "status": "healthy",
+          "sourceCheckedAt": "2026-11-29T13:06:37.527Z",
+          "lastSuccessfulAt": "2026-11-29T13:06:37.527Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "maharashtra_rtdas",
+          "status": "stale",
+          "sourceCheckedAt": "2026-11-29T13:06:40.803Z",
+          "lastSuccessfulAt": "2026-11-29T13:06:40.803Z",
+          "ageMinutes": 1,
+          "error": "RTDAS responded, but all configured readings are older than the freshness limit."
+        },
+        {
+          "id": "maharashtra_pravah",
+          "status": "stale",
+          "sourceCheckedAt": "2026-11-29T13:06:40.803Z",
+          "lastSuccessfulAt": "2026-11-29T10:30:08.170Z",
+          "ageMinutes": 157,
+          "error": "Pravah daily report request timed out."
+        },
+        {
+          "id": "event_feeds",
+          "status": "healthy",
+          "sourceCheckedAt": "2026-11-29T13:06:37.844Z",
+          "lastSuccessfulAt": "2026-11-29T13:06:37.844Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "imd_nowcast",
+          "status": "healthy",
+          "sourceCheckedAt": "2026-11-29T13:06:37.844Z",
+          "lastSuccessfulAt": "2026-11-29T13:06:37.844Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "ndma_sachet",
+          "status": "healthy",
+          "sourceCheckedAt": "2026-11-29T13:06:37.844Z",
+          "lastSuccessfulAt": "2026-11-29T13:06:37.844Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "indian_express_pune",
+          "status": "healthy",
+          "sourceCheckedAt": "2026-11-29T13:06:37.844Z",
+          "lastSuccessfulAt": "2026-11-29T13:06:37.844Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "hindustan_times_pune",
+          "status": "healthy",
+          "sourceCheckedAt": "2026-11-29T13:06:37.844Z",
+          "lastSuccessfulAt": "2026-11-29T13:06:37.844Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "pune_metro",
+          "status": "healthy",
+          "sourceCheckedAt": "2026-11-29T13:06:37.844Z",
+          "lastSuccessfulAt": "2026-11-29T13:06:37.844Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "free_news_api",
+          "status": "healthy",
+          "sourceCheckedAt": "2026-11-29T13:06:37.844Z",
+          "lastSuccessfulAt": "2026-11-29T13:06:37.844Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "newsdata_io",
+          "status": "healthy",
+          "sourceCheckedAt": "2026-11-29T13:06:37.844Z",
+          "lastSuccessfulAt": "2026-11-29T13:06:37.844Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "google_news_discovery",
+          "status": "healthy",
+          "sourceCheckedAt": "2026-11-29T13:06:37.844Z",
+          "lastSuccessfulAt": "2026-11-29T13:06:37.844Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "river_dam_feeds",
+          "status": "stale",
+          "sourceCheckedAt": "2026-11-29T13:06:40.803Z",
+          "lastSuccessfulAt": "2026-11-29T13:06:40.803Z",
+          "ageMinutes": 1,
+          "error": "Pravah: Pravah daily report request timed out."
         }
       ],
       "counts": {
