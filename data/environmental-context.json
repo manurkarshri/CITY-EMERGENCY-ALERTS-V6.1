@@ -1,10 +1,10 @@
 {
   "schemaVersion": "6.1.0",
-  "generatedAt": "2026-11-29T18:57:43.846Z",
+  "generatedAt": "2026-11-29T19:02:35.340Z",
   "weatherSource": {
     "status": "current",
-    "sourceCheckedAt": "2026-11-29T18:57:14.840Z",
-    "lastSuccessfulAt": "2026-11-29T18:57:14.840Z",
+    "sourceCheckedAt": "2026-11-29T19:02:06.027Z",
+    "lastSuccessfulAt": "2026-11-29T19:02:06.027Z",
     "staleAfterMinutes": 60,
     "attribution": {
       "name": "Open-Meteo",
@@ -14,12 +14,12 @@
   },
   "riverSource": {
     "status": "stale",
-    "sourceCheckedAt": "2026-11-29T18:57:17.718Z",
-    "lastSuccessfulAt": "2026-11-29T18:57:17.718Z",
+    "sourceCheckedAt": "2026-11-29T19:02:09.210Z",
+    "lastSuccessfulAt": "2026-11-29T19:02:09.210Z",
     "error": "Pravah: Pravah daily report request timed out."
   },
   "weatherIntelligence": {
-    "generatedAt": "2026-11-29T18:57:43.845Z",
+    "generatedAt": "2026-11-29T19:02:35.339Z",
     "regions": {
       "pune_city": {
         "label": "Pune City",
@@ -27,16 +27,16 @@
         "longitude": 73.86876,
         "source": "Open-Meteo",
         "sourceUrl": "https://open-meteo.com/",
-        "sourceCheckedAt": "2026-11-29T18:57:14.840Z",
-        "observedAt": "2026-11-30T00:15:00+05:30",
-        "temp": 22.7,
+        "sourceCheckedAt": "2026-11-29T19:02:06.027Z",
+        "observedAt": "2026-11-30T00:30:00+05:30",
+        "temp": 22.5,
         "currentRain": 0,
         "rain6h": 0,
         "rain24h": 0,
         "precipitationProbability": 0,
-        "wind": 7.6,
-        "gust": 7.6,
-        "humidity": 55,
+        "wind": 7.2,
+        "gust": 7.2,
+        "humidity": 56,
         "visibility": 11.1,
         "weatherCode": 1,
         "rainRisk": "Minimal",
@@ -54,18 +54,18 @@
         "longitude": 73.76471,
         "source": "Open-Meteo",
         "sourceUrl": "https://open-meteo.com/",
-        "sourceCheckedAt": "2026-11-29T18:57:14.840Z",
-        "observedAt": "2026-11-30T00:15:00+05:30",
-        "temp": 22.1,
+        "sourceCheckedAt": "2026-11-29T19:02:06.027Z",
+        "observedAt": "2026-11-30T00:30:00+05:30",
+        "temp": 21.8,
         "currentRain": 0,
         "rain6h": 0,
         "rain24h": 0,
         "precipitationProbability": 0,
-        "wind": 4.3,
-        "gust": 4.3,
-        "humidity": 61,
+        "wind": 4.7,
+        "gust": 4.7,
+        "humidity": 62,
         "visibility": 11.1,
-        "weatherCode": 1,
+        "weatherCode": 2,
         "rainRisk": "Minimal",
         "windRisk": "Minimal",
         "visibilityRisk": "Minimal",
@@ -81,16 +81,16 @@
         "longitude": 73.86876,
         "source": "Open-Meteo",
         "sourceUrl": "https://open-meteo.com/",
-        "sourceCheckedAt": "2026-11-29T18:57:14.840Z",
-        "observedAt": "2026-11-30T00:15:00+05:30",
-        "temp": 22.7,
+        "sourceCheckedAt": "2026-11-29T19:02:06.027Z",
+        "observedAt": "2026-11-30T00:30:00+05:30",
+        "temp": 22.5,
         "currentRain": 0,
         "rain6h": 0,
         "rain24h": 0,
         "precipitationProbability": 0,
-        "wind": 7.6,
-        "gust": 7.6,
-        "humidity": 55,
+        "wind": 7.2,
+        "gust": 7.2,
+        "humidity": 56,
         "visibility": 11.1,
         "weatherCode": 1,
         "rainRisk": "Minimal",
@@ -108,15 +108,15 @@
         "longitude": 73.51617,
         "source": "Open-Meteo",
         "sourceUrl": "https://open-meteo.com/",
-        "sourceCheckedAt": "2026-11-29T18:57:14.840Z",
-        "observedAt": "2026-11-30T00:15:00+05:30",
+        "sourceCheckedAt": "2026-11-29T19:02:06.027Z",
+        "observedAt": "2026-11-30T00:30:00+05:30",
         "temp": 20.5,
         "currentRain": 0,
         "rain6h": 0,
         "rain24h": 0,
         "precipitationProbability": 0,
-        "wind": 7.6,
-        "gust": 7.6,
+        "wind": 7.2,
+        "gust": 7.2,
         "humidity": 77,
         "visibility": 10.7,
         "weatherCode": 2,
@@ -135,15 +135,15 @@
         "longitude": 73.451324,
         "source": "Open-Meteo",
         "sourceUrl": "https://open-meteo.com/",
-        "sourceCheckedAt": "2026-11-29T18:57:14.840Z",
-        "observedAt": "2026-11-30T00:15:00+05:30",
+        "sourceCheckedAt": "2026-11-29T19:02:06.027Z",
+        "observedAt": "2026-11-30T00:30:00+05:30",
         "temp": 21,
         "currentRain": 0,
         "rain6h": 0,
         "rain24h": 0,
         "precipitationProbability": 0,
-        "wind": 6.8,
-        "gust": 6.8,
+        "wind": 7.2,
+        "gust": 7.2,
         "humidity": 72,
         "visibility": 10.1,
         "weatherCode": 2,
@@ -160,7 +160,7 @@
   },
   "riverIntelligence": [],
   "seasonalIntelligence": {
-    "generatedAt": "2026-11-29T18:57:43.846Z",
+    "generatedAt": "2026-11-29T19:02:35.340Z",
     "activeSeason": "winter",
     "priorityHazards": [
       "fog",
@@ -171,7 +171,7 @@
     "advice": "Monitor fog, low visibility, cold wave and air quality."
   },
   "geographicIntelligence": {
-    "generatedAt": "2026-11-29T18:57:43.846Z",
+    "generatedAt": "2026-11-29T19:02:35.339Z",
     "model": "administrative-ui-operational-backend",
     "operationalZones": {
       "river_corridors": [
@@ -252,9 +252,11 @@
     "note": "UI remains Region → Taluka → Locality. Operational geography is used only by intelligence engines."
   },
   "criticalInfrastructure": {
-    "generatedAt": "2026-11-29T18:57:43.846Z",
+    "generatedAt": "2026-11-29T19:02:35.340Z",
     "mode": "on-demand",
-    "relevantDomains": [],
+    "relevantDomains": [
+      "highways"
+    ],
     "infrastructure": {
       "highways": [
         "Mumbai-Pune Expressway",
@@ -288,11 +290,13 @@
     }
   },
   "environmentalImpact": {
-    "generatedAt": "2026-11-29T18:57:43.846Z",
+    "generatedAt": "2026-11-29T19:02:35.340Z",
     "riskLevel": "Normal",
-    "impacts": [],
-    "citizenSummary": "No major environmental disruption indicated from current data.",
+    "impacts": [
+      "2 active transport-related event(s) may affect travel."
+    ],
+    "citizenSummary": "2 active transport-related event(s) may affect travel.",
     "seasonalContext": "winter"
   },
-  "story": "No major environmental disruption indicated from current data."
+  "story": "2 active transport-related event(s) may affect travel."
 }
