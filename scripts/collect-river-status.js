@@ -2,6 +2,7 @@ import { readJson, writeJson } from "./lib/io.js";
 import { log } from "./lib/logger.js";
 import { fetchRtdasPage, parseRtdasRiverPage, parseRtdasReservoirPage } from "./collectors/maharashtra-rtdas.js";
 import { fetchPravahDailyReport, extractPravahPdfText, parsePravahDailyReport } from "./collectors/maharashtra-pravah.js";
+import { compactOperationalError } from "./lib/operational-error.js";
 
 const config = await readJson("config/river-sources.config.json", {});
 const previous = await readJson("data/river-status.json", { items: [] });
@@ -28,10 +29,11 @@ try {
   setHealth("maharashtra_rtdas", "Maharashtra WRD River & Dam RTDAS", current ? "healthy" : "stale", checkedAt, current ? null : "RTDAS responded, but all configured readings are older than the freshness limit.");
   log("Maharashtra RTDAS river collection completed.", { items: rtdasItems.length, current });
 } catch (error) {
+  const message = compactOperationalError(error, "RTDAS request failed.");
   rtdasItems = markPreservedStale((previous.items || []).filter(item => item.source === "Maharashtra WRD RTDAS"));
-  errors.push(`RTDAS: ${error.message}`);
-  setHealth("maharashtra_rtdas", "Maharashtra WRD River & Dam RTDAS", rtdasItems.length ? "stale" : "unavailable", previous.lastSuccessfulAt || null, error.message);
-  log("Maharashtra RTDAS collection failed; preserving last successful data.", { error: error.message });
+  errors.push(`RTDAS: ${message}`);
+  setHealth("maharashtra_rtdas", "Maharashtra WRD River & Dam RTDAS", rtdasItems.length ? "stale" : "unavailable", previous.lastSuccessfulAt || null, message);
+  log("Maharashtra RTDAS collection failed; preserving last successful data.", { error: message });
 }
 
 try {
@@ -44,10 +46,11 @@ try {
   setHealth("maharashtra_pravah", "Maharashtra WRD Pravah Daily Storage", current ? "healthy" : "stale", checkedAt, current ? null : `Latest official daily report is dated ${parsed.reportDay}.`);
   log("Maharashtra Pravah daily storage collection completed.", { items: pravahItems.length, current, reportDay: parsed.reportDay });
 } catch (error) {
+  const message = compactOperationalError(error, "Pravah daily report request failed.");
   pravahItems = markPreservedStale((previous.items || []).filter(item => item.source === "Maharashtra WRD Pravah Daily Report"));
-  errors.push(`Pravah: ${error.message}`);
-  setHealth("maharashtra_pravah", "Maharashtra WRD Pravah Daily Storage", pravahItems.length ? "stale" : "unavailable", previous.lastSuccessfulAt || null, error.message);
-  log("Maharashtra Pravah collection failed; preserving last successful data.", { error: error.message });
+  errors.push(`Pravah: ${message}`);
+  setHealth("maharashtra_pravah", "Maharashtra WRD Pravah Daily Storage", pravahItems.length ? "stale" : "unavailable", previous.lastSuccessfulAt || null, message);
+  log("Maharashtra Pravah collection failed; preserving last successful data.", { error: message });
 }
 
 const items = mergeOfficialItems(rtdasItems, pravahItems);

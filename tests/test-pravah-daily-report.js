@@ -1,7 +1,10 @@
 import { parsePravahDailyReport } from "../scripts/collectors/maharashtra-pravah.js";
 import { buildRiverIntelligence } from "../scripts/environment/river-intelligence.js";
+import { compactOperationalError } from "../scripts/lib/operational-error.js";
 
 function assert(condition, message) { if (!condition) throw new Error(message); }
+
+assert(compactOperationalError(new Error("Command failed: curl\ncurl: (28) Connection timed out after 15001 milliseconds"), "Pravah daily report request failed.") === "Pravah daily report request timed out.", "Pravah timeout diagnostics must be compact");
 
 const text = `
 Status as on Date : 26/07/2026
