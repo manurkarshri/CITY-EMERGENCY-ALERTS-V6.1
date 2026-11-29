@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-11-29T10:11:16.424Z",
+  "generatedAt": "2026-11-29T10:30:34.956Z",
   "status": "healthy",
   "journeys": [
     {
@@ -8,7 +8,7 @@
       "start": "Kharadi",
       "destination": "Hinjawadi",
       "departure": "now",
-      "generatedAt": "2026-11-29T10:11:16.424Z",
+      "generatedAt": "2026-11-29T10:30:34.956Z",
       "bestRoute": {
         "id": "kharadi-hinjawadi-nh48",
         "label": "Kharadi to Hinjawadi via NH48",
@@ -146,7 +146,7 @@
       "start": "Pune",
       "destination": "Lonavala",
       "departure": "now",
-      "generatedAt": "2026-11-29T10:11:16.424Z",
+      "generatedAt": "2026-11-29T10:30:34.956Z",
       "bestRoute": {
         "id": "pune-lonavala-expressway",
         "label": "Pune to Lonavala via Mumbai-Pune Expressway",
@@ -239,7 +239,7 @@
       "start": "Swargate",
       "destination": "Sinhagad Road",
       "departure": "now",
-      "generatedAt": "2026-11-29T10:11:16.424Z",
+      "generatedAt": "2026-11-29T10:30:34.956Z",
       "bestRoute": {
         "id": "swargate-sinhagad-road",
         "label": "Swargate to Sinhagad Road",
@@ -268,67 +268,18 @@
         "mapsQuery": "Swargate to Sinhagad Road Dhayari",
         "routeType": "known-corridor",
         "journeySuitability": {
-          "score": 0,
-          "label": "Avoid if Possible",
-          "recommendation": "Avoid this route if possible unless travel is essential.",
-          "reasons": [
-            "Khadakwasla Dam may cause delays or safety concerns.",
-            "Panshet Dam may cause delays or safety concerns.",
-            "Temghar Dam may cause delays or safety concerns.",
-            "Pawna Dam may cause delays or safety concerns.",
-            "Mulshi Dam may cause delays or safety concerns."
-          ],
-          "penalties": [
-            {
-              "eventId": "pravah-reservoir-khadakwasla",
-              "category": "dam_release",
-              "penalty": 25,
-              "title": "Khadakwasla Dam"
-            },
-            {
-              "eventId": "pravah-reservoir-panshet",
-              "category": "dam_release",
-              "penalty": 25,
-              "title": "Panshet Dam"
-            },
-            {
-              "eventId": "pravah-reservoir-temghar",
-              "category": "dam_release",
-              "penalty": 25,
-              "title": "Temghar Dam"
-            },
-            {
-              "eventId": "pravah-reservoir-pawna",
-              "category": "dam_release",
-              "penalty": 25,
-              "title": "Pawna Dam"
-            },
-            {
-              "eventId": "pravah-reservoir-mulshi",
-              "category": "dam_release",
-              "penalty": 25,
-              "title": "Mulshi Dam"
-            },
-            {
-              "eventId": "pravah-reservoir-bhatghar",
-              "category": "dam_release",
-              "penalty": 25,
-              "title": "Bhatghar Dam"
-            },
-            {
-              "eventId": "pravah-reservoir-veer",
-              "category": "dam_release",
-              "penalty": 25,
-              "title": "Veer Dam"
-            }
-          ]
+          "score": 100,
+          "label": "Excellent",
+          "recommendation": "Travel conditions look suitable.",
+          "reasons": [],
+          "penalties": []
         },
-        "estimatedTimeMin": 80,
-        "estimatedDelayMin": 45,
+        "estimatedTimeMin": 35,
+        "estimatedDelayMin": 0,
         "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Swargate%20to%20Sinhagad%20Road%20Dhayari",
         "rank": 1,
         "recommended": true,
-        "explanation": "Best route: Swargate to Sinhagad Road. Journey suitability is Avoid if Possible (0/100). Estimated travel time is about 80 minutes including around 45 minutes delay. Main reason: Khadakwasla Dam may cause delays or safety concerns."
+        "explanation": "Best route: Swargate to Sinhagad Road. Journey suitability is Excellent (100/100). Estimated travel time is about 35 minutes. No major route-specific disruption detected."
       },
       "routes": [
         {
@@ -359,67 +310,18 @@
           "mapsQuery": "Swargate to Sinhagad Road Dhayari",
           "routeType": "known-corridor",
           "journeySuitability": {
-            "score": 0,
-            "label": "Avoid if Possible",
-            "recommendation": "Avoid this route if possible unless travel is essential.",
-            "reasons": [
-              "Khadakwasla Dam may cause delays or safety concerns.",
-              "Panshet Dam may cause delays or safety concerns.",
-              "Temghar Dam may cause delays or safety concerns.",
-              "Pawna Dam may cause delays or safety concerns.",
-              "Mulshi Dam may cause delays or safety concerns."
-            ],
-            "penalties": [
-              {
-                "eventId": "pravah-reservoir-khadakwasla",
-                "category": "dam_release",
-                "penalty": 25,
-                "title": "Khadakwasla Dam"
-              },
-              {
-                "eventId": "pravah-reservoir-panshet",
-                "category": "dam_release",
-                "penalty": 25,
-                "title": "Panshet Dam"
-              },
-              {
-                "eventId": "pravah-reservoir-temghar",
-                "category": "dam_release",
-                "penalty": 25,
-                "title": "Temghar Dam"
-              },
-              {
-                "eventId": "pravah-reservoir-pawna",
-                "category": "dam_release",
-                "penalty": 25,
-                "title": "Pawna Dam"
-              },
-              {
-                "eventId": "pravah-reservoir-mulshi",
-                "category": "dam_release",
-                "penalty": 25,
-                "title": "Mulshi Dam"
-              },
-              {
-                "eventId": "pravah-reservoir-bhatghar",
-                "category": "dam_release",
-                "penalty": 25,
-                "title": "Bhatghar Dam"
-              },
-              {
-                "eventId": "pravah-reservoir-veer",
-                "category": "dam_release",
-                "penalty": 25,
-                "title": "Veer Dam"
-              }
-            ]
+            "score": 100,
+            "label": "Excellent",
+            "recommendation": "Travel conditions look suitable.",
+            "reasons": [],
+            "penalties": []
           },
-          "estimatedTimeMin": 80,
-          "estimatedDelayMin": 45,
+          "estimatedTimeMin": 35,
+          "estimatedDelayMin": 0,
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Swargate%20to%20Sinhagad%20Road%20Dhayari",
           "rank": 1,
           "recommended": true,
-          "explanation": "Best route: Swargate to Sinhagad Road. Journey suitability is Avoid if Possible (0/100). Estimated travel time is about 80 minutes including around 45 minutes delay. Main reason: Khadakwasla Dam may cause delays or safety concerns."
+          "explanation": "Best route: Swargate to Sinhagad Road. Journey suitability is Excellent (100/100). Estimated travel time is about 35 minutes. No major route-specific disruption detected."
         }
       ]
     }
