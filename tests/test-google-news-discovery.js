@@ -37,6 +37,7 @@ assert(["the_print", "moneycontrol", "mid_day"].every(id => accidents.some(item 
 const englishQuery = FEED_URLS.map(decodeURIComponent).find(url => url.includes("Pune (accident OR hit-and-run")) || "";
 assert(englishQuery.includes("Pune (accident OR hit-and-run") && !englishQuery.includes("Pune (PMC OR"), "Pune accident discovery must not require an extra municipal keyword");
 assert(FEED_URLS.some(url => decodeURIComponent(url).includes("PCMC OR Pimpri")) && FEED_URLS.some(url => decodeURIComponent(url).includes("Pune District OR Lonavala")), "PCMC localities and Pune District towns must have focused discovery searches");
+assert(["hindustantimes.com/cities/pune-news", "punekarnews.in", "indianexpress.com/article/cities/pune", "timesofindia.indiatimes.com/city/pune"].every(domain => FEED_URLS.some(url => decodeURIComponent(url).includes(`site:${domain}`))), "High-value Pune publishers must have focused feeds so broad news volume cannot crowd out safety reports");
 const localityOnlyXml = `<?xml version="1.0"?><rss><channel>
 <item><title>Fatal Bopdev Ghat accident puts roadside bus stop safety under scanner - Hindustan Times</title><link>https://news.google.com/bopdev</link><pubDate>Sat, 11 Jul 2026 10:39:00 GMT</pubDate><source>Hindustan Times</source></item>
 <item><title>Massive fire damages 45 shops and six houses in Ganj Peth - Punekar News</title><link>https://news.google.com/ganj-peth</link><pubDate>Sat, 11 Jul 2026 10:39:30 GMT</pubDate><source>Punekar News</source></item>
