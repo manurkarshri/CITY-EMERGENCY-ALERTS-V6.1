@@ -12,6 +12,8 @@ export const FEED_URLS = [
   googleSearch("Pune (flood OR landslide OR road closure OR collapse OR infrastructure failure OR explosion OR gas leak OR electrocution OR drowning OR stampede OR evacuation)", "en"),
   googleSearch("(PCMC OR Pimpri OR Chinchwad OR Akurdi OR Moshi OR Bhosari OR Nigdi OR Wakad OR Chakan) (accident OR crash OR killed OR injured OR fire OR collapse OR rescue OR emergency)", "en"),
   googleSearch("(Pune District OR Lonavala OR Talegaon OR Baramati OR Shirur OR Daund OR Indapur OR Junnar OR Bhor OR Mulshi) (accident OR crash OR killed OR injured OR fire OR flood OR landslide OR collapse OR rescue OR emergency)", "en"),
+  googleSearch("(Hadapsar OR Katraj OR Kondhwa OR Undri OR Wagholi OR Kharadi OR Yerawada OR Baner OR Kothrud OR Sinhagad Road OR Bopdev Ghat OR Bhawani Peth OR Ganj Peth) (accident OR crash OR killed OR injured OR fire OR collapse OR gas leak OR road closed OR rescue OR emergency)", "en"),
+  googleSearch("(Uruli Kanchan OR Loni Kalbhor OR Saswad OR Jejuri OR Rajgurunagar OR Alandi OR Manchar OR Narayangaon OR Pirangut OR Tamhini Ghat) (accident OR crash OR killed OR injured OR fire OR flood OR landslide OR collapse OR road closed OR rescue)", "en"),
   googleSearch("Pune (dam discharge OR river alert OR river overflow OR waterlogging OR heavy rain OR red alert OR orange alert OR drinking water advisory OR water contamination OR turbidity)", "en"),
   googleSearch("Pune (protest OR march OR agitation OR morcha) (road closed OR traffic diversion OR traffic disruption OR violence OR police advisory)", "en"),
   googleSearch("Pune (food poisoning OR contaminated food OR unsafe food OR food adulteration OR food recall OR FDA raid OR drinking water unsafe OR boil water)", "en"),
@@ -135,8 +137,8 @@ function reportedAuthority(text) {
 }
 
 function identifyPublisher(value) { return PUBLISHERS.find(item => item.aliases.some(alias => String(value).toLowerCase().includes(alias.toLowerCase()))) || null; }
-function isPuneDistrictHeadline(title) {
-  return /\bpune\b|\bpcmc\b|\bpmc\b|\bpimpri\b|\bchinchwad\b|\bakurdi\b|\bmoshi\b|\bbhosari\b|\bnigdi\b|\bwakad\b|\bwagholi\b|\bhinj[ae]wadi\b|\bchakan\b|\blonavala\b|\btalegaon\b|\bbaramati\b|\bshirur\b|\bdaund\b|\bindapur\b|\bjunnar\b|\bsaswad\b|\bbhor\b|\bmulshi\b|\bmalshej\b|\btamhini\b|\bghorpade peth\b|पुण|पिंपरी|चिंचवड|अकुर्डी|मोशी/i.test(title);
+export function isPuneDistrictHeadline(title) {
+  return /\bpune\b|\bpcmc\b|\bpmc\b|\bpimpri(?:[- ]chinchwad)?\b|\bchinchwad\b|\bakurdi\b|\bmoshi\b|\bbhosari\b|\bnigdi\b|\bwakad\b|\bravet\b|\btathawade\b|\bpunawale\b|\bchikhali\b|\btalawade\b|\bwagholi\b|\bhinj[ae]wadi\b|\bhadapsar\b|\bkatraj\b|\bkondhwa\b|\bundri\b|\bkharadi\b|\byer[ae]wada\b|\bviman nagar\b|\bbaner\b|\bbalewadi\b|\bkothrud\b|\bwarje\b|\bsinhagad road\b|\bdhayari\b|\bbopdev(?: ghat)?\b|\bbhawani peth\b|\bganj peth\b|\bguruwar peth\b|\bnana peth\b|\bshukrawar peth\b|\bghorpade peth\b|\btimber market\b|\bchakan\b|\balandi\b|\brajgurunagar\b|\blonavala\b|\btalegaon\b|\bkamshet\b|\bbaramati\b|\bshirur\b|\bdaund\b|\bindapur\b|\bjunnar\b|\bnarayangaon\b|\bmanchar\b|\bsaswad\b|\bjejuri\b|\bbhor\b|\bmulshi\b|\bpirangut\b|\bpaud\b|\btamhini(?: ghat)?\b|\buruli kanchan\b|\bloni kalbhor\b|\bmalshej\b|पुण|पिंपरी|चिंचवड|अकुर्डी|मोशी|हडपसर|कात्रज|कोंढवा|वाघोली|खराडी|बोपदेव/i.test(title);
 }
 function classifyDiscoveryText(text) {
   const hindiAndMarathi = [

@@ -1,4 +1,4 @@
-import { FEED_URLS, normalizeGoogleNewsRss, corroborateGoogleDiscoveries, materializeGoogleDiscoveries } from "../scripts/collectors/google-news-discovery-rss.js";
+import { FEED_URLS, normalizeGoogleNewsRss, corroborateGoogleDiscoveries, materializeGoogleDiscoveries, isPuneDistrictHeadline } from "../scripts/collectors/google-news-discovery-rss.js";
 import { incidentFreshnessHours } from "../scripts/intelligence/life-safety-classification.js";
 
 const checkedAt = "2026-07-11T12:00:00.000Z";
@@ -37,6 +37,13 @@ assert(["the_print", "moneycontrol", "mid_day"].every(id => accidents.some(item 
 const englishQuery = FEED_URLS.map(decodeURIComponent).find(url => url.includes("Pune (accident OR hit-and-run")) || "";
 assert(englishQuery.includes("Pune (accident OR hit-and-run") && !englishQuery.includes("Pune (PMC OR"), "Pune accident discovery must not require an extra municipal keyword");
 assert(FEED_URLS.some(url => decodeURIComponent(url).includes("PCMC OR Pimpri")) && FEED_URLS.some(url => decodeURIComponent(url).includes("Pune District OR Lonavala")), "PCMC localities and Pune District towns must have focused discovery searches");
+const localityOnlyXml = `<?xml version="1.0"?><rss><channel>
+<item><title>Fatal Bopdev Ghat accident puts roadside bus stop safety under scanner - Hindustan Times</title><link>https://news.google.com/bopdev</link><pubDate>Sat, 11 Jul 2026 10:39:00 GMT</pubDate><source>Hindustan Times</source></item>
+<item><title>Massive fire damages 45 shops and six houses in Ganj Peth - Punekar News</title><link>https://news.google.com/ganj-peth</link><pubDate>Sat, 11 Jul 2026 10:39:30 GMT</pubDate><source>Punekar News</source></item>
+</channel></rss>`;
+const localityOnly = normalizeGoogleNewsRss(localityOnlyXml, checkedAt);
+assert(localityOnly.length === 2 && localityOnly.some(item => item.category === "accident") && localityOnly.some(item => item.category === "fire"), "Trusted locality-only Pune headlines must not be rejected for omitting the word Pune");
+assert(isPuneDistrictHeadline("Road closed after incident at Uruli Kanchan") && !isPuneDistrictHeadline("Road closed after incident in Mumbai"), "Pune District locality scope must expand recall without accepting unrelated cities");
 const advisoryXml = `<?xml version="1.0"?><rss><channel>
 <item><title>Pune rain: Khadakwasla dam discharge continues, citizens advised to stay alert - The Indian Express</title><link>https://news.google.com/dam</link><pubDate>Sat, 11 Jul 2026 10:40:00 GMT</pubDate><source>The Indian Express</source></item>
 <item><title>PMC advises Pune residents to boil tap water amid turbidity concerns - Hindustan Times</title><link>https://news.google.com/water</link><pubDate>Sat, 11 Jul 2026 10:41:00 GMT</pubDate><source>Hindustan Times</source></item>
