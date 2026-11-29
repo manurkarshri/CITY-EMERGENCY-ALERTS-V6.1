@@ -20,8 +20,8 @@ The candidate is not production-ready. Repository checks pass and the corrected 
 | REL-06 | Correct Journey freshness on request failure | Traffic and route-weather errors now produce explicit unavailable/failure messages instead of fresh wording. Browser evidence showed: “Road-closure information is unavailable. This is not confirmation that roads are clear.” | PASS |
 | REL-07 | Prevent favourable JSI from missing/stale inputs | If live traffic/closure or route-weather refresh is unavailable, every JSI is `null`, status is `insufficient_data`, and no route is recommended. Unit coverage: `tests/test-tomtom-journey.js`. | PASS |
 | REL-08 | Distinguish unknown closures from zero closures | The Journey panel has separate unavailable and verified-zero states. Browser test observed the unavailable state during TomTom HTTP 403. | PASS |
-| REL-09 | Invalidate routes after any input change | Start, destination, departure and custom date/time changes clear previously analysed routes. Static regression coverage: `tests/test-journey-layout.js`. | PASS |
-| REL-10 | Remove autocomplete races | Start and destination have independent debounce timers, abort controllers and request sequence guards; superseded responses cannot update the UI. | PASS |
+| REL-09 | Invalidate routes after any input change | Start, destination, departure and custom date/time changes clear previously analysed routes. In the deployed PWA, editing the destination removed the three analysed routes and displayed “Journey inputs changed. Select a suggestion and analyse again.” Regression coverage: `tests/test-journey-layout.js`. | PASS |
+| REL-10 | Remove autocomplete races | Start and destination have independent debounce timers, abort controllers and request sequence guards. A deployed rapid-change test replaced `Pune` immediately with `Lonavala`; all six returned options belonged to the final Lonavala/Maval request, with no obsolete Pune response. | PASS |
 | REL-11 | Disclose TomTom/Google recalculation limitation | Navigation handoff states that Google recalculates from origin, destination and guide points and may differ from the analysed TomTom path. | PASS |
 | REL-12 | Revalidate supporting features | Six-tab rendering, Situation order, no duplicate Snapshot card, Since Your Last Visit empty state, Official source grouping and Emergency content render were checked. Full interaction matrix remains incomplete; see grouped results below. | NOT TESTED |
 
@@ -44,15 +44,16 @@ The candidate is not production-ready. Repository checks pass and the corrected 
 | JRN-01–JRN-02 | Geolocation allow/deny paths work | Browser permission paths not completed. | NOT TESTED |
 | JRN-03–JRN-05 | Autocomplete and real route request succeed | Production-origin browser tests returned Pune-area suggestions and successfully analysed real routes. Sanitized API probes proved the key intentionally rejects missing/localhost referrers with `InvalidReferer`, while the exact GitHub Pages production referrer returns HTTP 200 for Search, Routing and Traffic. | PASS |
 | JRN-06–JRN-15, JRN-18 | Alternatives, scoring, recommendation and navigation work across route pairs | All six prescribed route pairs returned three separately scored routes with fresh traffic incidents and route weather. Live results included route-specific times, delays, incident counts, recommendations and Google Maps URLs with guide points. Automated coverage verifies route-specific weather, flood/environmental penalty inputs, blocked-route JSI 0, separate scoring and recommendation ordering. | PASS |
-| JRN-16–JRN-17 | Invalid input and API failure are honest | Failure state was explicit; closure was unavailable and no clear-road claim was made. Null-JSI/no-recommendation behavior passed automated tests. | PASS |
+| JRN-16–JRN-17 | Invalid input and API failure are honest | Empty deployed inputs produced “Select both locations from the suggestions before analysing the journey.” Failure state was explicit; closure was unavailable and no clear-road claim was made. Null-JSI/no-recommendation behavior passed automated tests. | PASS |
 | OFF-01–OFF-05, OFF-07 | Official groups/order and trust explanation are correct | Official tab rendered; Pravah was added to river/dam official sources. Full link/order assertions passed repository checks. | PASS |
 | OFF-06 | Required links are reachable | Complete live link check was not run. | NOT TESTED |
 | EMR-01–EMR-05 | Calls, map actions and location sharing work | Emergency tab, correct core numbers and correctly formed nearby-service links rendered. Device dial/share/geolocation actions were not fully exercised. | NOT TESTED |
 | EMR-06–EMR-08 | Required safety sections render and checklist state persists | Browser validation found three missing sections; Heatwave, Earthquake and Family Check were added. All eight required categories now render. A checked Flood action remained checked with `1/5 completed` after reload. | PASS |
 | SRC-01–SRC-06 | Real official/media collection and failure isolation work | Live production check: Open-Meteo and Pravah current; Google discovery materialized one incident; RTDAS remained honestly stale; collector failures do not fabricate freshness. | PASS |
 | PER-01–PER-02, PER-06 | Load/responsiveness/accessibility are acceptable | Basic responsive and labelled-control inspection passed; timing, keyboard and assistive-technology matrix incomplete. | NOT TESTED |
-| PER-03–PER-04 | Schedule commits data and displays actual freshness | Workflow configuration and historical runs inspected; actual freshness is displayed. Seven-day cadence observation incomplete. | NOT TESTED |
-| PER-05 | PWA update activates cleanly | Cache name bumped to `city-emergency-alerts-v6-1-20261129-stabilization-1`; update activation not yet tested against deployed Pages. | NOT TESTED |
+| PER-03 | Scheduled workflow runs and commits generated data | Controlled run `46252593384` passed the complete collect → validate → commit → package → deploy chain after deployment jobs were separated to eliminate an artifact-visibility race. | PASS |
+| PER-04 | Schedule delay displays actual source freshness | UI displays actual timestamps, and observations retain source age/status. Cadence over the full seven-day window remains incomplete. | NOT TESTED |
+| PER-05 | PWA update activates cleanly | Cache name is `city-emergency-alerts-v6-1-20261129-stabilization-2`; offline installation/revisit passes, but an installed-client upgrade across deployed versions has not yet been observed. | NOT TESTED |
 
 ## Automated and live validation executed
 
@@ -65,7 +66,7 @@ The candidate is not production-ready. Repository checks pass and the corrected 
 
 ## Seven-day observation
 
-The rolling evidence file is `data/operational-observations.json`; the scheduled workflow appends observations using `scripts/monitor-operational-health.js`. Required duration is 168 hours. The window began 29 November 2026 and is incomplete. Production acceptance must remain FAIL until the entire window is observed and the mandatory live/browser failures are closed.
+The rolling evidence file is `data/operational-observations.json`; the scheduled workflow appends observations using `scripts/monitor-operational-health.js`. Required duration is 168 hours. The window began 29 November 2026. At the first controlled post-deployment run it contained four observations across 3.8 hours. Open-Meteo and event feeds were healthy; RTDAS was honestly stale; Pravah recorded a transient timeout and preserved its prior reading as stale. Production acceptance must remain FAIL until the entire window is observed and the mandatory live/browser checks are closed.
 
 ## Release blockers
 
