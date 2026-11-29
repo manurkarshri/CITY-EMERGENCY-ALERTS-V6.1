@@ -18,9 +18,6 @@ permissions:
 
 jobs:
   update-all:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Repository
@@ -62,6 +59,19 @@ jobs:
           commit_message: "Update V6.1 production user testing intelligence"
           file_pattern: |
             data/*.json
+
+  package-pages:
+    needs: update-all
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout latest committed intelligence
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
       - name: Build current Pages artifact
         env:
           TOMTOM_API_KEY: ${{ secrets.TOMTOM_API_KEY }}
@@ -70,6 +80,14 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+
+  deploy-pages:
+    needs: package-pages
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy current intelligence to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4

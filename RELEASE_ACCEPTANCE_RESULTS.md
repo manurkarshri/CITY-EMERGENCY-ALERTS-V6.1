@@ -3,8 +3,8 @@
 Audit date: 29 November 2026  
 Candidate branch: `stabilization/operational-reliability-2026-11-29`  
 Baseline commit: `81c15e53`  
-Deployment commit SHA: **PENDING — candidate is not approved for deployment**  
-Decision: **FAIL (release blocked)**
+Deployment commit SHA: `747e51409b0acbebb0fb0894aa1087f89483e056`
+Decision: **FAIL (deployed for monitored stabilization; production acceptance withheld)**
 
 The candidate is not production-ready. Repository checks pass and the corrected collectors produced live intelligence. Production-origin Journey tests now pass, but geolocation permission paths, remaining mandatory device interactions and the required seven-day live-source observation are incomplete.
 
@@ -71,4 +71,3 @@ The rolling evidence file is `data/operational-observations.json`; the scheduled
 
 1. Complete geolocation allow/deny, PWA upgrade, emergency dial/share/map device actions, source-failure injection and the remaining accessibility checks.
 2. Complete the 168-hour observation and attach workflow/source-health evidence.
-3. Set the deployment commit SHA only after the coordinated candidate is committed and deployed.
