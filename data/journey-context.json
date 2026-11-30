@@ -1,23 +1,8 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-11-30T09:47:43.039Z",
+  "generatedAt": "2026-11-30T22:58:31.242Z",
   "routes": [],
   "risks": [
-    {
-      "id": "public-safety-developing-long-queues-equipment-checks-disrupt-national-shooting-event-2026",
-      "category": "public_safety",
-      "severity": "warning",
-      "localities": [
-        "Balewadi"
-      ],
-      "talukas": [
-        "pune_city"
-      ],
-      "operationalZones": [
-        "Balewadi"
-      ],
-      "impact": "The incident may create an immediate safety risk in the affected area."
-    },
     {
       "id": "accident-developing-car-driver-booked-after-two-men-killed-in-head-on-collision-in-daund-2",
       "category": "accident",
@@ -28,6 +13,15 @@
       "talukas": [
         "daund"
       ],
+      "operationalZones": [],
+      "impact": "Traffic delays are likely near the incident location."
+    },
+    {
+      "id": "accident-developing-two-students-killed-three-injured-in-motorcycle-collision-in-pune-2026",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [],
+      "talukas": [],
       "operationalZones": [],
       "impact": "Traffic delays are likely near the incident location."
     }
