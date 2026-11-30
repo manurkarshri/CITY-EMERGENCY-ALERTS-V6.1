@@ -1,27 +1,10 @@
 {
   "schemaVersion": "6.1.0",
   "provider": "Google News RSS",
-  "sourceCheckedAt": "2026-11-30T00:55:52.105Z",
+  "sourceCheckedAt": "2026-11-30T09:47:13.799Z",
   "status": "healthy",
   "error": null,
   "items": [
-    {
-      "id": "google-news-c965b03a",
-      "publisherId": "times_of_india",
-      "publisher": "Times of India",
-      "title": "3 students dead, decade of warnings: Tragedy at Pune bus stop sparks anger over unsafe road",
-      "category": "accident",
-      "severity": "watch",
-      "publishedAt": "2026-11-27T01:35:00.000Z",
-      "discoveredAt": "2026-11-30T00:55:52.105Z",
-      "reportedAuthority": "",
-      "discoveryLink": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPNlZOS3B4ZHFQWWU2QmFWcGNYLWhOeXpvMzV6RGVVSzJ6anZMR1h2b1gySXU4SGladmFxLWlxbm1WM3hkUl9XYUs5czRiQVdOb1h5dzVvMklCeWJZUHN4WmJxWTduRzkwbFpHa3pkclpsclNLN29oWGFELXlWZWN6ZmY3OXVYbjV4RE9FeDNac1YwQVhySEFIN3ZEU0dIRkEtVzA3Uk5HTEVfWXZ3NGtlRUc1OVRSWHRtVUtzbjR0UDBmN2pNTk1MdFE5UFB0S2dLdHJVOTZLRjhhOFlKTVFBOFNYN3RuNmdRbU92V1RGRXZhc3REbDR3Q1BzQXByWVXSAYQCQVVfeXFMTXNyWGZocGEtMXJzdjRyUkxlU1ktaGlIRGpPQ2VvV091ZzduS3YzSHNjektkSnNOd3JURUYtRmpFaDVEMzVVNnlaSGwySElFNWk5b0F3cFd2TFZoNEJkelVQZ2xIaGZrMGJSVXRxNWF5by1kWVhKemxhcGlsd1VnbGh5TW03VDl5MG8xZm4xb0x6b2p3QTRuUFlBQ1B5dk1QTEcyaGktem96RHNjWUtfS3duZFRyUjdEaDlpTkN6OXdnQjdIOVk4VlFyY2dqTEdLLXV3WUxsZ09YQkZTdl9jS2hGNWg5a1kzdmlPbnAwUUlfZHpyRDFwb2M1NVdfQUVERTZBN1E?oc=5",
-      "discoveryProvider": "Google News RSS",
-      "verificationStatus": "awaiting_direct_article",
-      "verifiedEventIds": [],
-      "finalDecision": "materialized",
-      "rejectionReason": null
-    },
     {
       "id": "google-news-dec94a6d",
       "publisherId": "ani",
@@ -30,7 +13,7 @@
       "category": "public_safety",
       "severity": "warning",
       "publishedAt": "2026-11-27T10:26:00.000Z",
-      "discoveredAt": "2026-11-30T00:55:52.105Z",
+      "discoveredAt": "2026-11-30T09:47:13.799Z",
       "reportedAuthority": "",
       "discoveryLink": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQcFhrWEZTR3FreUUwMDJqeTZpZmlEWGEydGJrSDd4R0JaUnJQWVMwbTdhTVdYQlVCbmphOV9MQnRia1U3RVJlRE5yZy1kN3duMW9KNU1mUncySThQeGcyaEladDB1OVhkTWhyeHo5NmZQbkZCazVOM3lyVktrb0xhVWtWZklCYlM4b1poelF2UUx3NUJ3RWRaM01CeVJjb184OUtkWlBXbWJxcmE0c3VON1VubmFvY1YxV1M5Um5pc2JJTnlRbWxkT3lVcHJBWkpkbEdFZmxoWXZYRGhPbWd4M1FkRmFIN043Q1BsRzhsbHFqTV8zeFAzenVDMXpKSEw1QVh5ODRaY2Q?oc=5",
       "discoveryProvider": "Google News RSS",
@@ -38,27 +21,10 @@
       "verifiedEventIds": [],
       "finalDecision": "rejected",
       "rejectionReason": "expired_by_category_policy_36h"
-    },
-    {
-      "id": "google-news-d7f4bfa0",
-      "publisherId": "hindustan_times_pune",
-      "publisher": "Hindustan Times Pune",
-      "title": "Fatal Bopdev Ghat accident puts roadside bus stop safety under scanner | Hindustan Times",
-      "category": "accident",
-      "severity": "watch",
-      "publishedAt": "2026-11-27T02:01:30.000Z",
-      "discoveredAt": "2026-11-30T00:55:52.105Z",
-      "reportedAuthority": "",
-      "discoveryLink": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdVlPV25GVklmdmZjMUNsQ1hNdTMzNjFlSmdXMXdVYUN3eVpOREhMSXNQNldYejRNWHdtZ25wS245bWs4Uk1KazJxbmVCRF8yR05ZV3F3YWIySHlnYUktZklBSklqd09aSU9fbTBwUDFDU3dzNDJia3k1UUsxY0dfcFNROFNOVEJHVkpjZk5uczBMVllOcW5TWVpWR2F2b19ydmNERWJQNUUwUVZQSzh3YVlZYng3ZFU3Y1FiWU5VVjQ1X0dLQ3g2dU1fY2Q5SDB2TjZ2RDNB0gHbAUFVX3lxTE93TzdDanNSV3Nxb3cwcFZ2VnpXcDZ0anRYaGhIbGI0NzJ5OG1CNkJsWVE0bHdzQUh4dDlpWTkybTgwbTI2aTl1UnRMS3pxT0ZIdk1HZFJzRWYxeFBuS0FhdWFYT0hvamJxUFJlYXhPUDVwM1owT3M1M3VlY2RiUjBEcWFBczh2Q005SlR3NmxnM3RPYzU0aXVkZ3UySDlSWWdxM05MOHp2c3pQbk9LSFgzNHI4U2NfeXZpblJmN0dKbUNRR0pvNy1pblVJNHdIT0laamRwdVRKRkhkcw?oc=5",
-      "discoveryProvider": "Google News RSS",
-      "verificationStatus": "awaiting_direct_article",
-      "verifiedEventIds": [],
-      "finalDecision": "materialized",
-      "rejectionReason": null
     }
   ],
-  "generatedAt": "2026-11-30T00:55:52.105Z",
-  "collectedItems": 3,
-  "qualifiedItems": 3,
-  "materializedItems": 2
+  "generatedAt": "2026-11-30T09:47:13.799Z",
+  "collectedItems": 1,
+  "qualifiedItems": 1,
+  "materializedItems": 0
 }
