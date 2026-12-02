@@ -1,9 +1,9 @@
 {
   "schemaVersion": "6.1.0",
   "windowStartedAt": "2026-11-29T06:41:37.308Z",
-  "generatedAt": "2026-12-01T11:44:44.609Z",
+  "generatedAt": "2026-12-02T09:32:54.257Z",
   "requiredWindowHours": 168,
-  "observedWindowHours": 53.1,
+  "observedWindowHours": 74.9,
   "observations": [
     {
       "observedAt": "2026-11-29T06:41:37.308Z",
@@ -1626,6 +1626,122 @@
         "incidents": 4,
         "googleDiscoveries": 3,
         "googleMaterialized": 3,
+        "googleRejected": 0
+      }
+    },
+    {
+      "observedAt": "2026-12-02T09:32:54.257Z",
+      "sources": [
+        {
+          "id": "open_meteo",
+          "status": "healthy",
+          "sourceCheckedAt": "2026-12-02T09:32:23.174Z",
+          "lastSuccessfulAt": "2026-12-02T09:32:23.174Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "maharashtra_rtdas",
+          "status": "stale",
+          "sourceCheckedAt": "2026-12-02T09:32:26.920Z",
+          "lastSuccessfulAt": "2026-12-02T09:32:26.920Z",
+          "ageMinutes": 0,
+          "error": "RTDAS responded, but all configured readings are older than the freshness limit."
+        },
+        {
+          "id": "maharashtra_pravah",
+          "status": "stale",
+          "sourceCheckedAt": "2026-12-02T09:32:26.920Z",
+          "lastSuccessfulAt": "2026-12-01T11:44:17.760Z",
+          "ageMinutes": 1309,
+          "error": "Pravah daily report request timed out."
+        },
+        {
+          "id": "event_feeds",
+          "status": "healthy",
+          "sourceCheckedAt": "2026-12-02T09:32:23.294Z",
+          "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "imd_nowcast",
+          "status": "healthy",
+          "sourceCheckedAt": "2026-12-02T09:32:23.294Z",
+          "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "ndma_sachet",
+          "status": "healthy",
+          "sourceCheckedAt": "2026-12-02T09:32:23.294Z",
+          "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "indian_express_pune",
+          "status": "healthy",
+          "sourceCheckedAt": "2026-12-02T09:32:23.294Z",
+          "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "hindustan_times_pune",
+          "status": "healthy",
+          "sourceCheckedAt": "2026-12-02T09:32:23.294Z",
+          "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "pune_metro",
+          "status": "healthy",
+          "sourceCheckedAt": "2026-12-02T09:32:23.294Z",
+          "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "free_news_api",
+          "status": "healthy",
+          "sourceCheckedAt": "2026-12-02T09:32:23.294Z",
+          "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "newsdata_io",
+          "status": "healthy",
+          "sourceCheckedAt": "2026-12-02T09:32:23.294Z",
+          "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "google_news_discovery",
+          "status": "healthy",
+          "sourceCheckedAt": "2026-12-02T09:32:23.294Z",
+          "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "river_dam_feeds",
+          "status": "stale",
+          "sourceCheckedAt": "2026-12-02T09:32:26.920Z",
+          "lastSuccessfulAt": "2026-12-02T09:32:26.920Z",
+          "ageMinutes": 0,
+          "error": "Pravah: Pravah daily report request timed out."
+        }
+      ],
+      "counts": {
+        "alerts": 0,
+        "incidents": 5,
+        "googleDiscoveries": 4,
+        "googleMaterialized": 4,
         "googleRejected": 0
       }
     }
