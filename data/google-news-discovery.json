@@ -1,7 +1,7 @@
 {
   "schemaVersion": "6.1.0",
   "provider": "Google News RSS",
-  "sourceCheckedAt": "2026-12-04T16:34:14.734Z",
+  "sourceCheckedAt": "2026-12-04T23:31:42.272Z",
   "status": "healthy",
   "error": null,
   "items": [
@@ -13,7 +13,7 @@
       "category": "transport_disruption",
       "severity": "advisory",
       "publishedAt": "2026-12-03T03:37:00.000Z",
-      "discoveredAt": "2026-12-04T16:34:14.734Z",
+      "discoveredAt": "2026-12-04T23:31:42.272Z",
       "reportedAuthority": "",
       "discoveryLink": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNemFSX1lPMmNMYUI4WFIxUDV3N0hldkdrRE8zV2FJajdtMmtYemZydTdQRFNiV0RWMEM0YTlhNDl1LU1ra1A5T2d6MnN0U05ZaFljcmI2bThnTXZqMTltbGFtcEFYRXBrZHFzVFFSeVo2bUVwVnlSdWVBMkxSS2lmLUNJMDE3aVU4NHB4ZUhmeUFRb0ZQZkEtTm1CYURpRUhiR0xZaHRyN1o3ekhEYl9LLWNueTFyaFJTQjFyNHR1Y0l2ZlpNR1lsSVVDYzk4YXRoMUx4MG1zMVZHbmfSAeABQVVfeXFMT3d5WjJTZFpkOGdyd3hTZW5LSkFEQ2trZFhEM2FnMFBsNVhYdzE2UGVnOTF0X29DTFV5NVlNUTNzelI0bzlJQmtnLU9xdzdXaWx0czc2dHlEM21aX2MtTE9SODE5dEFaaUdJV1pHaFVScmpEZEVDMzFKODJxOXY4YTdCYkhwVjZmaVo3eTFZV2REUmZ1RG94Vi1MVGtrbEN5ZHZwUm9XcGhKOWxjcjZnQnFhNHp2ZXFJdklXY2dyR1JRZFVyQzcyd0g0ektvNDk2OHljQ3JzaGlBdDQ1bHFUSng?oc=5",
       "discoveryProvider": "Google News RSS",
@@ -23,14 +23,31 @@
       "rejectionReason": "expired_by_category_policy_24h"
     },
     {
-      "id": "google-news-ec22b955",
+      "id": "google-news-2436bc1c",
+      "publisherId": "pti",
+      "publisher": "PTI",
+      "title": "PUNE: MAJOR FIRE BREAKS OUT AT PAINT GODOWN IN MOSHI-CHIMBALI AREA | VISUALS",
+      "category": "fire",
+      "severity": "warning",
+      "publishedAt": "2026-12-04T07:25:22.000Z",
+      "discoveredAt": "2026-12-04T23:31:42.272Z",
+      "reportedAuthority": "",
+      "discoveryLink": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN1JNM1ptQ2JrQkt3V1lCU2JTYV9obEpqV3l5bWF5RUxmMmM2MkE0Y0MzVkpnV1BrRmxCZnVFUURqNGRhWGNaLWIxZDBidURnQU9KTWNIRGpiNXhRd3NoRTBvcUtMeU9RUF90V3loRUxYUnRNMWNlOXZyN21RZm5xMEEyZ0hranJ5c1RaMGdmTlhHdUhHZldXNXlWd0RLMDVIODU4N2VKTFZGX21JbkxfVTlzV1BqZXRpUHc?oc=5",
+      "discoveryProvider": "Google News RSS",
+      "verificationStatus": "awaiting_direct_article",
+      "verifiedEventIds": [],
+      "finalDecision": "materialized",
+      "rejectionReason": null
+    },
+    {
+      "id": "google-news-44d2fd1f",
       "publisherId": "lokmat",
       "publisher": "Lokmat Pune",
       "title": "भरदुपारी गोळीबाराच्या घटनेने पुण्यातील सिंहगड रस्ता परिसर हादरला; पोलीस म्हणतात, 'माहिती घेऊन कळवतो' - Marathi News | Pune's Sinhagad Road area shaken by afternoon firing incident Police say We will inform you after",
       "category": "public_safety",
       "severity": "warning",
-      "publishedAt": "2026-12-04T10:39:51.000Z",
-      "discoveredAt": "2026-12-04T16:34:14.734Z",
+      "publishedAt": "2026-12-04T10:47:27.000Z",
+      "discoveredAt": "2026-12-04T23:31:42.272Z",
       "reportedAuthority": "",
       "discoveryLink": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNjlxYjRSdG1XMmRIZzYwTzJ4Ym9VNUtZSWUzQ2Y0b0tZRXk2bEIwS25nOEVUYTJ0NmtCLXg2UXhBYk0tMU53NkJ1dGJGNURzTEZPRzY1UVVFNUxfbHg5UGtXc3R0TURvZGY2Sml1Vm5HRnVBVm8zeXRmSHQ4b3c4bmxOUXE3MzI4NXZv?oc=5",
       "discoveryProvider": "Google News RSS",
@@ -38,10 +55,27 @@
       "verifiedEventIds": [],
       "finalDecision": "materialized",
       "rejectionReason": null
+    },
+    {
+      "id": "google-news-d1726b46",
+      "publisherId": "lokmat",
+      "publisher": "Lokmat Pune",
+      "title": "Crime News:काळोखात चमकली वीज अन् खुनाचा उलगडा..! ३२० CCTV, १२०० रिक्षांचा तपास अन् उत्तर प्रदेशातून आरोपी जेरबंद Pune Marathi News | Crime News Lightning flashed in the dark and the murder was solved..! 320 CCTVs, 1",
+      "category": "power_outage",
+      "severity": "advisory",
+      "publishedAt": "2026-12-04T12:44:40.000Z",
+      "discoveredAt": "2026-12-04T23:31:42.272Z",
+      "reportedAuthority": "",
+      "discoveryLink": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSzNDNzljV2lLQ2FuQS1KRldiZmQ3alRyWmw4S2JqVXBYMUgwcjd1VXdSa2ZpVmNobXJOMmpXNVFzMm1JdGVJbjVnU1dCcEdtb04wbXV1SGszeTYybk9RRE1zcnVCTkdZdXdZUFREQmpBbHNaaS1rY05HallZUlpKaXNzVUpwaDg3b25rYnFnbkltYkQxWHMyT01TUlBpT3RRZVFFcm5VT2FJano0akpRVmhR?oc=5",
+      "discoveryProvider": "Google News RSS",
+      "verificationStatus": "awaiting_direct_article",
+      "verifiedEventIds": [],
+      "finalDecision": "materialized",
+      "rejectionReason": null
     }
   ],
-  "generatedAt": "2026-12-04T16:34:14.734Z",
-  "collectedItems": 2,
-  "qualifiedItems": 2,
-  "materializedItems": 1
+  "generatedAt": "2026-12-04T23:31:42.272Z",
+  "collectedItems": 4,
+  "qualifiedItems": 4,
+  "materializedItems": 3
 }
