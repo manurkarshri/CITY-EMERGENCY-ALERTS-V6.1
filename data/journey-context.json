@@ -1,16 +1,22 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-03T12:01:11.776Z",
+  "generatedAt": "2026-12-04T07:50:48.464Z",
   "routes": [],
   "risks": [
     {
-      "id": "transport-disruption-developing-pune-patna-spicejet-flight-cancelled-hours-before-take-off",
-      "category": "transport_disruption",
-      "severity": "advisory",
-      "localities": [],
-      "talukas": [],
+      "id": "public-safety-developing-shivajinagar-court-firing-16-booked-under-mcoca-2026-12-04t02-07-",
+      "category": "public_safety",
+      "severity": "warning",
+      "localities": [
+        "Shivajinagar",
+        "Bhor"
+      ],
+      "talukas": [
+        "pune_city",
+        "bhor"
+      ],
       "operationalZones": [],
-      "impact": "Public transport journeys may be cancelled or delayed."
+      "impact": "The incident may create an immediate safety risk in the affected area."
     }
   ]
 }

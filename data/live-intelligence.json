@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.1.0",
-  "generatedAt": "2026-12-03T12:01:11.934Z",
+  "generatedAt": "2026-12-04T07:50:48.622Z",
   "status": "partial",
   "releaseMode": "production-user-testing",
   "policy": {
@@ -16,8 +16,8 @@
         "name": "Open-Meteo",
         "type": "weather",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-03T12:00:41.871Z",
-        "lastSuccessfulAt": "2026-12-03T12:00:41.871Z",
+        "sourceCheckedAt": "2026-12-04T07:50:18.737Z",
+        "lastSuccessfulAt": "2026-12-04T07:50:18.737Z",
         "error": null
       },
       {
@@ -25,8 +25,8 @@
         "name": "Maharashtra WRD River & Dam RTDAS",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-03T12:00:45.055Z",
-        "lastSuccessfulAt": "2026-12-03T12:00:45.055Z",
+        "sourceCheckedAt": "2026-12-04T07:50:21.791Z",
+        "lastSuccessfulAt": "2026-12-04T07:50:21.791Z",
         "error": "RTDAS responded, but all configured readings are older than the freshness limit."
       },
       {
@@ -34,8 +34,8 @@
         "name": "Maharashtra WRD Pravah Daily Storage",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-03T12:00:45.055Z",
-        "lastSuccessfulAt": "2026-12-02T09:32:26.920Z",
+        "sourceCheckedAt": "2026-12-04T07:50:21.791Z",
+        "lastSuccessfulAt": "2026-12-03T12:00:45.055Z",
         "error": "Pravah daily report request timed out."
       },
       {
@@ -43,16 +43,16 @@
         "name": "Alert and incident sources",
         "type": "events",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-03T12:00:42.093Z",
-        "lastSuccessfulAt": "2026-12-03T12:00:42.093Z",
+        "sourceCheckedAt": "2026-12-04T07:50:19.020Z",
+        "lastSuccessfulAt": "2026-12-04T07:50:19.020Z",
         "error": "ndma_sachet: NDMA SACHET returned an invalid RSS document"
       },
       {
         "id": "imd_nowcast",
         "name": "IMD Pune Nowcast",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-03T12:00:42.093Z",
-        "lastSuccessfulAt": "2026-12-03T12:00:42.093Z",
+        "sourceCheckedAt": "2026-12-04T07:50:19.020Z",
+        "lastSuccessfulAt": "2026-12-04T07:50:19.020Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -62,7 +62,7 @@
         "id": "ndma_sachet",
         "name": "NDMA SACHET Maharashtra CAP",
         "status": "unavailable",
-        "sourceCheckedAt": "2026-12-03T12:00:42.093Z",
+        "sourceCheckedAt": "2026-12-04T07:50:19.020Z",
         "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
         "error": "NDMA SACHET returned an invalid RSS document",
         "type": "alerts"
@@ -71,8 +71,8 @@
         "id": "indian_express_pune",
         "name": "Indian Express Pune",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-03T12:00:42.093Z",
-        "lastSuccessfulAt": "2026-12-03T12:00:42.093Z",
+        "sourceCheckedAt": "2026-12-04T07:50:19.020Z",
+        "lastSuccessfulAt": "2026-12-04T07:50:19.020Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -82,19 +82,19 @@
         "id": "hindustan_times_pune",
         "name": "Hindustan Times Pune",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-03T12:00:42.093Z",
-        "lastSuccessfulAt": "2026-12-03T12:00:42.093Z",
+        "sourceCheckedAt": "2026-12-04T07:50:19.020Z",
+        "lastSuccessfulAt": "2026-12-04T07:50:19.020Z",
         "error": null,
         "etag": null,
-        "itemsCollected": 0,
+        "itemsCollected": 1,
         "type": "incidents"
       },
       {
         "id": "pune_metro",
         "name": "Pune Metro Official Updates",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-03T12:00:42.093Z",
-        "lastSuccessfulAt": "2026-12-03T12:00:42.093Z",
+        "sourceCheckedAt": "2026-12-04T07:50:19.020Z",
+        "lastSuccessfulAt": "2026-12-04T07:50:19.020Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -104,8 +104,8 @@
         "id": "free_news_api",
         "name": "FreeNewsAPI trusted-media discovery",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-03T12:00:42.093Z",
-        "lastSuccessfulAt": "2026-12-03T12:00:42.093Z",
+        "sourceCheckedAt": "2026-12-04T07:50:19.020Z",
+        "lastSuccessfulAt": "2026-12-04T07:50:19.020Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -115,8 +115,8 @@
         "id": "newsdata_io",
         "name": "NewsData.io trusted-media backup",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-03T12:00:42.093Z",
-        "lastSuccessfulAt": "2026-12-03T12:00:42.093Z",
+        "sourceCheckedAt": "2026-12-04T07:50:19.020Z",
+        "lastSuccessfulAt": "2026-12-04T07:50:19.020Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -126,12 +126,12 @@
         "id": "google_news_discovery",
         "name": "Google News trusted-media discovery",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-03T12:00:42.093Z",
-        "lastSuccessfulAt": "2026-12-03T12:00:42.093Z",
+        "sourceCheckedAt": "2026-12-04T07:50:19.020Z",
+        "lastSuccessfulAt": "2026-12-04T07:50:19.020Z",
         "error": null,
         "itemsCollected": 2,
         "itemsQualified": 2,
-        "itemsMaterialized": 1,
+        "itemsMaterialized": 0,
         "type": "incidents"
       },
       {
@@ -139,8 +139,8 @@
         "name": "Official River & Dam Intelligence",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-03T12:00:45.055Z",
-        "lastSuccessfulAt": "2026-12-03T12:00:45.055Z",
+        "sourceCheckedAt": "2026-12-04T07:50:21.791Z",
+        "lastSuccessfulAt": "2026-12-04T07:50:21.791Z",
         "error": "Pravah: Pravah daily report request timed out."
       }
     ],
@@ -509,13 +509,13 @@
   },
   "developingSituations": [
     {
-      "id": "transport-disruption-developing-pune-patna-spicejet-flight-cancelled-hours-before-take-off",
-      "title": "Developing: Pune-Patna SpiceJet flight cancelled hours before take-off, flyers irked",
+      "id": "public-safety-developing-shivajinagar-court-firing-16-booked-under-mcoca-2026-12-04t02-07-",
+      "title": "Developing: Shivajinagar court firing: 16 booked under MCOCA",
       "status": "developing",
       "confirmation": "Awaiting official confirmation",
-      "source": "Times of India",
+      "source": "Hindustan Times Pune",
       "trust": "B",
-      "updatedAt": "2026-12-03T03:37:00.000Z"
+      "updatedAt": "2026-12-04T02:07:00.000Z"
     }
   ],
   "citizenNote": "Production user testing release uses configured official/trusted source registry and generated intelligence. Some external feeds may require server-side collectors or API access."
