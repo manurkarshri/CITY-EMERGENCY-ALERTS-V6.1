@@ -1,8 +1,19 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-05T04:43:42.042Z",
+  "generatedAt": "2026-12-05T13:54:05.602Z",
   "routes": [],
   "risks": [
+    {
+      "id": "accident-developing-पुणे-नाशिक-हायवेवर-मध्यरात्री-भीषण-अपघात-2-कंटेनरच्या-मध्ये-अडकली-बोले",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [
+        "Pune-Nashik Highway"
+      ],
+      "impact": "Traffic delays are likely near the incident location."
+    },
     {
       "id": "fire-developing-pune-major-fire-breaks-out-at-paint-godown-in-moshi-chimbali-area-visuals-",
       "category": "fire",
@@ -17,6 +28,17 @@
       "impact": "This event may affect local awareness or movement."
     },
     {
+      "id": "accident-developing-पुणे-नाशिक-महामार्गावर-भीषण-अपघात-भरधाव-कंटेनरची-चारचाकीला-धडक-संगमनेर",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [
+        "Pune-Nashik Highway"
+      ],
+      "impact": "Traffic delays are likely near the incident location."
+    },
+    {
       "id": "public-safety-developing-भरदुपारी-गोळीबाराच्या-घटनेने-पुण्यातील-सिंहगड-रस्ता-परिसर-हादरला-",
       "category": "public_safety",
       "severity": "warning",
@@ -28,24 +50,6 @@
       ],
       "operationalZones": [],
       "impact": "The incident may create an immediate safety risk in the affected area."
-    },
-    {
-      "id": "power-outage-developing-crime-news-काळोखात-चमकली-वीज-अन्-खुनाचा-उलगडा-३२०-cctv-१२००-रिक्षा",
-      "category": "power_outage",
-      "severity": "advisory",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "Local services and traffic signals may be affected."
-    },
-    {
-      "id": "accident-developing-ट्रॅव्हल्समधून-उतरताना-दुसऱ्या-बसची-धडक-अंत्यविधीहून-परतताना-आईसमोरच-म",
-      "category": "accident",
-      "severity": "watch",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "Traffic delays are likely near the incident location."
     }
   ]
 }
