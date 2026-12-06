@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-06T02:56:40.110Z",
+  "generatedAt": "2026-12-06T11:44:47.990Z",
   "routes": [],
   "risks": [
     {
@@ -19,17 +19,15 @@
       "impact": "Traffic delays are likely near the incident location."
     },
     {
-      "id": "fire-developing-pune-major-fire-breaks-out-at-paint-godown-in-moshi-chimbali-area-visuals-",
-      "category": "fire",
-      "severity": "warning",
-      "localities": [
-        "Moshi"
+      "id": "accident-developing-pune-nashik-highway-accident-three-killed-after-container-rams-bolero-",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [
+        "Pune-Nashik Highway"
       ],
-      "talukas": [
-        "pcmc"
-      ],
-      "operationalZones": [],
-      "impact": "This event may affect local awareness or movement."
+      "impact": "Traffic delays are likely near the incident location."
     },
     {
       "id": "accident-developing-पुणे-नाशिक-महामार्गावर-भीषण-अपघात-भरधाव-कंटेनरची-चारचाकीला-धडक-संगमनेर",
@@ -57,6 +55,37 @@
       "severity": "warning",
       "localities": [],
       "talukas": [],
+      "operationalZones": [],
+      "impact": "This event may affect local awareness or movement."
+    },
+    {
+      "id": "accident-developing-pune-hit-and-run-case-पुण्यात-हिट-अँड-रनचा-थरार-भरधाव-लाल-स्विफ्टची-पा",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "Traffic delays are likely near the incident location."
+    },
+    {
+      "id": "accident-developing-bike-taxi-पुण्यात-अनधिकृत-बाइक-टॅक्सीविरोधात-आरटीओची-धडक-मोहीम-दीड-महि",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "Traffic delays are likely near the incident location."
+    },
+    {
+      "id": "flood-developing-indapur-crime-इंदापुरातील-सराईत-गुन्हेगार-दोन-वर्षांसाठी-तडीपार-खूनाचा-प्",
+      "category": "flood",
+      "severity": "warning",
+      "localities": [
+        "Indapur"
+      ],
+      "talukas": [
+        "indapur"
+      ],
       "operationalZones": [],
       "impact": "This event may affect local awareness or movement."
     }
