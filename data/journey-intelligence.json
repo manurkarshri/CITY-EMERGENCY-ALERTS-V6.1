@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-06T11:44:48.104Z",
+  "generatedAt": "2026-12-06T19:32:35.591Z",
   "status": "healthy",
   "journeys": [
     {
@@ -8,7 +8,7 @@
       "start": "Kharadi",
       "destination": "Hinjawadi",
       "departure": "now",
-      "generatedAt": "2026-12-06T11:44:48.103Z",
+      "generatedAt": "2026-12-06T19:32:35.590Z",
       "bestRoute": {
         "id": "kharadi-hinjawadi-pashan",
         "label": "Kharadi to Hinjawadi via Pashan",
@@ -123,12 +123,11 @@
           "mapsQuery": "Kharadi to Hinjawadi via Baner Wakad",
           "routeType": "known-corridor",
           "journeySuitability": {
-            "score": 40,
-            "label": "Consider Delaying",
-            "recommendation": "Consider delaying or checking alternate routes.",
+            "score": 60,
+            "label": "Proceed with Caution",
+            "recommendation": "Proceed with caution and allow extra travel time.",
             "reasons": [
               "Developing: Three killed as container trucks crush Bolero near Manchar may cause delays or safety concerns.",
-              "Developing: Pune-Nashik Highway accident: Three killed after container rams Bolero in Maharashtra may cause delays or safety concerns.",
               "Developing: पुणे-नाशिक महामार्गावर भीषण अपघात; भरधाव कंटेनरची चारचाकीला धडक, संगमनेरच्या तिघांचा जागीच मृत्यू Pune Marathi News | Terrible accident on Pune-Nashik highway; Speeding container hits four-wheeler, three people may cause delays or safety concerns."
             ],
             "penalties": [
@@ -139,12 +138,6 @@
                 "title": "Developing: Three killed as container trucks crush Bolero near Manchar"
               },
               {
-                "eventId": "accident-developing-pune-nashik-highway-accident-three-killed-after-container-rams-bolero-",
-                "category": "accident",
-                "penalty": 20,
-                "title": "Developing: Pune-Nashik Highway accident: Three killed after container rams Bolero in Maharashtra"
-              },
-              {
                 "eventId": "accident-developing-पुणे-नाशिक-महामार्गावर-भीषण-अपघात-भरधाव-कंटेनरची-चारचाकीला-धडक-संगमनेर",
                 "category": "accident",
                 "penalty": 20,
@@ -152,12 +145,12 @@
               }
             ]
           },
-          "estimatedTimeMin": 90,
-          "estimatedDelayMin": 25,
+          "estimatedTimeMin": 80,
+          "estimatedDelayMin": 15,
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Baner%20Wakad",
           "rank": 2,
           "recommended": false,
-          "explanation": "Kharadi to Hinjawadi via NH48: Journey suitability is Consider Delaying (40/100). Estimated travel time is about 90 minutes including around 25 minutes delay. Main reason: Developing: Three killed as container trucks crush Bolero near Manchar may cause delays or safety concerns."
+          "explanation": "Kharadi to Hinjawadi via NH48: Journey suitability is Proceed with Caution (60/100). Estimated travel time is about 80 minutes including around 15 minutes delay. Main reason: Developing: Three killed as container trucks crush Bolero near Manchar may cause delays or safety concerns."
         }
       ]
     },
@@ -166,7 +159,7 @@
       "start": "Pune",
       "destination": "Lonavala",
       "departure": "now",
-      "generatedAt": "2026-12-06T11:44:48.103Z",
+      "generatedAt": "2026-12-06T19:32:35.590Z",
       "bestRoute": {
         "id": "pune-lonavala-expressway",
         "label": "Pune to Lonavala via Mumbai-Pune Expressway",
@@ -259,7 +252,7 @@
       "start": "Swargate",
       "destination": "Sinhagad Road",
       "departure": "now",
-      "generatedAt": "2026-12-06T11:44:48.104Z",
+      "generatedAt": "2026-12-06T19:32:35.591Z",
       "bestRoute": {
         "id": "swargate-sinhagad-road",
         "label": "Swargate to Sinhagad Road",

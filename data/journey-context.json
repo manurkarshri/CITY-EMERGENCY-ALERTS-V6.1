@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-06T11:44:47.990Z",
+  "generatedAt": "2026-12-06T19:32:35.466Z",
   "routes": [],
   "risks": [
     {
@@ -19,14 +19,21 @@
       "impact": "Traffic delays are likely near the incident location."
     },
     {
-      "id": "accident-developing-pune-nashik-highway-accident-three-killed-after-container-rams-bolero-",
+      "id": "explosion-developing-pune-teen-distressed-by-diwali-firecrackers-alleged-airport-bomb-thre",
+      "category": "explosion",
+      "severity": "emergency",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "There may be an immediate risk to life and a wider safety perimeter may be required."
+    },
+    {
+      "id": "accident-developing-unidentified-pedestrian-killed-in-pune-hit-and-run-accident-gym-traine",
       "category": "accident",
       "severity": "watch",
       "localities": [],
       "talukas": [],
-      "operationalZones": [
-        "Pune-Nashik Highway"
-      ],
+      "operationalZones": [],
       "impact": "Traffic delays are likely near the incident location."
     },
     {
@@ -50,15 +57,6 @@
       "impact": "The incident may create an immediate safety risk in the affected area."
     },
     {
-      "id": "flood-developing-pune-fda-action-पुण्यात-ऑनलाइन-किराणा-मागवण्यापूर्वी-सावधान-ब्लिंकिट-झेप्",
-      "category": "flood",
-      "severity": "warning",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "This event may affect local awareness or movement."
-    },
-    {
       "id": "accident-developing-pune-hit-and-run-case-पुण्यात-हिट-अँड-रनचा-थरार-भरधाव-लाल-स्विफ्टची-पा",
       "category": "accident",
       "severity": "watch",
@@ -68,13 +66,13 @@
       "impact": "Traffic delays are likely near the incident location."
     },
     {
-      "id": "accident-developing-bike-taxi-पुण्यात-अनधिकृत-बाइक-टॅक्सीविरोधात-आरटीओची-धडक-मोहीम-दीड-महि",
-      "category": "accident",
-      "severity": "watch",
+      "id": "flood-developing-pune-fda-action-पुण्यात-ऑनलाइन-किराणा-मागवण्यापूर्वी-सावधान-ब्लिंकिट-झेप्",
+      "category": "flood",
+      "severity": "warning",
       "localities": [],
       "talukas": [],
       "operationalZones": [],
-      "impact": "Traffic delays are likely near the incident location."
+      "impact": "This event may affect local awareness or movement."
     },
     {
       "id": "flood-developing-indapur-crime-इंदापुरातील-सराईत-गुन्हेगार-दोन-वर्षांसाठी-तडीपार-खूनाचा-प्",
@@ -88,6 +86,15 @@
       ],
       "operationalZones": [],
       "impact": "This event may affect local awareness or movement."
+    },
+    {
+      "id": "accident-developing-bike-taxi-पुण्यात-अनधिकृत-बाइक-टॅक्सीविरोधात-आरटीओची-धडक-मोहीम-दीड-महि",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "Traffic delays are likely near the incident location."
     }
   ]
 }
