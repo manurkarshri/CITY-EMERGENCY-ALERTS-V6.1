@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-06T19:32:35.466Z",
+  "generatedAt": "2026-12-07T01:29:22.149Z",
   "routes": [],
   "risks": [
     {
@@ -48,24 +48,6 @@
       "impact": "Traffic delays are likely near the incident location."
     },
     {
-      "id": "public-safety-developing-कट्ट्यावर-४-तरुणांच्या-गप्पा-६-जण-आले-आणि-केला-गोळीबार-हल्लेखोरां",
-      "category": "public_safety",
-      "severity": "warning",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "The incident may create an immediate safety risk in the affected area."
-    },
-    {
-      "id": "accident-developing-pune-hit-and-run-case-पुण्यात-हिट-अँड-रनचा-थरार-भरधाव-लाल-स्विफ्टची-पा",
-      "category": "accident",
-      "severity": "watch",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "Traffic delays are likely near the incident location."
-    },
-    {
       "id": "flood-developing-pune-fda-action-पुण्यात-ऑनलाइन-किराणा-मागवण्यापूर्वी-सावधान-ब्लिंकिट-झेप्",
       "category": "flood",
       "severity": "warning",
@@ -75,26 +57,19 @@
       "impact": "This event may affect local awareness or movement."
     },
     {
-      "id": "flood-developing-indapur-crime-इंदापुरातील-सराईत-गुन्हेगार-दोन-वर्षांसाठी-तडीपार-खूनाचा-प्",
+      "id": "flood-developing-mulshi-dam-मुळशी-धरणातील-पाण्याने-पुणे-हिंजवडीसह-सोलापूरचा-पाणीप्रश्न-सुट",
       "category": "flood",
       "severity": "warning",
       "localities": [
-        "Indapur"
+        "Mulshi"
       ],
       "talukas": [
-        "indapur"
+        "mulshi"
       ],
-      "operationalZones": [],
+      "operationalZones": [
+        "Mulshi"
+      ],
       "impact": "This event may affect local awareness or movement."
-    },
-    {
-      "id": "accident-developing-bike-taxi-पुण्यात-अनधिकृत-बाइक-टॅक्सीविरोधात-आरटीओची-धडक-मोहीम-दीड-महि",
-      "category": "accident",
-      "severity": "watch",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "Traffic delays are likely near the incident location."
     }
   ]
 }
