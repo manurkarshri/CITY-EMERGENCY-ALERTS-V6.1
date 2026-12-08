@@ -1,17 +1,8 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-07T10:30:39.002Z",
+  "generatedAt": "2026-12-08T00:02:42.321Z",
   "routes": [],
   "risks": [
-    {
-      "id": "explosion-developing-pune-teen-distressed-by-diwali-firecrackers-alleged-airport-bomb-thre",
-      "category": "explosion",
-      "severity": "emergency",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "There may be an immediate risk to life and a wider safety perimeter may be required."
-    },
     {
       "id": "accident-developing-unidentified-pedestrian-killed-in-pune-hit-and-run-accident-gym-traine",
       "category": "accident",
@@ -19,6 +10,30 @@
       "localities": [],
       "talukas": [],
       "operationalZones": [],
+      "impact": "Traffic delays are likely near the incident location."
+    },
+    {
+      "id": "accident-developing-pune-accident-गुरे-आडवी-आल्याने-कारचालकाने-ब्रेक-दाबला-२-कार-एकमेकांवर",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "Traffic delays are likely near the incident location."
+    },
+    {
+      "id": "accident-developing-ब्रेक-फेल-झालेल्या-सिमेंट-टँकरची-पिकअप-व-पीएमपीएल-बसला-धडक-दोघे-जखमी-म",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [
+        "Mulshi"
+      ],
+      "talukas": [
+        "mulshi"
+      ],
+      "operationalZones": [
+        "Mulshi"
+      ],
       "impact": "Traffic delays are likely near the incident location."
     },
     {
@@ -35,24 +50,6 @@
         "Mulshi"
       ],
       "impact": "This event may affect local awareness or movement."
-    },
-    {
-      "id": "flood-developing-pune-fda-action-पुण्यात-ऑनलाइन-किराणा-मागवण्यापूर्वी-सावधान-ब्लिंकिट-झेप्",
-      "category": "flood",
-      "severity": "warning",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "This event may affect local awareness or movement."
-    },
-    {
-      "id": "accident-developing-bike-taxi-पुण्यात-अनधिकृत-बाइक-टॅक्सीविरोधात-आरटीओची-धडक-मोहीम-दीड-महि",
-      "category": "accident",
-      "severity": "watch",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "Traffic delays are likely near the incident location."
     }
   ]
 }
