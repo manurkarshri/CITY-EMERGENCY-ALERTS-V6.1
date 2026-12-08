@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.1.0",
-  "generatedAt": "2026-12-08T00:02:42.433Z",
+  "generatedAt": "2026-12-08T10:51:26.679Z",
   "status": "partial",
   "releaseMode": "production-user-testing",
   "policy": {
@@ -16,8 +16,8 @@
         "name": "Open-Meteo",
         "type": "weather",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-08T00:01:53.144Z",
-        "lastSuccessfulAt": "2026-12-08T00:01:53.144Z",
+        "sourceCheckedAt": "2026-12-08T10:50:56.189Z",
+        "lastSuccessfulAt": "2026-12-08T10:50:56.189Z",
         "error": null
       },
       {
@@ -25,8 +25,8 @@
         "name": "Maharashtra WRD River & Dam RTDAS",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-08T00:02:14.139Z",
-        "lastSuccessfulAt": "2026-12-08T00:02:14.139Z",
+        "sourceCheckedAt": "2026-12-08T10:50:59.487Z",
+        "lastSuccessfulAt": "2026-12-08T10:50:59.487Z",
         "error": "RTDAS responded, but all configured readings are older than the freshness limit."
       },
       {
@@ -34,8 +34,8 @@
         "name": "Maharashtra WRD Pravah Daily Storage",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-08T00:02:14.139Z",
-        "lastSuccessfulAt": "2026-12-07T10:30:10.388Z",
+        "sourceCheckedAt": "2026-12-08T10:50:59.487Z",
+        "lastSuccessfulAt": "2026-12-08T00:02:14.139Z",
         "error": "Pravah daily report request timed out."
       },
       {
@@ -43,16 +43,16 @@
         "name": "Alert and incident sources",
         "type": "events",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-08T00:01:53.265Z",
-        "lastSuccessfulAt": "2026-12-08T00:01:53.265Z",
-        "error": "ndma_sachet: NDMA SACHET returned an invalid RSS document; pune_metro: This operation was aborted"
+        "sourceCheckedAt": "2026-12-08T10:50:56.423Z",
+        "lastSuccessfulAt": "2026-12-08T10:50:56.423Z",
+        "error": "ndma_sachet: NDMA SACHET returned an invalid RSS document"
       },
       {
         "id": "imd_nowcast",
         "name": "IMD Pune Nowcast",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-08T00:01:53.265Z",
-        "lastSuccessfulAt": "2026-12-08T00:01:53.265Z",
+        "sourceCheckedAt": "2026-12-08T10:50:56.423Z",
+        "lastSuccessfulAt": "2026-12-08T10:50:56.423Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -62,7 +62,7 @@
         "id": "ndma_sachet",
         "name": "NDMA SACHET Maharashtra CAP",
         "status": "unavailable",
-        "sourceCheckedAt": "2026-12-08T00:01:53.265Z",
+        "sourceCheckedAt": "2026-12-08T10:50:56.423Z",
         "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
         "error": "NDMA SACHET returned an invalid RSS document",
         "type": "alerts"
@@ -71,8 +71,8 @@
         "id": "indian_express_pune",
         "name": "Indian Express Pune",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-08T00:01:53.265Z",
-        "lastSuccessfulAt": "2026-12-08T00:01:53.265Z",
+        "sourceCheckedAt": "2026-12-08T10:50:56.423Z",
+        "lastSuccessfulAt": "2026-12-08T10:50:56.423Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -82,8 +82,8 @@
         "id": "hindustan_times_pune",
         "name": "Hindustan Times Pune",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-08T00:01:53.265Z",
-        "lastSuccessfulAt": "2026-12-08T00:01:53.265Z",
+        "sourceCheckedAt": "2026-12-08T10:50:56.423Z",
+        "lastSuccessfulAt": "2026-12-08T10:50:56.423Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -92,18 +92,20 @@
       {
         "id": "pune_metro",
         "name": "Pune Metro Official Updates",
-        "status": "unavailable",
-        "sourceCheckedAt": "2026-12-08T00:01:53.265Z",
-        "lastSuccessfulAt": "2026-12-07T10:30:07.419Z",
-        "error": "This operation was aborted",
+        "status": "healthy",
+        "sourceCheckedAt": "2026-12-08T10:50:56.423Z",
+        "lastSuccessfulAt": "2026-12-08T10:50:56.423Z",
+        "error": null,
+        "etag": null,
+        "itemsCollected": 0,
         "type": "incidents"
       },
       {
         "id": "free_news_api",
         "name": "FreeNewsAPI trusted-media discovery",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-08T00:01:53.265Z",
-        "lastSuccessfulAt": "2026-12-08T00:01:53.265Z",
+        "sourceCheckedAt": "2026-12-08T10:50:56.423Z",
+        "lastSuccessfulAt": "2026-12-08T10:50:56.423Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -113,8 +115,8 @@
         "id": "newsdata_io",
         "name": "NewsData.io trusted-media backup",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-08T00:01:53.265Z",
-        "lastSuccessfulAt": "2026-12-08T00:01:53.265Z",
+        "sourceCheckedAt": "2026-12-08T10:50:56.423Z",
+        "lastSuccessfulAt": "2026-12-08T10:50:56.423Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -124,8 +126,8 @@
         "id": "google_news_discovery",
         "name": "Google News trusted-media discovery",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-08T00:01:53.265Z",
-        "lastSuccessfulAt": "2026-12-08T00:01:53.265Z",
+        "sourceCheckedAt": "2026-12-08T10:50:56.423Z",
+        "lastSuccessfulAt": "2026-12-08T10:50:56.423Z",
         "error": null,
         "itemsCollected": 4,
         "itemsQualified": 4,
@@ -137,8 +139,8 @@
         "name": "Official River & Dam Intelligence",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-08T00:02:14.139Z",
-        "lastSuccessfulAt": "2026-12-08T00:02:14.139Z",
+        "sourceCheckedAt": "2026-12-08T10:50:59.487Z",
+        "lastSuccessfulAt": "2026-12-08T10:50:59.487Z",
         "error": "Pravah: Pravah daily report request timed out."
       }
     ],
@@ -516,31 +518,31 @@
       "updatedAt": "2026-12-06T13:47:33.000Z"
     },
     {
-      "id": "accident-developing-pune-accident-गुरे-आडवी-आल्याने-कारचालकाने-ब्रेक-दाबला-२-कार-एकमेकांवर",
-      "title": "Developing: Pune Accident: गुरे आडवी आल्याने कारचालकाने ब्रेक दाबला; २ कार एकमेकांवर आदळल्या, पुण्यात नवीन कात्रज बोगद्याजवळ विचित्र अपघात - Marathi News | The driver of the car pressed the brakes as cattle came in the way;",
-      "status": "developing",
-      "confirmation": "Awaiting official confirmation",
-      "source": "Lokmat Pune",
-      "trust": "B",
-      "updatedAt": "2026-12-07T06:31:12.000Z"
-    },
-    {
-      "id": "accident-developing-ब्रेक-फेल-झालेल्या-सिमेंट-टँकरची-पिकअप-व-पीएमपीएल-बसला-धडक-दोघे-जखमी-म",
-      "title": "Developing: ब्रेक फेल झालेल्या सिमेंट टँकरची पिकअप व पीएमपीएल बसला धडक, दोघे जखमी, मुळशी तालुक्यातील घटना Pune Marathi News | Cement tanker with brake failure collides with pickup and PMPL bus, two injured, incident in Mulshi talu",
-      "status": "developing",
-      "confirmation": "Awaiting official confirmation",
-      "source": "Lokmat Pune",
-      "trust": "B",
-      "updatedAt": "2026-12-07T14:03:39.000Z"
-    },
-    {
-      "id": "flood-developing-mulshi-dam-मुळशी-धरणातील-पाण्याने-पुणे-हिंजवडीसह-सोलापूरचा-पाणीप्रश्न-सुट",
-      "title": "Developing: Mulshi Dam : मुळशी धरणातील पाण्याने पुणे, हिंजवडीसह सोलापूरचा पाणीप्रश्न सुटण्याची शक्यता",
+      "id": "accident-developing-talegaon-dabhade-accident-तळेगाव-चाकण-रस्त्यावर-भीषण-अपघात-भरधाव-ऊसाच्",
+      "title": "Developing: Talegaon Dabhade Accident : तळेगाव-चाकण रस्त्यावर भीषण अपघात! भरधाव ऊसाच्या ट्रकने चिरडल्याने १७ वर्षीय विद्यार्थिनीचा मृत्यू, दोघे जखमी",
       "status": "developing",
       "confirmation": "Awaiting official confirmation",
       "source": "eSakal Pune",
       "trust": "B",
-      "updatedAt": "2026-12-06T14:06:17.000Z"
+      "updatedAt": "2026-12-08T06:26:47.000Z"
+    },
+    {
+      "id": "fire-developing-pune-news-आळेच्या-आगरमळ्यात-बिबट्याचा-मुक्त-संचार-घराजवळून-जातानाचा-थरारक-",
+      "title": "Developing: Pune News: आळेच्या आगरमळ्यात बिबट्याचा मुक्त संचार! घराजवळून जातानाचा थरारक व्हिडिओ सीसीटीव्हीत कैद",
+      "status": "developing",
+      "confirmation": "Awaiting official confirmation",
+      "source": "eSakal Pune",
+      "trust": "B",
+      "updatedAt": "2026-12-07T08:10:56.000Z"
+    },
+    {
+      "id": "flood-developing-pune-news-नागपूरच्या-धर्तीवर-वर्धा-जिल्हा-बँकेवरही-राज्य-बँकेची-संस्थात्म",
+      "title": "Developing: Pune News : नागपूरच्या धर्तीवर वर्धा जिल्हा बँकेवरही राज्य बँकेची ‘संस्थात्मक प्रशासक’ म्हणून नियुक्ती; विद्याधर अनास्कर यांनी स्वीकारला पदभार",
+      "status": "developing",
+      "confirmation": "Awaiting official confirmation",
+      "source": "eSakal Pune",
+      "trust": "B",
+      "updatedAt": "2026-12-07T14:29:32.000Z"
     }
   ],
   "citizenNote": "Production user testing release uses configured official/trusted source registry and generated intelligence. Some external feeds may require server-side collectors or API access."
