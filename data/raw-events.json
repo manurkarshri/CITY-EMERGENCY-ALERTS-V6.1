@@ -2,17 +2,17 @@
   "schemaVersion": "6.1.0",
   "mode": "live",
   "status": "stale",
-  "sourceCheckedAt": "2026-12-08T22:11:29.740Z",
-  "lastSuccessfulAt": "2026-12-08T22:11:29.740Z",
-  "error": "ndma_sachet: NDMA SACHET returned an invalid RSS document",
+  "sourceCheckedAt": "2026-12-09T06:51:44.527Z",
+  "lastSuccessfulAt": "2026-12-09T06:51:44.527Z",
+  "error": "ndma_sachet: NDMA SACHET returned an invalid RSS document; pune_metro: This operation was aborted",
   "optionalErrors": [],
   "sources": [
     {
       "id": "imd_nowcast",
       "name": "IMD Pune Nowcast",
       "status": "healthy",
-      "sourceCheckedAt": "2026-12-08T22:11:29.740Z",
-      "lastSuccessfulAt": "2026-12-08T22:11:29.740Z",
+      "sourceCheckedAt": "2026-12-09T06:51:44.527Z",
+      "lastSuccessfulAt": "2026-12-09T06:51:44.527Z",
       "error": null,
       "etag": null,
       "itemsCollected": 0
@@ -21,7 +21,7 @@
       "id": "ndma_sachet",
       "name": "NDMA SACHET Maharashtra CAP",
       "status": "unavailable",
-      "sourceCheckedAt": "2026-12-08T22:11:29.740Z",
+      "sourceCheckedAt": "2026-12-09T06:51:44.527Z",
       "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
       "error": "NDMA SACHET returned an invalid RSS document"
     },
@@ -29,8 +29,8 @@
       "id": "indian_express_pune",
       "name": "Indian Express Pune",
       "status": "healthy",
-      "sourceCheckedAt": "2026-12-08T22:11:29.740Z",
-      "lastSuccessfulAt": "2026-12-08T22:11:29.740Z",
+      "sourceCheckedAt": "2026-12-09T06:51:44.527Z",
+      "lastSuccessfulAt": "2026-12-09T06:51:44.527Z",
       "error": null,
       "etag": null,
       "itemsCollected": 0
@@ -39,28 +39,26 @@
       "id": "hindustan_times_pune",
       "name": "Hindustan Times Pune",
       "status": "healthy",
-      "sourceCheckedAt": "2026-12-08T22:11:29.740Z",
-      "lastSuccessfulAt": "2026-12-08T22:11:29.740Z",
+      "sourceCheckedAt": "2026-12-09T06:51:44.527Z",
+      "lastSuccessfulAt": "2026-12-09T06:51:44.527Z",
       "error": null,
       "etag": null,
-      "itemsCollected": 0
+      "itemsCollected": 1
     },
     {
       "id": "pune_metro",
       "name": "Pune Metro Official Updates",
-      "status": "healthy",
-      "sourceCheckedAt": "2026-12-08T22:11:29.740Z",
+      "status": "unavailable",
+      "sourceCheckedAt": "2026-12-09T06:51:44.527Z",
       "lastSuccessfulAt": "2026-12-08T22:11:29.740Z",
-      "error": null,
-      "etag": null,
-      "itemsCollected": 0
+      "error": "This operation was aborted"
     },
     {
       "id": "free_news_api",
       "name": "FreeNewsAPI trusted-media discovery",
       "status": "healthy",
-      "sourceCheckedAt": "2026-12-08T22:11:29.740Z",
-      "lastSuccessfulAt": "2026-12-08T22:11:29.740Z",
+      "sourceCheckedAt": "2026-12-09T06:51:44.527Z",
+      "lastSuccessfulAt": "2026-12-09T06:51:44.527Z",
       "error": null,
       "etag": null,
       "itemsCollected": 0
@@ -69,8 +67,8 @@
       "id": "newsdata_io",
       "name": "NewsData.io trusted-media backup",
       "status": "healthy",
-      "sourceCheckedAt": "2026-12-08T22:11:29.740Z",
-      "lastSuccessfulAt": "2026-12-08T22:11:29.740Z",
+      "sourceCheckedAt": "2026-12-09T06:51:44.527Z",
+      "lastSuccessfulAt": "2026-12-09T06:51:44.527Z",
       "error": null,
       "etag": null,
       "itemsCollected": 0
@@ -79,15 +77,30 @@
       "id": "google_news_discovery",
       "name": "Google News trusted-media discovery",
       "status": "healthy",
-      "sourceCheckedAt": "2026-12-08T22:11:29.740Z",
-      "lastSuccessfulAt": "2026-12-08T22:11:29.740Z",
+      "sourceCheckedAt": "2026-12-09T06:51:44.527Z",
+      "lastSuccessfulAt": "2026-12-09T06:51:44.527Z",
       "error": null,
-      "itemsCollected": 2,
-      "itemsQualified": 2,
-      "itemsMaterialized": 2
+      "itemsCollected": 1,
+      "itemsQualified": 1,
+      "itemsMaterialized": 1
     }
   ],
   "items": [
+    {
+      "sourceId": "hindustan_times_pune",
+      "title": "Developing: Woman electrocuted while drying clothes in Theur, 2 booked",
+      "summary": "40-year-old woman died of electrocution while drying clothes at her residence in Theur after an illegal power connection allegedly caused current to flow through a clothesline, police said on Tuesday",
+      "category": "electrical_hazard",
+      "severity": "warning",
+      "source": "Hindustan Times Pune",
+      "sourceTrust": "B",
+      "link": "https://www.hindustantimes.com/cities/pune-news/woman-electrocuted-while-drying-clothes-in-theur-2-booked-101796757558230.html",
+      "publishedAt": "2026-12-09T02:19:40.000Z",
+      "lastUpdated": "2026-12-09T02:19:40.000Z",
+      "sourceCheckedAt": "2026-12-09T06:51:44.527Z",
+      "lastVerifiedAt": "2026-12-09T06:51:44.527Z",
+      "expiresAt": "2026-12-09T14:19:40.000Z"
+    },
     {
       "eventKind": "incident",
       "sourceId": "the_print",
@@ -99,13 +112,13 @@
       "severity": "watch",
       "source": "ThePrint",
       "sourceTrust": "B",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWFpxV1c1UXljdFFCSkR1YjZod253eDdzalRmWFlNZFZvNEN2TnI5OWpwX090TjBIRW4xTE5QUTlidXR3SGVWd1pzeGp0a3dKMjhVZXIyeUhzZ2p5YzB2NzM5WjdKaEo4WkUtbE5oOGZwa1ZtZjZzbmw0VGlfbTJza2p0Q3Z1Yzhzc2NqZ19ZNmdhMVZWSllCWEt4Z3B2NDZzVjBacjFRNzhHbGgwVGlUZmRleFhkWUVSZGJN0gG7AUFVX3lxTFBYWnFXVzVReWN0UUJKRHViNmh3bnd4N3NqVGZYWU1kVm80Q3ZOcjk5anBfT3ROMEhFbjFMTlBROWJ1dHdIZVZ3WnN4anRrd0oyOFVlcjJ5SHNnanljMHY3MzlaN0poSjhaRS1sTmg4ZnBrVm1mNnNubDRUaV9tMnNranRDdnVjOHNzY2pnX1k2Z2ExVlZKWUJYS3hncHY0NnNWMFpyMVE3OEdsaDBUaVRmZGV4WGRZRVJkYk0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMldPSGdCTzlGanNuemRNUVJxTTZSZWhWamE2cGZlTlBhN0h0U19kY01HWFhFYzEtemF2ZnU0U2VCQ0k2cHg5MWktSHJ0VnJMZDdFX3h1bVdVZUJlWkZTS0YydHRVaThHa0labEtFZTFRM3FJQmprRVp2Ty1lcHZoWkN5RjJGOTBNakZBT0FzYTNxTG03TjNGVlpscVRaN256UHVMempZbjlkVThXb1Qtak43b2hMUdIBuwFBVV95cUxQWFpxV1c1UXljdFFCSkR1YjZod253eDdzalRmWFlNZFZvNEN2TnI5OWpwX090TjBIRW4xTE5QUTlidXR3SGVWd1pzeGp0a3dKMjhVZXIyeUhzZ2p5YzB2NzM5WjdKaEo4WkUtbE5oOGZwa1ZtZjZzbmw0VGlfbTJza2p0Q3Z1Yzhzc2NqZ19ZNmdhMVZWSllCWEt4Z3B2NDZzVjBacjFRNzhHbGgwVGlUZmRleFhkWUVSZGJN?oc=5",
       "sourceOrigin": "",
       "publishedAt": "2026-12-06T13:47:33.000Z",
-      "discoveredAt": "2026-12-08T22:11:29.740Z",
+      "discoveredAt": "2026-12-09T06:51:44.527Z",
       "lastUpdated": "2026-12-06T13:47:33.000Z",
-      "sourceCheckedAt": "2026-12-08T22:11:29.740Z",
-      "lastVerifiedAt": "2026-12-08T22:11:29.740Z",
+      "sourceCheckedAt": "2026-12-09T06:51:44.527Z",
+      "lastVerifiedAt": "2026-12-09T06:51:44.527Z",
       "expiresAt": "2026-12-09T13:47:33.000Z",
       "collectionProvider": "Google News RSS",
       "discoveryOnly": true,
@@ -114,37 +127,6 @@
       "affectedArea": "Pune District",
       "talukas": [],
       "localities": []
-    },
-    {
-      "eventKind": "incident",
-      "sourceId": "sakal",
-      "collectionSourceId": "google_news_discovery",
-      "upstreamId": "google-news-97cecefe",
-      "title": "Developing: Talegaon Dabhade Accident : तळेगाव-चाकण रस्त्यावर भीषण अपघात! भरधाव ऊसाच्या ट्रकने चिरडल्याने १७ वर्षीय विद्यार्थिनीचा मृत्यू, दोघे जखमी",
-      "summary": "A current trusted-media report relevant to Pune District.",
-      "category": "accident",
-      "severity": "watch",
-      "source": "eSakal Pune",
-      "sourceTrust": "B",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQmxyTjhfc3NMLTFnMC1LZnB5SEI0X1cwdTdKalhqdFFSTHFxd1VKeUgyN1M0dWhyUUFXdFhhMDU2cWt0azA1ajVCQ0tzWVpqWjYyMmlDMUp4SURiNzJsSlhJb0ROVzhnNWZWb0hjVGlNaVN4OWRvbFc0WUZIVExfVW8yMUZHcXJxR3R1d2VDYjFYeGhVVER0c0l3TDMtb2ZDdDdIWWxDOWpJcVExeFIwUTFaVEh3eExQWnlKbXE2UjlZejlHNS1vSnIzSEI0Tm4xZzZ1dHBTR1FqRjJUR1RBZUQzemNuR1d4Ti1qSzAyRi1USm5SX0E?oc=5",
-      "sourceOrigin": "",
-      "publishedAt": "2026-12-08T06:26:47.000Z",
-      "discoveredAt": "2026-12-08T22:11:29.740Z",
-      "lastUpdated": "2026-12-08T06:26:47.000Z",
-      "sourceCheckedAt": "2026-12-08T22:11:29.740Z",
-      "lastVerifiedAt": "2026-12-08T22:11:29.740Z",
-      "expiresAt": "2026-12-11T06:26:47.000Z",
-      "collectionProvider": "Google News RSS",
-      "discoveryOnly": true,
-      "reportedAuthority": "",
-      "geographicScope": "local",
-      "affectedArea": "Talegaon",
-      "talukas": [
-        "maval"
-      ],
-      "localities": [
-        "Talegaon"
-      ]
     }
   ]
 }
