@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.1.0",
-  "generatedAt": "2026-12-09T22:00:21.060Z",
+  "generatedAt": "2026-12-10T10:21:28.666Z",
   "status": "partial",
   "releaseMode": "production-user-testing",
   "policy": {
@@ -16,8 +16,8 @@
         "name": "Open-Meteo",
         "type": "weather",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-09T21:59:50.848Z",
-        "lastSuccessfulAt": "2026-12-09T21:59:50.848Z",
+        "sourceCheckedAt": "2026-12-10T10:20:58.497Z",
+        "lastSuccessfulAt": "2026-12-10T10:20:58.497Z",
         "error": null
       },
       {
@@ -25,8 +25,8 @@
         "name": "Maharashtra WRD River & Dam RTDAS",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-09T21:59:53.818Z",
-        "lastSuccessfulAt": "2026-12-09T21:59:53.818Z",
+        "sourceCheckedAt": "2026-12-10T10:21:01.885Z",
+        "lastSuccessfulAt": "2026-12-10T10:21:01.885Z",
         "error": "RTDAS responded, but all configured readings are older than the freshness limit."
       },
       {
@@ -34,8 +34,8 @@
         "name": "Maharashtra WRD Pravah Daily Storage",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-09T21:59:53.818Z",
-        "lastSuccessfulAt": "2026-12-09T06:52:05.302Z",
+        "sourceCheckedAt": "2026-12-10T10:21:01.885Z",
+        "lastSuccessfulAt": "2026-12-09T21:59:53.818Z",
         "error": "Pravah daily report request timed out."
       },
       {
@@ -43,16 +43,16 @@
         "name": "Alert and incident sources",
         "type": "events",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-09T21:59:51.041Z",
-        "lastSuccessfulAt": "2026-12-09T21:59:51.041Z",
+        "sourceCheckedAt": "2026-12-10T10:20:58.677Z",
+        "lastSuccessfulAt": "2026-12-10T10:20:58.677Z",
         "error": "ndma_sachet: NDMA SACHET returned an invalid RSS document"
       },
       {
         "id": "imd_nowcast",
         "name": "IMD Pune Nowcast",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-09T21:59:51.041Z",
-        "lastSuccessfulAt": "2026-12-09T21:59:51.041Z",
+        "sourceCheckedAt": "2026-12-10T10:20:58.677Z",
+        "lastSuccessfulAt": "2026-12-10T10:20:58.677Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -62,7 +62,7 @@
         "id": "ndma_sachet",
         "name": "NDMA SACHET Maharashtra CAP",
         "status": "unavailable",
-        "sourceCheckedAt": "2026-12-09T21:59:51.041Z",
+        "sourceCheckedAt": "2026-12-10T10:20:58.677Z",
         "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
         "error": "NDMA SACHET returned an invalid RSS document",
         "type": "alerts"
@@ -71,8 +71,8 @@
         "id": "indian_express_pune",
         "name": "Indian Express Pune",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-09T21:59:51.041Z",
-        "lastSuccessfulAt": "2026-12-09T21:59:51.041Z",
+        "sourceCheckedAt": "2026-12-10T10:20:58.677Z",
+        "lastSuccessfulAt": "2026-12-10T10:20:58.677Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -82,8 +82,8 @@
         "id": "hindustan_times_pune",
         "name": "Hindustan Times Pune",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-09T21:59:51.041Z",
-        "lastSuccessfulAt": "2026-12-09T21:59:51.041Z",
+        "sourceCheckedAt": "2026-12-10T10:20:58.677Z",
+        "lastSuccessfulAt": "2026-12-10T10:20:58.677Z",
         "error": null,
         "etag": null,
         "itemsCollected": 1,
@@ -93,8 +93,8 @@
         "id": "pune_metro",
         "name": "Pune Metro Official Updates",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-09T21:59:51.041Z",
-        "lastSuccessfulAt": "2026-12-09T21:59:51.041Z",
+        "sourceCheckedAt": "2026-12-10T10:20:58.677Z",
+        "lastSuccessfulAt": "2026-12-10T10:20:58.677Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -104,8 +104,8 @@
         "id": "free_news_api",
         "name": "FreeNewsAPI trusted-media discovery",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-09T21:59:51.041Z",
-        "lastSuccessfulAt": "2026-12-09T21:59:51.041Z",
+        "sourceCheckedAt": "2026-12-10T10:20:58.677Z",
+        "lastSuccessfulAt": "2026-12-10T10:20:58.677Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -115,8 +115,8 @@
         "id": "newsdata_io",
         "name": "NewsData.io trusted-media backup",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-09T21:59:51.041Z",
-        "lastSuccessfulAt": "2026-12-09T21:59:51.041Z",
+        "sourceCheckedAt": "2026-12-10T10:20:58.677Z",
+        "lastSuccessfulAt": "2026-12-10T10:20:58.677Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -126,12 +126,12 @@
         "id": "google_news_discovery",
         "name": "Google News trusted-media discovery",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-09T21:59:51.041Z",
-        "lastSuccessfulAt": "2026-12-09T21:59:51.041Z",
+        "sourceCheckedAt": "2026-12-10T10:20:58.677Z",
+        "lastSuccessfulAt": "2026-12-10T10:20:58.677Z",
         "error": null,
-        "itemsCollected": 2,
-        "itemsQualified": 2,
-        "itemsMaterialized": 1,
+        "itemsCollected": 6,
+        "itemsQualified": 6,
+        "itemsMaterialized": 5,
         "type": "incidents"
       },
       {
@@ -139,8 +139,8 @@
         "name": "Official River & Dam Intelligence",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-09T21:59:53.818Z",
-        "lastSuccessfulAt": "2026-12-09T21:59:53.818Z",
+        "sourceCheckedAt": "2026-12-10T10:21:01.885Z",
+        "lastSuccessfulAt": "2026-12-10T10:21:01.885Z",
         "error": "Pravah: Pravah daily report request timed out."
       }
     ],
@@ -503,11 +503,20 @@
     "officialSourcesConfigured": 7,
     "trustedMediaSourcesConfigured": 28,
     "alertsAvailable": 0,
-    "incidentsAvailable": 1,
+    "incidentsAvailable": 5,
     "weatherRegionsAvailable": 5,
     "journeyAssessmentsAvailable": 3
   },
   "developingSituations": [
+    {
+      "id": "road-closure-developing-pune-shirur-elevated-highway-four-out-of-six-diversion-routes-iden",
+      "title": "Developing: Pune-Shirur elevated highway: Four out of six diversion routes identified need upgradation",
+      "status": "developing",
+      "confirmation": "Awaiting official confirmation",
+      "source": "Hindustan Times Pune",
+      "trust": "B",
+      "updatedAt": "2026-12-10T02:05:20.000Z"
+    },
     {
       "id": "food-safety-developing-rat-head-in-veg-curry-pune-hotel-s-registration-cancelled-18-other-",
       "title": "Developing: 'Rat Head' In Veg Curry: Pune Hotel's Registration Cancelled. 18 Other Outlets Also Hit In FDA Raid",
@@ -516,6 +525,33 @@
       "source": "NDTV",
       "trust": "B",
       "updatedAt": "2026-12-09T12:32:27.000Z"
+    },
+    {
+      "id": "water-supply-developing-पुणे-शहरात-आणखी-१०-टक्के-पाणी-कपात-होणार-जलसंपदा-विभागाचे-महापालिक",
+      "title": "Developing: पुणे शहरात आणखी १० टक्के पाणी कपात होणार? जलसंपदा विभागाचे महापालिकेला तिसरे पत्र",
+      "status": "developing",
+      "confirmation": "Awaiting official confirmation",
+      "source": "Lokmat Pune",
+      "trust": "B",
+      "updatedAt": "2026-12-10T04:19:00.000Z"
+    },
+    {
+      "id": "accident-developing-पिंपरी-चिंचवड-nigdi-accident-शाळेत-जाताना-काळाचा-घाला-बसच्या-धडकेत-विद",
+      "title": "Developing: पिंपरी -चिंचवड: Nigdi Accident : शाळेत जाताना काळाचा घाला; बसच्या धडकेत विद्यार्थिनीचा मृत्यू",
+      "status": "developing",
+      "confirmation": "Awaiting official confirmation",
+      "source": "Lokmat Pune",
+      "trust": "B",
+      "updatedAt": "2026-12-09T21:11:21.000Z"
+    },
+    {
+      "id": "accident-developing-बोअरवेलच्या-मशीनने-धूळ-उडाली-अन्-दोन-ट्रक-समोरासमोर-धडकल्या-दोन्ही-चाल",
+      "title": "Developing: बोअरवेलच्या मशीनने धूळ उडाली अन् दोन ट्रक समोरासमोर धडकल्या; दोन्ही चालक गंभीर जखमी - Marathi News | Beed Crime: Roadside Borewell Dust Blinds Drivers! Two Goods Trucks Collide Head-On On Paithan-Baramati State Hig",
+      "status": "developing",
+      "confirmation": "Awaiting official confirmation",
+      "source": "Lokmat Pune",
+      "trust": "B",
+      "updatedAt": "2026-12-10T09:59:36.000Z"
     }
   ],
   "citizenNote": "Production user testing release uses configured official/trusted source registry and generated intelligence. Some external feeds may require server-side collectors or API access."

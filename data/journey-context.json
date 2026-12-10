@@ -1,8 +1,21 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-09T22:00:20.925Z",
+  "generatedAt": "2026-12-10T10:21:28.494Z",
   "routes": [],
   "risks": [
+    {
+      "id": "road-closure-developing-pune-shirur-elevated-highway-four-out-of-six-diversion-routes-iden",
+      "category": "road_closure",
+      "severity": "warning",
+      "localities": [
+        "Shirur"
+      ],
+      "talukas": [
+        "shirur"
+      ],
+      "operationalZones": [],
+      "impact": "Route may be blocked or diverted."
+    },
     {
       "id": "food-safety-developing-rat-head-in-veg-curry-pune-hotel-s-registration-cancelled-18-other-",
       "category": "food_safety",
@@ -11,6 +24,43 @@
       "talukas": [],
       "operationalZones": [],
       "impact": "Unsafe or contaminated food may affect people who consumed the reported product or visited the location."
+    },
+    {
+      "id": "water-supply-developing-पुणे-शहरात-आणखी-१०-टक्के-पाणी-कपात-होणार-जलसंपदा-विभागाचे-महापालिक",
+      "category": "water_supply",
+      "severity": "advisory",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "Local water supply may be reduced or unavailable."
+    },
+    {
+      "id": "accident-developing-पिंपरी-चिंचवड-nigdi-accident-शाळेत-जाताना-काळाचा-घाला-बसच्या-धडकेत-विद",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [
+        "Pimpri",
+        "Chinchwad",
+        "Nigdi"
+      ],
+      "talukas": [
+        "pcmc"
+      ],
+      "operationalZones": [],
+      "impact": "Traffic delays are likely near the incident location."
+    },
+    {
+      "id": "accident-developing-बोअरवेलच्या-मशीनने-धूळ-उडाली-अन्-दोन-ट्रक-समोरासमोर-धडकल्या-दोन्ही-चाल",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [
+        "Baramati"
+      ],
+      "talukas": [
+        "baramati"
+      ],
+      "operationalZones": [],
+      "impact": "Traffic delays are likely near the incident location."
     }
   ]
 }
