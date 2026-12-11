@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-10T10:21:28.621Z",
+  "generatedAt": "2026-12-11T03:42:46.060Z",
   "status": "healthy",
   "journeys": [
     {
@@ -8,7 +8,7 @@
       "start": "Kharadi",
       "destination": "Hinjawadi",
       "departure": "now",
-      "generatedAt": "2026-12-10T10:21:28.620Z",
+      "generatedAt": "2026-12-11T03:42:46.060Z",
       "bestRoute": {
         "id": "kharadi-hinjawadi-pashan",
         "label": "Kharadi to Hinjawadi via Pashan",
@@ -127,14 +127,14 @@
             "label": "Proceed with Caution",
             "recommendation": "Proceed with caution and allow extra travel time.",
             "reasons": [
-              "Developing: Pune-Shirur elevated highway: Four out of six diversion routes identified need upgradation may significantly affect this route."
+              "Developing: Pune-Shirur elevated highway: Four out of six diversion routes identified need upgradation | Hindustan Times may significantly affect this route."
             ],
             "penalties": [
               {
                 "eventId": "road-closure-developing-pune-shirur-elevated-highway-four-out-of-six-diversion-routes-iden",
                 "category": "road_closure",
                 "penalty": 35,
-                "title": "Developing: Pune-Shirur elevated highway: Four out of six diversion routes identified need upgradation"
+                "title": "Developing: Pune-Shirur elevated highway: Four out of six diversion routes identified need upgradation | Hindustan Times"
               }
             ]
           },
@@ -143,7 +143,7 @@
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Baner%20Wakad",
           "rank": 2,
           "recommended": false,
-          "explanation": "Kharadi to Hinjawadi via NH48: Journey suitability is Proceed with Caution (65/100). Estimated travel time is about 80 minutes including around 15 minutes delay. Main reason: Developing: Pune-Shirur elevated highway: Four out of six diversion routes identified need upgradation may significantly affect this route."
+          "explanation": "Kharadi to Hinjawadi via NH48: Journey suitability is Proceed with Caution (65/100). Estimated travel time is about 80 minutes including around 15 minutes delay. Main reason: Developing: Pune-Shirur elevated highway: Four out of six diversion routes identified need upgradation | Hindustan Times may significantly affect this route."
         }
       ]
     },
@@ -152,7 +152,7 @@
       "start": "Pune",
       "destination": "Lonavala",
       "departure": "now",
-      "generatedAt": "2026-12-10T10:21:28.621Z",
+      "generatedAt": "2026-12-11T03:42:46.060Z",
       "bestRoute": {
         "id": "pune-lonavala-expressway",
         "label": "Pune to Lonavala via Mumbai-Pune Expressway",
@@ -245,7 +245,7 @@
       "start": "Swargate",
       "destination": "Sinhagad Road",
       "departure": "now",
-      "generatedAt": "2026-12-10T10:21:28.621Z",
+      "generatedAt": "2026-12-11T03:42:46.060Z",
       "bestRoute": {
         "id": "swargate-sinhagad-road",
         "label": "Swargate to Sinhagad Road",

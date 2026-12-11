@@ -1,8 +1,17 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-10T10:21:28.494Z",
+  "generatedAt": "2026-12-11T03:42:45.958Z",
   "routes": [],
   "risks": [
+    {
+      "id": "public-safety-developing-shooting-nationals-parth-rakesh-mane-bags-men-s-10m-air-rifle-gol",
+      "category": "public_safety",
+      "severity": "warning",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "The incident may create an immediate safety risk in the affected area."
+    },
     {
       "id": "road-closure-developing-pune-shirur-elevated-highway-four-out-of-six-diversion-routes-iden",
       "category": "road_closure",
@@ -35,21 +44,6 @@
       "impact": "Local water supply may be reduced or unavailable."
     },
     {
-      "id": "accident-developing-पिंपरी-चिंचवड-nigdi-accident-शाळेत-जाताना-काळाचा-घाला-बसच्या-धडकेत-विद",
-      "category": "accident",
-      "severity": "watch",
-      "localities": [
-        "Pimpri",
-        "Chinchwad",
-        "Nigdi"
-      ],
-      "talukas": [
-        "pcmc"
-      ],
-      "operationalZones": [],
-      "impact": "Traffic delays are likely near the incident location."
-    },
-    {
       "id": "accident-developing-बोअरवेलच्या-मशीनने-धूळ-उडाली-अन्-दोन-ट्रक-समोरासमोर-धडकल्या-दोन्ही-चाल",
       "category": "accident",
       "severity": "watch",
@@ -59,6 +53,15 @@
       "talukas": [
         "baramati"
       ],
+      "operationalZones": [],
+      "impact": "Traffic delays are likely near the incident location."
+    },
+    {
+      "id": "accident-developing-pune-midc-चाकण-औद्योगिक-क्षेत्रात-एमआयडीसीची-अतिक्रमणांवर-धडक-कारवाई-९",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [],
+      "talukas": [],
       "operationalZones": [],
       "impact": "Traffic delays are likely near the incident location."
     }
