@@ -1,29 +1,30 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-11T03:42:45.958Z",
+  "generatedAt": "2026-12-11T20:14:09.542Z",
   "routes": [],
   "risks": [
     {
-      "id": "public-safety-developing-shooting-nationals-parth-rakesh-mane-bags-men-s-10m-air-rifle-gol",
-      "category": "public_safety",
-      "severity": "warning",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "The incident may create an immediate safety risk in the affected area."
-    },
-    {
-      "id": "road-closure-developing-pune-shirur-elevated-highway-four-out-of-six-diversion-routes-iden",
-      "category": "road_closure",
+      "id": "flood-developing-ahilyanagar-pune-highway-अहिल्यानगर-पुणे-प्रवासाला-मिळणार-दिलासा-शिक्रापू",
+      "category": "flood",
       "severity": "warning",
       "localities": [
+        "Shikrapur",
         "Shirur"
       ],
       "talukas": [
         "shirur"
       ],
       "operationalZones": [],
-      "impact": "Route may be blocked or diverted."
+      "impact": "This event may affect local awareness or movement."
+    },
+    {
+      "id": "public-safety-developing-bombay-high-court-orders-pune-bank-to-pay-rs-30-lakh-for-firing-p",
+      "category": "public_safety",
+      "severity": "warning",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "The incident may create an immediate safety risk in the affected area."
     },
     {
       "id": "food-safety-developing-rat-head-in-veg-curry-pune-hotel-s-registration-cancelled-18-other-",
@@ -35,13 +36,13 @@
       "impact": "Unsafe or contaminated food may affect people who consumed the reported product or visited the location."
     },
     {
-      "id": "water-supply-developing-पुणे-शहरात-आणखी-१०-टक्के-पाणी-कपात-होणार-जलसंपदा-विभागाचे-महापालिक",
-      "category": "water_supply",
-      "severity": "advisory",
+      "id": "accident-developing-pune-just-100-metres-from-home-teen-killed-by-school-bus-on-first-day-",
+      "category": "accident",
+      "severity": "watch",
       "localities": [],
       "talukas": [],
       "operationalZones": [],
-      "impact": "Local water supply may be reduced or unavailable."
+      "impact": "Traffic delays are likely near the incident location."
     },
     {
       "id": "accident-developing-बोअरवेलच्या-मशीनने-धूळ-उडाली-अन्-दोन-ट्रक-समोरासमोर-धडकल्या-दोन्ही-चाल",
@@ -57,13 +58,13 @@
       "impact": "Traffic delays are likely near the incident location."
     },
     {
-      "id": "accident-developing-pune-midc-चाकण-औद्योगिक-क्षेत्रात-एमआयडीसीची-अतिक्रमणांवर-धडक-कारवाई-९",
-      "category": "accident",
-      "severity": "watch",
+      "id": "flood-developing-ahilyanagar-pune-highway-अहिल्यानगर-पुणे-प्रवासाला-मिळणार-दिलासा-शिक्रापू",
+      "category": "flood",
+      "severity": "warning",
       "localities": [],
       "talukas": [],
       "operationalZones": [],
-      "impact": "Traffic delays are likely near the incident location."
+      "impact": "This event may affect local awareness or movement."
     }
   ]
 }

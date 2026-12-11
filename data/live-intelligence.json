@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.1.0",
-  "generatedAt": "2026-12-11T03:42:46.106Z",
+  "generatedAt": "2026-12-11T20:14:09.875Z",
   "status": "partial",
   "releaseMode": "production-user-testing",
   "policy": {
@@ -16,8 +16,8 @@
         "name": "Open-Meteo",
         "type": "weather",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-11T03:42:15.886Z",
-        "lastSuccessfulAt": "2026-12-11T03:42:15.886Z",
+        "sourceCheckedAt": "2026-12-11T20:13:38.614Z",
+        "lastSuccessfulAt": "2026-12-11T20:13:38.614Z",
         "error": null
       },
       {
@@ -25,8 +25,8 @@
         "name": "Maharashtra WRD River & Dam RTDAS",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-11T03:42:19.282Z",
-        "lastSuccessfulAt": "2026-12-11T03:42:19.282Z",
+        "sourceCheckedAt": "2026-12-11T20:13:42.196Z",
+        "lastSuccessfulAt": "2026-12-11T20:13:42.196Z",
         "error": "RTDAS responded, but all configured readings are older than the freshness limit."
       },
       {
@@ -34,8 +34,8 @@
         "name": "Maharashtra WRD Pravah Daily Storage",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-11T03:42:19.282Z",
-        "lastSuccessfulAt": "2026-12-10T10:21:01.885Z",
+        "sourceCheckedAt": "2026-12-11T20:13:42.196Z",
+        "lastSuccessfulAt": "2026-12-11T03:42:19.282Z",
         "error": "Pravah daily report request timed out."
       },
       {
@@ -43,16 +43,16 @@
         "name": "Alert and incident sources",
         "type": "events",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-11T03:42:16.090Z",
-        "lastSuccessfulAt": "2026-12-11T03:42:16.090Z",
+        "sourceCheckedAt": "2026-12-11T20:13:38.867Z",
+        "lastSuccessfulAt": "2026-12-11T20:13:38.867Z",
         "error": "ndma_sachet: NDMA SACHET returned an invalid RSS document"
       },
       {
         "id": "imd_nowcast",
         "name": "IMD Pune Nowcast",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-11T03:42:16.090Z",
-        "lastSuccessfulAt": "2026-12-11T03:42:16.090Z",
+        "sourceCheckedAt": "2026-12-11T20:13:38.867Z",
+        "lastSuccessfulAt": "2026-12-11T20:13:38.867Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -62,7 +62,7 @@
         "id": "ndma_sachet",
         "name": "NDMA SACHET Maharashtra CAP",
         "status": "unavailable",
-        "sourceCheckedAt": "2026-12-11T03:42:16.090Z",
+        "sourceCheckedAt": "2026-12-11T20:13:38.867Z",
         "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
         "error": "NDMA SACHET returned an invalid RSS document",
         "type": "alerts"
@@ -71,8 +71,8 @@
         "id": "indian_express_pune",
         "name": "Indian Express Pune",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-11T03:42:16.090Z",
-        "lastSuccessfulAt": "2026-12-11T03:42:16.090Z",
+        "sourceCheckedAt": "2026-12-11T20:13:38.867Z",
+        "lastSuccessfulAt": "2026-12-11T20:13:38.867Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -82,8 +82,8 @@
         "id": "hindustan_times_pune",
         "name": "Hindustan Times Pune",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-11T03:42:16.090Z",
-        "lastSuccessfulAt": "2026-12-11T03:42:16.090Z",
+        "sourceCheckedAt": "2026-12-11T20:13:38.867Z",
+        "lastSuccessfulAt": "2026-12-11T20:13:38.867Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -93,8 +93,8 @@
         "id": "pune_metro",
         "name": "Pune Metro Official Updates",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-11T03:42:16.090Z",
-        "lastSuccessfulAt": "2026-12-11T03:42:16.090Z",
+        "sourceCheckedAt": "2026-12-11T20:13:38.867Z",
+        "lastSuccessfulAt": "2026-12-11T20:13:38.867Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -104,8 +104,8 @@
         "id": "free_news_api",
         "name": "FreeNewsAPI trusted-media discovery",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-11T03:42:16.090Z",
-        "lastSuccessfulAt": "2026-12-11T03:42:16.090Z",
+        "sourceCheckedAt": "2026-12-11T20:13:38.867Z",
+        "lastSuccessfulAt": "2026-12-11T20:13:38.867Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -115,8 +115,8 @@
         "id": "newsdata_io",
         "name": "NewsData.io trusted-media backup",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-11T03:42:16.090Z",
-        "lastSuccessfulAt": "2026-12-11T03:42:16.090Z",
+        "sourceCheckedAt": "2026-12-11T20:13:38.867Z",
+        "lastSuccessfulAt": "2026-12-11T20:13:38.867Z",
         "error": null,
         "etag": null,
         "itemsCollected": 1,
@@ -126,8 +126,8 @@
         "id": "google_news_discovery",
         "name": "Google News trusted-media discovery",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-11T03:42:16.090Z",
-        "lastSuccessfulAt": "2026-12-11T03:42:16.090Z",
+        "sourceCheckedAt": "2026-12-11T20:13:38.867Z",
+        "lastSuccessfulAt": "2026-12-11T20:13:38.867Z",
         "error": null,
         "itemsCollected": 5,
         "itemsQualified": 5,
@@ -139,8 +139,8 @@
         "name": "Official River & Dam Intelligence",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-11T03:42:19.282Z",
-        "lastSuccessfulAt": "2026-12-11T03:42:19.282Z",
+        "sourceCheckedAt": "2026-12-11T20:13:42.196Z",
+        "lastSuccessfulAt": "2026-12-11T20:13:42.196Z",
         "error": "Pravah: Pravah daily report request timed out."
       }
     ],
@@ -509,22 +509,22 @@
   },
   "developingSituations": [
     {
-      "id": "public-safety-developing-shooting-nationals-parth-rakesh-mane-bags-men-s-10m-air-rifle-gol",
-      "title": "Developing: Shooting Nationals: Parth Rakesh Mane bags Men's 10m Air Rifle gold in Pune",
+      "id": "flood-developing-ahilyanagar-pune-highway-अहिल्यानगर-पुणे-प्रवासाला-मिळणार-दिलासा-शिक्रापू",
+      "title": "Developing: Ahilyanagar Pune Highway: अहिल्यानगर-पुणे प्रवासाला मिळणार दिलासा; शिक्रापूरची कोंडी कमी करण्यासाठी बाह्यवळण जोडरस्त्याचे काम वेगात",
       "status": "developing",
       "confirmation": "Awaiting official confirmation",
-      "source": "Lokmat Pune",
+      "source": "eSakal Pune",
       "trust": "B",
-      "updatedAt": "2026-12-10T15:31:27.000Z"
+      "updatedAt": "2026-12-11T07:51:11.000Z"
     },
     {
-      "id": "road-closure-developing-pune-shirur-elevated-highway-four-out-of-six-diversion-routes-iden",
-      "title": "Developing: Pune-Shirur elevated highway: Four out of six diversion routes identified need upgradation | Hindustan Times",
+      "id": "public-safety-developing-bombay-high-court-orders-pune-bank-to-pay-rs-30-lakh-for-firing-p",
+      "title": "Developing: Bombay High Court orders Pune bank to pay Rs 30 lakh for firing peon who was in coma",
       "status": "developing",
       "confirmation": "Awaiting official confirmation",
-      "source": "Hindustan Times Pune",
+      "source": "Indian Express Pune",
       "trust": "B",
-      "updatedAt": "2026-12-10T02:05:20.000Z"
+      "updatedAt": "2026-12-11T06:47:05.000Z"
     },
     {
       "id": "food-safety-developing-rat-head-in-veg-curry-pune-hotel-s-registration-cancelled-18-other-",
@@ -536,31 +536,31 @@
       "updatedAt": "2026-12-09T12:32:27.000Z"
     },
     {
-      "id": "water-supply-developing-पुणे-शहरात-आणखी-१०-टक्के-पाणी-कपात-होणार-जलसंपदा-विभागाचे-महापालिक",
-      "title": "Developing: पुणे शहरात आणखी १० टक्के पाणी कपात होणार? जलसंपदा विभागाचे महापालिकेला तिसरे पत्र",
+      "id": "accident-developing-pune-just-100-metres-from-home-teen-killed-by-school-bus-on-first-day-",
+      "title": "Developing: Pune: Just 100 Metres From Home, Teen Killed By School Bus On First Day At Work",
       "status": "developing",
       "confirmation": "Awaiting official confirmation",
-      "source": "Lokmat Pune",
+      "source": "Punekar News",
       "trust": "B",
-      "updatedAt": "2026-12-10T04:19:00.000Z"
+      "updatedAt": "2026-12-11T10:30:37.000Z"
     },
     {
       "id": "accident-developing-बोअरवेलच्या-मशीनने-धूळ-उडाली-अन्-दोन-ट्रक-समोरासमोर-धडकल्या-दोन्ही-चाल",
-      "title": "Developing: बोअरवेलच्या मशीनने धूळ उडाली अन् दोन ट्रक समोरासमोर धडकल्या; दोन्ही चालक गंभीर जखमी - Marathi News | Beed Crime: Roadside Borewell Dust Blinds Drivers! Two Goods Trucks Collide Head-On On Paithan-Baramati State Hig",
+      "title": "Developing: बोअरवेलच्या मशीनने धूळ उडाली अन् दोन ट्रक समोरासमोर धडकल्या; दोन्ही चालक गंभीर जखमी Beed Marathi News | Beed Crime: Roadside Borewell Dust Blinds Drivers! Two Goods Trucks Collide Head-On On Paithan-Baramati State",
       "status": "developing",
       "confirmation": "Awaiting official confirmation",
       "source": "Lokmat Pune",
       "trust": "B",
-      "updatedAt": "2026-12-10T10:09:07.000Z"
+      "updatedAt": "2026-12-10T10:05:36.000Z"
     },
     {
-      "id": "accident-developing-pune-midc-चाकण-औद्योगिक-क्षेत्रात-एमआयडीसीची-अतिक्रमणांवर-धडक-कारवाई-९",
-      "title": "Developing: Pune MIDC: चाकण औद्योगिक क्षेत्रात एमआयडीसीची अतिक्रमणांवर धडक कारवाई; ९२ दुकाने हटवून ३५ हजार चौरस फूट जागा मोकळी",
+      "id": "flood-developing-ahilyanagar-pune-highway-अहिल्यानगर-पुणे-प्रवासाला-मिळणार-दिलासा-शिक्रापू",
+      "title": "Developing: Ahilyanagar Pune Highway: अहिल्यानगर-पुणे प्रवासाला मिळणार दिलासा; शिक्रापूरची कोंडी कमी करण्यासाठी बाह्यवळण जोडरस्त्याचे काम वेगात",
       "status": "developing",
       "confirmation": "Awaiting official confirmation",
       "source": "eSakal Pune",
       "trust": "B",
-      "updatedAt": "2026-12-10T09:10:54.000Z"
+      "updatedAt": "2026-12-11T07:51:11.000Z"
     }
   ],
   "citizenNote": "Production user testing release uses configured official/trusted source registry and generated intelligence. Some external feeds may require server-side collectors or API access."
