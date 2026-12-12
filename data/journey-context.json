@@ -1,30 +1,25 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-11T20:14:09.542Z",
+  "generatedAt": "2026-12-12T10:38:20.402Z",
   "routes": [],
   "risks": [
     {
-      "id": "flood-developing-ahilyanagar-pune-highway-अहिल्यानगर-पुणे-प्रवासाला-मिळणार-दिलासा-शिक्रापू",
-      "category": "flood",
-      "severity": "warning",
-      "localities": [
-        "Shikrapur",
-        "Shirur"
-      ],
-      "talukas": [
-        "shirur"
-      ],
-      "operationalZones": [],
-      "impact": "This event may affect local awareness or movement."
-    },
-    {
-      "id": "public-safety-developing-bombay-high-court-orders-pune-bank-to-pay-rs-30-lakh-for-firing-p",
+      "id": "public-safety-developing-pune-skywatchers-trade-screens-for-shooting-stars-as-geminids-lig",
       "category": "public_safety",
       "severity": "warning",
       "localities": [],
       "talukas": [],
       "operationalZones": [],
       "impact": "The incident may create an immediate safety risk in the affected area."
+    },
+    {
+      "id": "chemical-hazard-developing-5-workers-killed-11-injured-in-gas-leak-at-maharashtra-pharma-p",
+      "category": "chemical_hazard",
+      "severity": "emergency",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "Hazardous fumes or a chemical release may affect nearby people and travel routes."
     },
     {
       "id": "food-safety-developing-rat-head-in-veg-curry-pune-hotel-s-registration-cancelled-18-other-",
@@ -36,6 +31,15 @@
       "impact": "Unsafe or contaminated food may affect people who consumed the reported product or visited the location."
     },
     {
+      "id": "public-safety-developing-bombay-high-court-orders-pune-bank-to-pay-rs-30-lakh-for-firing-p",
+      "category": "public_safety",
+      "severity": "warning",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "The incident may create an immediate safety risk in the affected area."
+    },
+    {
       "id": "accident-developing-pune-just-100-metres-from-home-teen-killed-by-school-bus-on-first-day-",
       "category": "accident",
       "severity": "watch",
@@ -45,14 +49,23 @@
       "impact": "Traffic delays are likely near the incident location."
     },
     {
-      "id": "accident-developing-बोअरवेलच्या-मशीनने-धूळ-उडाली-अन्-दोन-ट्रक-समोरासमोर-धडकल्या-दोन्ही-चाल",
+      "id": "road-closure-developing-pune-traffic-पुणेकरांसाठी-महत्वाची-बातमी-शहरातील-वाहतुकीत-मोठा-बदल",
+      "category": "road_closure",
+      "severity": "warning",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "Route may be blocked or diverted."
+    },
+    {
+      "id": "accident-developing-कंटेनरच्या-धडकेत-५-वर्षीय-चिमुरड्याचा-मृत्यू-वडील-गंभीर-जखमी-चिखलीच्या",
       "category": "accident",
       "severity": "watch",
       "localities": [
-        "Baramati"
+        "Pimpri"
       ],
       "talukas": [
-        "baramati"
+        "pcmc"
       ],
       "operationalZones": [],
       "impact": "Traffic delays are likely near the incident location."
