@@ -1,34 +1,22 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-12T10:38:20.402Z",
+  "generatedAt": "2026-12-13T02:26:31.134Z",
   "routes": [],
   "risks": [
     {
-      "id": "public-safety-developing-pune-skywatchers-trade-screens-for-shooting-stars-as-geminids-lig",
-      "category": "public_safety",
-      "severity": "warning",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "The incident may create an immediate safety risk in the affected area."
-    },
-    {
-      "id": "chemical-hazard-developing-5-workers-killed-11-injured-in-gas-leak-at-maharashtra-pharma-p",
-      "category": "chemical_hazard",
-      "severity": "emergency",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "Hazardous fumes or a chemical release may affect nearby people and travel routes."
-    },
-    {
-      "id": "food-safety-developing-rat-head-in-veg-curry-pune-hotel-s-registration-cancelled-18-other-",
-      "category": "food_safety",
-      "severity": "warning",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "Unsafe or contaminated food may affect people who consumed the reported product or visited the location."
+      "id": "accident-developing-mact-awards-14-92-lakh-to-parents-of-teen-killed-in-kharadi-accident-2",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [
+        "Kharadi"
+      ],
+      "talukas": [
+        "pune_city"
+      ],
+      "operationalZones": [
+        "Kharadi"
+      ],
+      "impact": "Traffic delays are likely near the incident location."
     },
     {
       "id": "public-safety-developing-bombay-high-court-orders-pune-bank-to-pay-rs-30-lakh-for-firing-p",
@@ -40,15 +28,6 @@
       "impact": "The incident may create an immediate safety risk in the affected area."
     },
     {
-      "id": "accident-developing-pune-just-100-metres-from-home-teen-killed-by-school-bus-on-first-day-",
-      "category": "accident",
-      "severity": "watch",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "Traffic delays are likely near the incident location."
-    },
-    {
       "id": "road-closure-developing-pune-traffic-पुणेकरांसाठी-महत्वाची-बातमी-शहरातील-वाहतुकीत-मोठा-बदल",
       "category": "road_closure",
       "severity": "warning",
@@ -58,20 +37,47 @@
       "impact": "Route may be blocked or diverted."
     },
     {
-      "id": "accident-developing-कंटेनरच्या-धडकेत-५-वर्षीय-चिमुरड्याचा-मृत्यू-वडील-गंभीर-जखमी-चिखलीच्या",
-      "category": "accident",
-      "severity": "watch",
+      "id": "road-closure-developing-कोरेगावमूळ-रेल्वे-गेट-क्रमांक-८-चा-रस्ता-पूर्ववत-सुरू-करण्याची-माग",
+      "category": "road_closure",
+      "severity": "warning",
       "localities": [
-        "Pimpri"
+        "Uruli Kanchan"
       ],
       "talukas": [
-        "pcmc"
+        "loni_kalbhor"
       ],
+      "operationalZones": [],
+      "impact": "Route may be blocked or diverted."
+    },
+    {
+      "id": "flood-developing-ahilyanagar-pune-highway-अहिल्यानगर-पुणे-प्रवासाला-मिळणार-दिलासा-शिक्रापू",
+      "category": "flood",
+      "severity": "warning",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "This event may affect local awareness or movement."
+    },
+    {
+      "id": "accident-developing-municipal-worker-death-पिंपरीत-महापालिकेच्या-ठेकेदाराकडील-७९-वर्षीय-मह",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [],
+      "talukas": [],
       "operationalZones": [],
       "impact": "Traffic delays are likely near the incident location."
     },
     {
-      "id": "flood-developing-ahilyanagar-pune-highway-अहिल्यानगर-पुणे-प्रवासाला-मिळणार-दिलासा-शिक्रापू",
+      "id": "accident-developing-pune-accident-स्कूल-बसच्या-धडकेत-सहकारनगरमध्ये-दुचाकीस्वार-मुलाचा-मृत्",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "Traffic delays are likely near the incident location."
+    },
+    {
+      "id": "flood-developing-el-nino-effect-एल-निनोचा-प्रभाव-अतितीव्र-पुण्यात-१३०-वर्षांतील-सर्वाधिक-त",
       "category": "flood",
       "severity": "warning",
       "localities": [],
