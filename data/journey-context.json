@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-13T02:26:31.134Z",
+  "generatedAt": "2026-12-13T16:38:48.111Z",
   "routes": [],
   "risks": [
     {
@@ -19,13 +19,13 @@
       "impact": "Traffic delays are likely near the incident location."
     },
     {
-      "id": "public-safety-developing-bombay-high-court-orders-pune-bank-to-pay-rs-30-lakh-for-firing-p",
-      "category": "public_safety",
+      "id": "road-closure-developing-maval-traffic-update-पुणे-ग्रँड-टूरसाठी-मावळातील-खांडी-सावळा-रस्ता",
+      "category": "road_closure",
       "severity": "warning",
       "localities": [],
       "talukas": [],
       "operationalZones": [],
-      "impact": "The incident may create an immediate safety risk in the affected area."
+      "impact": "Route may be blocked or diverted."
     },
     {
       "id": "road-closure-developing-pune-traffic-पुणेकरांसाठी-महत्वाची-बातमी-शहरातील-वाहतुकीत-मोठा-बदल",
@@ -50,31 +50,22 @@
       "impact": "Route may be blocked or diverted."
     },
     {
-      "id": "flood-developing-ahilyanagar-pune-highway-अहिल्यानगर-पुणे-प्रवासाला-मिळणार-दिलासा-शिक्रापू",
-      "category": "flood",
-      "severity": "warning",
+      "id": "fire-developing-pune-fire-news-कात्रजमध्ये-पत्र्याच्या-शेडला-आग-शेजारील-इमारतीलाही-आगीची-झ",
+      "category": "fire",
+      "severity": "watch",
       "localities": [],
       "talukas": [],
       "operationalZones": [],
       "impact": "This event may affect local awareness or movement."
     },
     {
-      "id": "accident-developing-municipal-worker-death-पिंपरीत-महापालिकेच्या-ठेकेदाराकडील-७९-वर्षीय-मह",
-      "category": "accident",
-      "severity": "watch",
+      "id": "fire-developing-chemical-container-fire-पुणे-सोलापूर-महामार्गावर-केमिकल-कंटेनरला-भीषण-आग-च",
+      "category": "fire",
+      "severity": "warning",
       "localities": [],
       "talukas": [],
       "operationalZones": [],
-      "impact": "Traffic delays are likely near the incident location."
-    },
-    {
-      "id": "accident-developing-pune-accident-स्कूल-बसच्या-धडकेत-सहकारनगरमध्ये-दुचाकीस्वार-मुलाचा-मृत्",
-      "category": "accident",
-      "severity": "watch",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "Traffic delays are likely near the incident location."
+      "impact": "This event may affect local awareness or movement."
     },
     {
       "id": "flood-developing-el-nino-effect-एल-निनोचा-प्रभाव-अतितीव्र-पुण्यात-१३०-वर्षांतील-सर्वाधिक-त",
@@ -84,6 +75,33 @@
       "talukas": [],
       "operationalZones": [],
       "impact": "This event may affect local awareness or movement."
+    },
+    {
+      "id": "accident-developing-pune-lok-adalat-अपघातात-इंजिनिअर-आई-गमावलेल्या-एक-वर्षाच्या-बाळाला-आणि",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "Traffic delays are likely near the incident location."
+    },
+    {
+      "id": "accident-developing-pune-accident-फुरसुंगीत-भरधाव-वाहनाची-पादचाऱ्याला-धडक-३९-वर्षीय-व्यक्त",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "Traffic delays are likely near the incident location."
+    },
+    {
+      "id": "accident-developing-municipal-worker-death-पिंपरीत-महापालिकेच्या-ठेकेदाराकडील-७९-वर्षीय-मह",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "Traffic delays are likely near the incident location."
     }
   ]
 }
