@@ -1,10 +1,21 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-13T16:38:48.111Z",
+  "generatedAt": "2026-12-14T06:50:16.628Z",
   "routes": [],
   "risks": [
     {
-      "id": "accident-developing-mact-awards-14-92-lakh-to-parents-of-teen-killed-in-kharadi-accident-2",
+      "id": "fire-developing-two-container-trucks-damaged-on-pune-solapur-highway-after-fire-breaks-out",
+      "category": "fire",
+      "severity": "warning",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [
+        "Pune-Solapur Highway"
+      ],
+      "impact": "This event may affect local awareness or movement."
+    },
+    {
+      "id": "accident-developing-mact-awards-14-92-lakh-to-parents-of-teen-killed-in-kharadi-accident-h",
       "category": "accident",
       "severity": "watch",
       "localities": [
@@ -37,19 +48,6 @@
       "impact": "Route may be blocked or diverted."
     },
     {
-      "id": "road-closure-developing-कोरेगावमूळ-रेल्वे-गेट-क्रमांक-८-चा-रस्ता-पूर्ववत-सुरू-करण्याची-माग",
-      "category": "road_closure",
-      "severity": "warning",
-      "localities": [
-        "Uruli Kanchan"
-      ],
-      "talukas": [
-        "loni_kalbhor"
-      ],
-      "operationalZones": [],
-      "impact": "Route may be blocked or diverted."
-    },
-    {
       "id": "fire-developing-pune-fire-news-कात्रजमध्ये-पत्र्याच्या-शेडला-आग-शेजारील-इमारतीलाही-आगीची-झ",
       "category": "fire",
       "severity": "watch",
@@ -59,49 +57,13 @@
       "impact": "This event may affect local awareness or movement."
     },
     {
-      "id": "fire-developing-chemical-container-fire-पुणे-सोलापूर-महामार्गावर-केमिकल-कंटेनरला-भीषण-आग-च",
-      "category": "fire",
-      "severity": "warning",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "This event may affect local awareness or movement."
-    },
-    {
-      "id": "flood-developing-el-nino-effect-एल-निनोचा-प्रभाव-अतितीव्र-पुण्यात-१३०-वर्षांतील-सर्वाधिक-त",
+      "id": "flood-developing-pune-marathon-हजारो-धावपटूंचा-अभूतपूर्व-जल्लोष-सकाळ-बजाज-पुणे-मॅरेथॉन-ला-",
       "category": "flood",
       "severity": "warning",
       "localities": [],
       "talukas": [],
       "operationalZones": [],
       "impact": "This event may affect local awareness or movement."
-    },
-    {
-      "id": "accident-developing-pune-lok-adalat-अपघातात-इंजिनिअर-आई-गमावलेल्या-एक-वर्षाच्या-बाळाला-आणि",
-      "category": "accident",
-      "severity": "watch",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "Traffic delays are likely near the incident location."
-    },
-    {
-      "id": "accident-developing-pune-accident-फुरसुंगीत-भरधाव-वाहनाची-पादचाऱ्याला-धडक-३९-वर्षीय-व्यक्त",
-      "category": "accident",
-      "severity": "watch",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "Traffic delays are likely near the incident location."
-    },
-    {
-      "id": "accident-developing-municipal-worker-death-पिंपरीत-महापालिकेच्या-ठेकेदाराकडील-७९-वर्षीय-मह",
-      "category": "accident",
-      "severity": "watch",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "Traffic delays are likely near the incident location."
     }
   ]
 }
