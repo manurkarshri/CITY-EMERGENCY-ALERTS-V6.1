@@ -1,33 +1,16 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-14T06:50:16.628Z",
+  "generatedAt": "2026-12-15T03:00:21.993Z",
   "routes": [],
   "risks": [
     {
-      "id": "fire-developing-two-container-trucks-damaged-on-pune-solapur-highway-after-fire-breaks-out",
-      "category": "fire",
-      "severity": "warning",
+      "id": "chemical-hazard-developing-3-held-over-gas-leak-that-killed-five-workers-in-sambhajinagar-",
+      "category": "chemical_hazard",
+      "severity": "emergency",
       "localities": [],
       "talukas": [],
-      "operationalZones": [
-        "Pune-Solapur Highway"
-      ],
-      "impact": "This event may affect local awareness or movement."
-    },
-    {
-      "id": "accident-developing-mact-awards-14-92-lakh-to-parents-of-teen-killed-in-kharadi-accident-h",
-      "category": "accident",
-      "severity": "watch",
-      "localities": [
-        "Kharadi"
-      ],
-      "talukas": [
-        "pune_city"
-      ],
-      "operationalZones": [
-        "Kharadi"
-      ],
-      "impact": "Traffic delays are likely near the incident location."
+      "operationalZones": [],
+      "impact": "Hazardous fumes or a chemical release may affect nearby people and travel routes."
     },
     {
       "id": "road-closure-developing-maval-traffic-update-पुणे-ग्रँड-टूरसाठी-मावळातील-खांडी-सावळा-रस्ता",
@@ -39,13 +22,17 @@
       "impact": "Route may be blocked or diverted."
     },
     {
-      "id": "road-closure-developing-pune-traffic-पुणेकरांसाठी-महत्वाची-बातमी-शहरातील-वाहतुकीत-मोठा-बदल",
-      "category": "road_closure",
-      "severity": "warning",
-      "localities": [],
-      "talukas": [],
+      "id": "fire-developing-bhosari-fire-भोसरी-दिघी-रस्त्यालगत-कचऱ्याला-आग-लागून-चार-दिवस-उलटले-लाखो-ल",
+      "category": "fire",
+      "severity": "watch",
+      "localities": [
+        "Bhosari"
+      ],
+      "talukas": [
+        "pcmc"
+      ],
       "operationalZones": [],
-      "impact": "Route may be blocked or diverted."
+      "impact": "This event may affect local awareness or movement."
     },
     {
       "id": "fire-developing-pune-fire-news-कात्रजमध्ये-पत्र्याच्या-शेडला-आग-शेजारील-इमारतीलाही-आगीची-झ",
@@ -57,6 +44,15 @@
       "impact": "This event may affect local awareness or movement."
     },
     {
+      "id": "accident-developing-tempo-two-wheeler-accident-पुणे-सातारा-रस्त्यावर-भीषण-अपघात-टेम्पोच्या",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "Traffic delays are likely near the incident location."
+    },
+    {
       "id": "flood-developing-pune-marathon-हजारो-धावपटूंचा-अभूतपूर्व-जल्लोष-सकाळ-बजाज-पुणे-मॅरेथॉन-ला-",
       "category": "flood",
       "severity": "warning",
@@ -64,6 +60,33 @@
       "talukas": [],
       "operationalZones": [],
       "impact": "This event may affect local awareness or movement."
+    },
+    {
+      "id": "fire-developing-st-bus-शैक्षणिक-सहलींसाठी-लालपरीलाच-अधिक-पसंती-२५७-बसचे-आगाऊ-आरक्षण-पुणे-व",
+      "category": "fire",
+      "severity": "watch",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "This event may affect local awareness or movement."
+    },
+    {
+      "id": "flood-developing-nddb-कात्रजमध्ये-१६-लाखांचा-हर्बल-मिनी-पशुपूरक-प्रकल्प-सुरू-जनावरांच्या-आ",
+      "category": "flood",
+      "severity": "warning",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "This event may affect local awareness or movement."
+    },
+    {
+      "id": "accident-developing-pune-accident-फुरसुंगीत-भरधाव-वाहनाची-पादचाऱ्याला-धडक-३९-वर्षीय-व्यक्त",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "Traffic delays are likely near the incident location."
     }
   ]
 }

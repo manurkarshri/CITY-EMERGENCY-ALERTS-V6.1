@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.1.0",
-  "generatedAt": "2026-12-14T06:50:16.757Z",
+  "generatedAt": "2026-12-15T03:00:22.112Z",
   "status": "partial",
   "releaseMode": "production-user-testing",
   "policy": {
@@ -16,8 +16,8 @@
         "name": "Open-Meteo",
         "type": "weather",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-14T06:49:43.529Z",
-        "lastSuccessfulAt": "2026-12-14T06:49:43.529Z",
+        "sourceCheckedAt": "2026-12-15T02:59:52.402Z",
+        "lastSuccessfulAt": "2026-12-15T02:59:52.402Z",
         "error": null
       },
       {
@@ -25,8 +25,8 @@
         "name": "Maharashtra WRD River & Dam RTDAS",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-14T06:49:47.040Z",
-        "lastSuccessfulAt": "2026-12-14T06:49:47.040Z",
+        "sourceCheckedAt": "2026-12-15T02:59:55.909Z",
+        "lastSuccessfulAt": "2026-12-15T02:59:55.909Z",
         "error": "RTDAS responded, but all configured readings are older than the freshness limit."
       },
       {
@@ -34,8 +34,8 @@
         "name": "Maharashtra WRD Pravah Daily Storage",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-14T06:49:47.040Z",
-        "lastSuccessfulAt": "2026-12-13T16:38:21.022Z",
+        "sourceCheckedAt": "2026-12-15T02:59:55.909Z",
+        "lastSuccessfulAt": "2026-12-14T06:49:47.040Z",
         "error": "Pravah daily report request timed out."
       },
       {
@@ -43,16 +43,16 @@
         "name": "Alert and incident sources",
         "type": "events",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-14T06:49:43.713Z",
-        "lastSuccessfulAt": "2026-12-14T06:49:43.713Z",
+        "sourceCheckedAt": "2026-12-15T02:59:52.694Z",
+        "lastSuccessfulAt": "2026-12-15T02:59:52.694Z",
         "error": "ndma_sachet: NDMA SACHET returned an invalid RSS document"
       },
       {
         "id": "imd_nowcast",
         "name": "IMD Pune Nowcast",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-14T06:49:43.713Z",
-        "lastSuccessfulAt": "2026-12-14T06:49:43.713Z",
+        "sourceCheckedAt": "2026-12-15T02:59:52.694Z",
+        "lastSuccessfulAt": "2026-12-15T02:59:52.694Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -62,7 +62,7 @@
         "id": "ndma_sachet",
         "name": "NDMA SACHET Maharashtra CAP",
         "status": "unavailable",
-        "sourceCheckedAt": "2026-12-14T06:49:43.713Z",
+        "sourceCheckedAt": "2026-12-15T02:59:52.694Z",
         "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
         "error": "NDMA SACHET returned an invalid RSS document",
         "type": "alerts"
@@ -71,8 +71,8 @@
         "id": "indian_express_pune",
         "name": "Indian Express Pune",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-14T06:49:43.713Z",
-        "lastSuccessfulAt": "2026-12-14T06:49:43.713Z",
+        "sourceCheckedAt": "2026-12-15T02:59:52.694Z",
+        "lastSuccessfulAt": "2026-12-15T02:59:52.694Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -82,19 +82,19 @@
         "id": "hindustan_times_pune",
         "name": "Hindustan Times Pune",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-14T06:49:43.713Z",
-        "lastSuccessfulAt": "2026-12-14T06:49:43.713Z",
+        "sourceCheckedAt": "2026-12-15T02:59:52.694Z",
+        "lastSuccessfulAt": "2026-12-15T02:59:52.694Z",
         "error": null,
         "etag": null,
-        "itemsCollected": 0,
+        "itemsCollected": 1,
         "type": "incidents"
       },
       {
         "id": "pune_metro",
         "name": "Pune Metro Official Updates",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-14T06:49:43.713Z",
-        "lastSuccessfulAt": "2026-12-14T06:49:43.713Z",
+        "sourceCheckedAt": "2026-12-15T02:59:52.694Z",
+        "lastSuccessfulAt": "2026-12-15T02:59:52.694Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -104,8 +104,8 @@
         "id": "free_news_api",
         "name": "FreeNewsAPI trusted-media discovery",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-14T06:49:43.713Z",
-        "lastSuccessfulAt": "2026-12-14T06:49:43.713Z",
+        "sourceCheckedAt": "2026-12-15T02:59:52.694Z",
+        "lastSuccessfulAt": "2026-12-15T02:59:52.694Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -115,8 +115,8 @@
         "id": "newsdata_io",
         "name": "NewsData.io trusted-media backup",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-14T06:49:43.713Z",
-        "lastSuccessfulAt": "2026-12-14T06:49:43.713Z",
+        "sourceCheckedAt": "2026-12-15T02:59:52.694Z",
+        "lastSuccessfulAt": "2026-12-15T02:59:52.694Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -126,12 +126,12 @@
         "id": "google_news_discovery",
         "name": "Google News trusted-media discovery",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-14T06:49:43.713Z",
-        "lastSuccessfulAt": "2026-12-14T06:49:43.713Z",
+        "sourceCheckedAt": "2026-12-15T02:59:52.694Z",
+        "lastSuccessfulAt": "2026-12-15T02:59:52.694Z",
         "error": null,
-        "itemsCollected": 7,
-        "itemsQualified": 7,
-        "itemsMaterialized": 6,
+        "itemsCollected": 10,
+        "itemsQualified": 10,
+        "itemsMaterialized": 8,
         "type": "incidents"
       },
       {
@@ -139,8 +139,8 @@
         "name": "Official River & Dam Intelligence",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-14T06:49:47.040Z",
-        "lastSuccessfulAt": "2026-12-14T06:49:47.040Z",
+        "sourceCheckedAt": "2026-12-15T02:59:55.909Z",
+        "lastSuccessfulAt": "2026-12-15T02:59:55.909Z",
         "error": "Pravah: Pravah daily report request timed out."
       }
     ],
@@ -503,28 +503,19 @@
     "officialSourcesConfigured": 7,
     "trustedMediaSourcesConfigured": 28,
     "alertsAvailable": 0,
-    "incidentsAvailable": 6,
+    "incidentsAvailable": 9,
     "weatherRegionsAvailable": 5,
     "journeyAssessmentsAvailable": 3
   },
   "developingSituations": [
     {
-      "id": "fire-developing-two-container-trucks-damaged-on-pune-solapur-highway-after-fire-breaks-out",
-      "title": "Developing: Two container trucks damaged on Pune-Solapur highway after fire breaks out in one of them",
-      "status": "developing",
-      "confirmation": "Awaiting official confirmation",
-      "source": "Times of India",
-      "trust": "B",
-      "updatedAt": "2026-12-14T00:19:00.000Z"
-    },
-    {
-      "id": "accident-developing-mact-awards-14-92-lakh-to-parents-of-teen-killed-in-kharadi-accident-h",
-      "title": "Developing: MACT awards ₹14.92 lakh to parents of teen killed in Kharadi accident | Hindustan Times",
+      "id": "chemical-hazard-developing-3-held-over-gas-leak-that-killed-five-workers-in-sambhajinagar-",
+      "title": "Developing: 3 held over gas leak that killed five workers in Sambhajinagar",
       "status": "developing",
       "confirmation": "Awaiting official confirmation",
       "source": "Hindustan Times Pune",
       "trust": "B",
-      "updatedAt": "2026-12-13T02:13:10.000Z"
+      "updatedAt": "2026-12-15T02:08:30.000Z"
     },
     {
       "id": "road-closure-developing-maval-traffic-update-पुणे-ग्रँड-टूरसाठी-मावळातील-खांडी-सावळा-रस्ता",
@@ -536,13 +527,13 @@
       "updatedAt": "2026-12-13T15:59:20.000Z"
     },
     {
-      "id": "road-closure-developing-pune-traffic-पुणेकरांसाठी-महत्वाची-बातमी-शहरातील-वाहतुकीत-मोठा-बदल",
-      "title": "Developing: Pune Traffic: पुणेकरांसाठी महत्वाची बातमी! शहरातील वाहतुकीत मोठा बदल, पर्यायी मार्ग कोणते?",
+      "id": "fire-developing-bhosari-fire-भोसरी-दिघी-रस्त्यालगत-कचऱ्याला-आग-लागून-चार-दिवस-उलटले-लाखो-ल",
+      "title": "Developing: Bhosari Fire : भोसरी-दिघी रस्त्यालगत कचऱ्याला आग लागून चार दिवस उलटले; लाखो लिटर पाणी वापरूनही अग्निशमन दलाला आग विझविण्यात अपयश",
       "status": "developing",
       "confirmation": "Awaiting official confirmation",
-      "source": "Saam TV",
+      "source": "eSakal Pune",
       "trust": "B",
-      "updatedAt": "2026-12-12T07:01:31.000Z"
+      "updatedAt": "2026-12-14T18:20:42.000Z"
     },
     {
       "id": "fire-developing-pune-fire-news-कात्रजमध्ये-पत्र्याच्या-शेडला-आग-शेजारील-इमारतीलाही-आगीची-झ",
@@ -554,6 +545,15 @@
       "updatedAt": "2026-12-13T11:28:32.000Z"
     },
     {
+      "id": "accident-developing-tempo-two-wheeler-accident-पुणे-सातारा-रस्त्यावर-भीषण-अपघात-टेम्पोच्या",
+      "title": "Developing: Tempo Two Wheeler Accident : पुणे सातारा रस्त्यावर भीषण अपघात! टेम्पोच्या धडकेत दुचाकीवरील तीन कामगारांचा मृत्यू; दोन जण जखमी",
+      "status": "developing",
+      "confirmation": "Awaiting official confirmation",
+      "source": "eSakal Pune",
+      "trust": "B",
+      "updatedAt": "2026-12-14T14:01:19.000Z"
+    },
+    {
       "id": "flood-developing-pune-marathon-हजारो-धावपटूंचा-अभूतपूर्व-जल्लोष-सकाळ-बजाज-पुणे-मॅरेथॉन-ला-",
       "title": "Developing: Pune Marathon : हजारो धावपटूंचा अभूतपूर्व जल्लोष ,‘सकाळ’ - ‘बजाज पुणे मॅरेथॉन’ला उत्स्फूर्त प्रतिसाद",
       "status": "developing",
@@ -561,6 +561,33 @@
       "source": "eSakal Pune",
       "trust": "B",
       "updatedAt": "2026-12-14T03:49:51.000Z"
+    },
+    {
+      "id": "fire-developing-st-bus-शैक्षणिक-सहलींसाठी-लालपरीलाच-अधिक-पसंती-२५७-बसचे-आगाऊ-आरक्षण-पुणे-व",
+      "title": "Developing: St Bus : शैक्षणिक सहलींसाठी लालपरीलाच अधिक पसंती! २५७ बसचे आगाऊ आरक्षण; पुणे विभागातील १३ आगारांतून प्रतिसाद",
+      "status": "developing",
+      "confirmation": "Awaiting official confirmation",
+      "source": "eSakal Pune",
+      "trust": "B",
+      "updatedAt": "2026-12-14T18:06:44.000Z"
+    },
+    {
+      "id": "flood-developing-nddb-कात्रजमध्ये-१६-लाखांचा-हर्बल-मिनी-पशुपूरक-प्रकल्प-सुरू-जनावरांच्या-आ",
+      "title": "Developing: NDDB : कात्रजमध्ये १६ लाखांचा हर्बल मिनी पशुपूरक प्रकल्प सुरू; जनावरांच्या आरोग्यासाठी आयुर्वेदिक औषधांची निर्मिती करण्याचा पुणे जिल्हा दूध संघाचा उपक्रम",
+      "status": "developing",
+      "confirmation": "Awaiting official confirmation",
+      "source": "eSakal Pune",
+      "trust": "B",
+      "updatedAt": "2026-12-14T12:33:17.000Z"
+    },
+    {
+      "id": "accident-developing-pune-accident-फुरसुंगीत-भरधाव-वाहनाची-पादचाऱ्याला-धडक-३९-वर्षीय-व्यक्त",
+      "title": "Developing: Pune Accident: फुरसुंगीत भरधाव वाहनाची पादचाऱ्याला धडक; ३९ वर्षीय व्यक्तीचा मृत्यू, मदत न करताच चालक पसार",
+      "status": "developing",
+      "confirmation": "Awaiting official confirmation",
+      "source": "eSakal Pune",
+      "trust": "B",
+      "updatedAt": "2026-12-13T14:53:44.000Z"
     }
   ],
   "citizenNote": "Production user testing release uses configured official/trusted source registry and generated intelligence. Some external feeds may require server-side collectors or API access."
