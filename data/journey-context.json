@@ -1,25 +1,62 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-15T03:00:21.993Z",
+  "generatedAt": "2026-12-15T22:56:18.491Z",
   "routes": [],
   "risks": [
     {
-      "id": "chemical-hazard-developing-3-held-over-gas-leak-that-killed-five-workers-in-sambhajinagar-",
-      "category": "chemical_hazard",
+      "id": "accident-developing-pune-accident-3-killed-woman-seriously-injured-as-speeding-truck-hits-",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [
+        "Rajgad"
+      ],
+      "talukas": [
+        "velhe"
+      ],
+      "operationalZones": [
+        "Pune-Satara Highway"
+      ],
+      "impact": "Traffic delays are likely near the incident location."
+    },
+    {
+      "id": "explosion-developing-pune-mother-son-duo-sustain-burn-injuries-after-cylinder-blast-in-kot",
+      "category": "explosion",
       "severity": "emergency",
+      "localities": [
+        "Kothrud"
+      ],
+      "talukas": [
+        "pune_city"
+      ],
+      "operationalZones": [],
+      "impact": "There may be an immediate risk to life and a wider safety perimeter may be required."
+    },
+    {
+      "id": "accident-developing-3-labourers-returning-home-killed-as-truck-hits-multiple-vehicles-on-h",
+      "category": "accident",
+      "severity": "watch",
       "localities": [],
       "talukas": [],
       "operationalZones": [],
-      "impact": "Hazardous fumes or a chemical release may affect nearby people and travel routes."
+      "impact": "Traffic delays are likely near the incident location."
     },
     {
-      "id": "road-closure-developing-maval-traffic-update-पुणे-ग्रँड-टूरसाठी-मावळातील-खांडी-सावळा-रस्ता",
+      "id": "road-closure-developing-pune-पुण्यातील-वाहतुकीत-मोठा-बदल-या-रस्त्यावरील-वाहतूक-३-तासांसाठी",
       "category": "road_closure",
       "severity": "warning",
       "localities": [],
       "talukas": [],
       "operationalZones": [],
       "impact": "Route may be blocked or diverted."
+    },
+    {
+      "id": "accident-developing-tempo-two-wheeler-accident-पुणे-सातारा-रस्त्यावर-भीषण-अपघात-टेम्पोच्या",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "Traffic delays are likely near the incident location."
     },
     {
       "id": "fire-developing-bhosari-fire-भोसरी-दिघी-रस्त्यालगत-कचऱ्याला-आग-लागून-चार-दिवस-उलटले-लाखो-ल",
@@ -35,43 +72,7 @@
       "impact": "This event may affect local awareness or movement."
     },
     {
-      "id": "fire-developing-pune-fire-news-कात्रजमध्ये-पत्र्याच्या-शेडला-आग-शेजारील-इमारतीलाही-आगीची-झ",
-      "category": "fire",
-      "severity": "watch",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "This event may affect local awareness or movement."
-    },
-    {
-      "id": "accident-developing-tempo-two-wheeler-accident-पुणे-सातारा-रस्त्यावर-भीषण-अपघात-टेम्पोच्या",
-      "category": "accident",
-      "severity": "watch",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "Traffic delays are likely near the incident location."
-    },
-    {
       "id": "flood-developing-pune-marathon-हजारो-धावपटूंचा-अभूतपूर्व-जल्लोष-सकाळ-बजाज-पुणे-मॅरेथॉन-ला-",
-      "category": "flood",
-      "severity": "warning",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "This event may affect local awareness or movement."
-    },
-    {
-      "id": "fire-developing-st-bus-शैक्षणिक-सहलींसाठी-लालपरीलाच-अधिक-पसंती-२५७-बसचे-आगाऊ-आरक्षण-पुणे-व",
-      "category": "fire",
-      "severity": "watch",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "This event may affect local awareness or movement."
-    },
-    {
-      "id": "flood-developing-nddb-कात्रजमध्ये-१६-लाखांचा-हर्बल-मिनी-पशुपूरक-प्रकल्प-सुरू-जनावरांच्या-आ",
       "category": "flood",
       "severity": "warning",
       "localities": [],
@@ -87,6 +88,15 @@
       "talukas": [],
       "operationalZones": [],
       "impact": "Traffic delays are likely near the incident location."
+    },
+    {
+      "id": "water-supply-developing-पुणे-पुणे-शहरातील-पाणी-कपातीचा-फैसला-आज-दिवसाआड-पाणीपुरवठ्याची-शक्",
+      "category": "water_supply",
+      "severity": "advisory",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "Local water supply may be reduced or unavailable."
     }
   ]
 }

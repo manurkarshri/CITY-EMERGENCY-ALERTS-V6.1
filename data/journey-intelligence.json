@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-15T03:00:22.078Z",
+  "generatedAt": "2026-12-15T22:56:18.580Z",
   "status": "healthy",
   "journeys": [
     {
@@ -8,7 +8,7 @@
       "start": "Kharadi",
       "destination": "Hinjawadi",
       "departure": "now",
-      "generatedAt": "2026-12-15T03:00:22.078Z",
+      "generatedAt": "2026-12-15T22:56:18.580Z",
       "bestRoute": {
         "id": "kharadi-hinjawadi-pashan",
         "label": "Kharadi to Hinjawadi via Pashan",
@@ -123,18 +123,25 @@
           "mapsQuery": "Kharadi to Hinjawadi via Baner Wakad",
           "routeType": "known-corridor",
           "journeySuitability": {
-            "score": 65,
+            "score": 60,
             "label": "Proceed with Caution",
             "recommendation": "Proceed with caution and allow extra travel time.",
             "reasons": [
-              "Developing: 3 held over gas leak that killed five workers in Sambhajinagar may significantly affect this route."
+              "Developing: Pune Accident: 3 Killed, Woman Seriously Injured as Speeding Truck Hits Two Two-Wheelers on Pune-Satara... may cause delays or safety concerns.",
+              "Developing: 3 labourers returning home killed as truck hits multiple vehicles on highway in Pune may cause delays or safety concerns."
             ],
             "penalties": [
               {
-                "eventId": "chemical-hazard-developing-3-held-over-gas-leak-that-killed-five-workers-in-sambhajinagar-",
-                "category": "chemical_hazard",
-                "penalty": 35,
-                "title": "Developing: 3 held over gas leak that killed five workers in Sambhajinagar"
+                "eventId": "accident-developing-pune-accident-3-killed-woman-seriously-injured-as-speeding-truck-hits-",
+                "category": "accident",
+                "penalty": 20,
+                "title": "Developing: Pune Accident: 3 Killed, Woman Seriously Injured as Speeding Truck Hits Two Two-Wheelers on Pune-Satara..."
+              },
+              {
+                "eventId": "accident-developing-3-labourers-returning-home-killed-as-truck-hits-multiple-vehicles-on-h",
+                "category": "accident",
+                "penalty": 20,
+                "title": "Developing: 3 labourers returning home killed as truck hits multiple vehicles on highway in Pune"
               }
             ]
           },
@@ -143,7 +150,7 @@
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Baner%20Wakad",
           "rank": 2,
           "recommended": false,
-          "explanation": "Kharadi to Hinjawadi via NH48: Journey suitability is Proceed with Caution (65/100). Estimated travel time is about 80 minutes including around 15 minutes delay. Main reason: Developing: 3 held over gas leak that killed five workers in Sambhajinagar may significantly affect this route."
+          "explanation": "Kharadi to Hinjawadi via NH48: Journey suitability is Proceed with Caution (60/100). Estimated travel time is about 80 minutes including around 15 minutes delay. Main reason: Developing: Pune Accident: 3 Killed, Woman Seriously Injured as Speeding Truck Hits Two Two-Wheelers on Pune-Satara... may cause delays or safety concerns."
         }
       ]
     },
@@ -152,7 +159,7 @@
       "start": "Pune",
       "destination": "Lonavala",
       "departure": "now",
-      "generatedAt": "2026-12-15T03:00:22.078Z",
+      "generatedAt": "2026-12-15T22:56:18.580Z",
       "bestRoute": {
         "id": "pune-lonavala-expressway",
         "label": "Pune to Lonavala via Mumbai-Pune Expressway",
@@ -245,7 +252,7 @@
       "start": "Swargate",
       "destination": "Sinhagad Road",
       "departure": "now",
-      "generatedAt": "2026-12-15T03:00:22.078Z",
+      "generatedAt": "2026-12-15T22:56:18.580Z",
       "bestRoute": {
         "id": "swargate-sinhagad-road",
         "label": "Swargate to Sinhagad Road",
