@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-17T01:24:08.004Z",
+  "generatedAt": "2026-12-17T07:45:27.294Z",
   "routes": [],
   "risks": [
     {
@@ -13,13 +13,17 @@
       "impact": "Traffic delays are likely near the incident location."
     },
     {
-      "id": "road-closure-developing-pune-पुण्यातील-वाहतुकीत-मोठा-बदल-या-रस्त्यावरील-वाहतूक-३-तासांसाठी",
-      "category": "road_closure",
-      "severity": "warning",
-      "localities": [],
-      "talukas": [],
+      "id": "explosion-developing-gas-cylinder-explosion-triggers-fire-in-kothrud-house-two-injured-hin",
+      "category": "explosion",
+      "severity": "emergency",
+      "localities": [
+        "Kothrud"
+      ],
+      "talukas": [
+        "pune_city"
+      ],
       "operationalZones": [],
-      "impact": "Route may be blocked or diverted."
+      "impact": "There may be an immediate risk to life and a wider safety perimeter may be required."
     }
   ]
 }
