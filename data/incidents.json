@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.1.0",
-  "generatedAt": "2026-12-18T08:30:52.307Z",
+  "generatedAt": "2026-12-18T15:18:34.321Z",
   "sourceStatus": "stale",
   "items": [
     {
@@ -27,9 +27,9 @@
       "operationalZones": [],
       "publishedAt": "2026-12-18T02:23:40.000Z",
       "lastUpdated": "2026-12-18T02:23:40.000Z",
-      "sourceCheckedAt": "2026-12-18T08:30:22.472Z",
-      "lastVerifiedAt": "2026-12-18T08:30:22.472Z",
-      "intelligenceGeneratedAt": "2026-12-18T08:30:52.307Z",
+      "sourceCheckedAt": "2026-12-18T15:17:58.851Z",
+      "lastVerifiedAt": "2026-12-18T15:17:58.851Z",
+      "intelligenceGeneratedAt": "2026-12-18T15:18:34.321Z",
       "expiresAt": "2026-12-19T02:23:40.000Z",
       "lifecycle": "developing",
       "confidence": "Low",
@@ -76,9 +76,9 @@
       "operationalZones": [],
       "publishedAt": "2026-12-18T02:14:00.000Z",
       "lastUpdated": "2026-12-18T02:14:00.000Z",
-      "sourceCheckedAt": "2026-12-18T08:30:22.472Z",
-      "lastVerifiedAt": "2026-12-18T08:30:22.472Z",
-      "intelligenceGeneratedAt": "2026-12-18T08:30:52.307Z",
+      "sourceCheckedAt": "2026-12-18T15:17:58.851Z",
+      "lastVerifiedAt": "2026-12-18T15:17:58.851Z",
+      "intelligenceGeneratedAt": "2026-12-18T15:18:34.321Z",
       "expiresAt": "2026-12-19T02:14:00.000Z",
       "lifecycle": "developing",
       "confidence": "Low",
@@ -129,9 +129,9 @@
       "operationalZones": [],
       "publishedAt": "2026-12-17T00:25:00.000Z",
       "lastUpdated": "2026-12-17T00:25:00.000Z",
-      "sourceCheckedAt": "2026-12-18T08:30:22.472Z",
-      "lastVerifiedAt": "2026-12-18T08:30:22.472Z",
-      "intelligenceGeneratedAt": "2026-12-18T08:30:52.307Z",
+      "sourceCheckedAt": "2026-12-18T15:17:58.851Z",
+      "lastVerifiedAt": "2026-12-18T15:17:58.851Z",
+      "intelligenceGeneratedAt": "2026-12-18T15:18:34.321Z",
       "expiresAt": "2026-12-20T00:25:00.000Z",
       "lifecycle": "developing",
       "confidence": "Medium",
@@ -144,13 +144,70 @@
       "discoveryOnly": true,
       "reportedAuthority": "",
       "alertBasis": "",
-      "discoveredAt": "2026-12-18T08:30:22.472Z",
+      "discoveredAt": "2026-12-18T15:17:58.851Z",
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
       "roadNumbers": [],
       "geographicScope": "local",
-      "relatedEventIds": [],
+      "relatedEventIds": [
+        "flood-developing-katraj-news-पेशवेकालीन-भुयारी-जलवाहिनीचा-मुद्दा-विधिमंडळात-दुरुस्ती-करून-"
+      ],
+      "independentSourceCount": 1,
+      "corroboratedByIndependentSources": false
+    },
+    {
+      "id": "flood-developing-katraj-news-पेशवेकालीन-भुयारी-जलवाहिनीचा-मुद्दा-विधिमंडळात-दुरुस्ती-करून-",
+      "eventKind": "incident",
+      "sourceId": "sakal",
+      "title": "Developing: Katraj News : पेशवेकालीन भुयारी जलवाहिनीचा मुद्दा विधिमंडळात; दुरुस्ती करून वहिनी पूर्ववत करण्याची आमदार टिळेकर यांची मागणी",
+      "summary": "A current trusted-media report relevant to Pune District.",
+      "category": "flood",
+      "severity": "warning",
+      "source": "eSakal Pune",
+      "sourceTrust": "B",
+      "sources": [
+        {
+          "name": "eSakal Pune",
+          "trust": "B",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUXduV2F4T091QS1xdjdRRE5XdEFKaWlKaU13ZG5UcWt1cTA1aDExZEpsOUdqZGRneUpXbVp1S2hGZTRqUTBJOTM4TVBac2ZhSU9BVTZKUmcxc1Z1TC11TERYZVV3Y25OczBjS1BLQWI4THUzWU1GNnRyOC02VDNpVU1FQUtScUhmYlhoWWh0TjFtTS1zTExJbFZIYV9xZ0pmb1N6MmRkaVA5M09UNWE1bklwWmdhM2xqWmM2OGw4SS1sNmNkYUZPSkdybUQ0QzFTQVc4Y2x1UmdXa3BHcWlIUjZZa0o?oc=5",
+          "origin": ""
+        }
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUXduV2F4T091QS1xdjdRRE5XdEFKaWlKaU13ZG5UcWt1cTA1aDExZEpsOUdqZGRneUpXbVp1S2hGZTRqUTBJOTM4TVBac2ZhSU9BVTZKUmcxc1Z1TC11TERYZVV3Y25OczBjS1BLQWI4THUzWU1GNnRyOC02VDNpVU1FQUtScUhmYlhoWWh0TjFtTS1zTExJbFZIYV9xZ0pmb1N6MmRkaVA5M09UNWE1bklwWmdhM2xqWmM2OGw4SS1sNmNkYUZPSkdybUQ0QzFTQVc4Y2x1UmdXa3BHcWlIUjZZa0o?oc=5",
+      "talukas": [
+        "pune_city"
+      ],
+      "localities": [
+        "Katraj"
+      ],
+      "operationalZones": [],
+      "publishedAt": "2026-12-18T11:35:49.000Z",
+      "lastUpdated": "2026-12-18T11:35:49.000Z",
+      "sourceCheckedAt": "2026-12-18T15:17:58.851Z",
+      "lastVerifiedAt": "2026-12-18T15:17:58.851Z",
+      "intelligenceGeneratedAt": "2026-12-18T15:18:34.321Z",
+      "expiresAt": "2026-12-20T11:35:49.000Z",
+      "lifecycle": "developing",
+      "confidence": "Medium",
+      "confidenceScore": 70,
+      "impact": "This event may affect local awareness or movement.",
+      "recommendedAction": "Monitor updates and verify through official sources where needed.",
+      "affectedArea": "Katraj",
+      "upstreamId": "google-news-17b74a13",
+      "collectionProvider": "Google News RSS",
+      "discoveryOnly": true,
+      "reportedAuthority": "",
+      "alertBasis": "",
+      "discoveredAt": "2026-12-18T15:17:58.851Z",
+      "capMessageType": "",
+      "capReferences": "",
+      "coordinates": [],
+      "roadNumbers": [],
+      "geographicScope": "local",
+      "relatedEventIds": [
+        "accident-developing-thrown-off-stretcher-head-hit-spare-tyre-brother-recounts-fatal-ambula"
+      ],
       "independentSourceCount": 1,
       "corroboratedByIndependentSources": false
     }

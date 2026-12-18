@@ -2,8 +2,8 @@
   "schemaVersion": "6.1.0",
   "mode": "live",
   "status": "stale",
-  "sourceCheckedAt": "2026-12-18T08:30:22.472Z",
-  "lastSuccessfulAt": "2026-12-18T08:30:22.472Z",
+  "sourceCheckedAt": "2026-12-18T15:17:58.851Z",
+  "lastSuccessfulAt": "2026-12-18T15:17:58.851Z",
   "error": "ndma_sachet: NDMA SACHET returned an invalid RSS document",
   "optionalErrors": [],
   "sources": [
@@ -11,8 +11,8 @@
       "id": "imd_nowcast",
       "name": "IMD Pune Nowcast",
       "status": "healthy",
-      "sourceCheckedAt": "2026-12-18T08:30:22.472Z",
-      "lastSuccessfulAt": "2026-12-18T08:30:22.472Z",
+      "sourceCheckedAt": "2026-12-18T15:17:58.851Z",
+      "lastSuccessfulAt": "2026-12-18T15:17:58.851Z",
       "error": null,
       "etag": null,
       "itemsCollected": 0
@@ -21,7 +21,7 @@
       "id": "ndma_sachet",
       "name": "NDMA SACHET Maharashtra CAP",
       "status": "unavailable",
-      "sourceCheckedAt": "2026-12-18T08:30:22.472Z",
+      "sourceCheckedAt": "2026-12-18T15:17:58.851Z",
       "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
       "error": "NDMA SACHET returned an invalid RSS document"
     },
@@ -29,8 +29,8 @@
       "id": "indian_express_pune",
       "name": "Indian Express Pune",
       "status": "healthy",
-      "sourceCheckedAt": "2026-12-18T08:30:22.472Z",
-      "lastSuccessfulAt": "2026-12-18T08:30:22.472Z",
+      "sourceCheckedAt": "2026-12-18T15:17:58.851Z",
+      "lastSuccessfulAt": "2026-12-18T15:17:58.851Z",
       "error": null,
       "etag": null,
       "itemsCollected": 0
@@ -39,8 +39,8 @@
       "id": "hindustan_times_pune",
       "name": "Hindustan Times Pune",
       "status": "healthy",
-      "sourceCheckedAt": "2026-12-18T08:30:22.472Z",
-      "lastSuccessfulAt": "2026-12-18T08:30:22.472Z",
+      "sourceCheckedAt": "2026-12-18T15:17:58.851Z",
+      "lastSuccessfulAt": "2026-12-18T15:17:58.851Z",
       "error": null,
       "etag": null,
       "itemsCollected": 2
@@ -49,8 +49,8 @@
       "id": "pune_metro",
       "name": "Pune Metro Official Updates",
       "status": "healthy",
-      "sourceCheckedAt": "2026-12-18T08:30:22.472Z",
-      "lastSuccessfulAt": "2026-12-18T08:30:22.472Z",
+      "sourceCheckedAt": "2026-12-18T15:17:58.851Z",
+      "lastSuccessfulAt": "2026-12-18T15:17:58.851Z",
       "error": null,
       "etag": null,
       "itemsCollected": 0
@@ -59,8 +59,8 @@
       "id": "free_news_api",
       "name": "FreeNewsAPI trusted-media discovery",
       "status": "healthy",
-      "sourceCheckedAt": "2026-12-18T08:30:22.472Z",
-      "lastSuccessfulAt": "2026-12-18T08:30:22.472Z",
+      "sourceCheckedAt": "2026-12-18T15:17:58.851Z",
+      "lastSuccessfulAt": "2026-12-18T15:17:58.851Z",
       "error": null,
       "etag": null,
       "itemsCollected": 0
@@ -69,8 +69,8 @@
       "id": "newsdata_io",
       "name": "NewsData.io trusted-media backup",
       "status": "healthy",
-      "sourceCheckedAt": "2026-12-18T08:30:22.472Z",
-      "lastSuccessfulAt": "2026-12-18T08:30:22.472Z",
+      "sourceCheckedAt": "2026-12-18T15:17:58.851Z",
+      "lastSuccessfulAt": "2026-12-18T15:17:58.851Z",
       "error": null,
       "etag": null,
       "itemsCollected": 0
@@ -79,12 +79,12 @@
       "id": "google_news_discovery",
       "name": "Google News trusted-media discovery",
       "status": "healthy",
-      "sourceCheckedAt": "2026-12-18T08:30:22.472Z",
-      "lastSuccessfulAt": "2026-12-18T08:30:22.472Z",
+      "sourceCheckedAt": "2026-12-18T15:17:58.851Z",
+      "lastSuccessfulAt": "2026-12-18T15:17:58.851Z",
       "error": null,
-      "itemsCollected": 2,
-      "itemsQualified": 2,
-      "itemsMaterialized": 1
+      "itemsCollected": 3,
+      "itemsQualified": 3,
+      "itemsMaterialized": 2
     }
   ],
   "items": [
@@ -99,8 +99,8 @@
       "link": "https://www.hindustantimes.com/cities/pune-news/3-killed-as-truck-rams-tomato-laden-carrier-inside-samruddhi-mahamarg-tunnel-101797535385784.html",
       "publishedAt": "2026-12-18T02:23:40.000Z",
       "lastUpdated": "2026-12-18T02:23:40.000Z",
-      "sourceCheckedAt": "2026-12-18T08:30:22.472Z",
-      "lastVerifiedAt": "2026-12-18T08:30:22.472Z",
+      "sourceCheckedAt": "2026-12-18T15:17:58.851Z",
+      "lastVerifiedAt": "2026-12-18T15:17:58.851Z",
       "expiresAt": "2026-12-19T02:23:40.000Z"
     },
     {
@@ -114,8 +114,8 @@
       "link": "https://www.hindustantimes.com/cities/pune-news/5-road-accidents-leave-2-dead-3-injured-in-one-day-101797533108291.html",
       "publishedAt": "2026-12-18T02:14:00.000Z",
       "lastUpdated": "2026-12-18T02:14:00.000Z",
-      "sourceCheckedAt": "2026-12-18T08:30:22.472Z",
-      "lastVerifiedAt": "2026-12-18T08:30:22.472Z",
+      "sourceCheckedAt": "2026-12-18T15:17:58.851Z",
+      "lastVerifiedAt": "2026-12-18T15:17:58.851Z",
       "expiresAt": "2026-12-19T02:14:00.000Z"
     },
     {
@@ -132,11 +132,42 @@
       "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOSUU0Tkw2dlpPWUVOMi1lWloyNU9VMTNDclBWQmY2dFZpUlIzM0xFUlJsVW1naVNlNW1aUVZFWVVvdnZRYUgzS2doNkNveDNSTXMyd0NrQnRaekpub1JxbzJWVkhiQS1CdGEwUnN0ajRVQTVYMGF2TE4wUlVidFZaQ2RMTFVPNVhncjF6YUh4Zzltc1dlOVBjd1BSUlRuYml6Zk5OS21SRTROR1lYN1FCczY3Y1RiWlhXNVI4SWR1b3VQWFJ2NTZSWVpXUWlGb1g3Wm5NRURtTmE3bWlzYmRPWjF3QjUzc0RLNDNWU0pPSXE1Q0pBMXN0dHVUd3A4ZFhyREIyUWpKVzZodVJ1YWViQ3J4SkoydUg0OXcxRllUZUNUNzRtUG0tQ09CS1ZkYnVRNUVCV0dxRGVzdDQtYXhVQUpYeU90X25zcEhkSm9LQU9PRTQ?oc=5",
       "sourceOrigin": "",
       "publishedAt": "2026-12-17T00:25:00.000Z",
-      "discoveredAt": "2026-12-18T08:30:22.472Z",
+      "discoveredAt": "2026-12-18T15:17:58.851Z",
       "lastUpdated": "2026-12-17T00:25:00.000Z",
-      "sourceCheckedAt": "2026-12-18T08:30:22.472Z",
-      "lastVerifiedAt": "2026-12-18T08:30:22.472Z",
+      "sourceCheckedAt": "2026-12-18T15:17:58.851Z",
+      "lastVerifiedAt": "2026-12-18T15:17:58.851Z",
       "expiresAt": "2026-12-20T00:25:00.000Z",
+      "collectionProvider": "Google News RSS",
+      "discoveryOnly": true,
+      "reportedAuthority": "",
+      "geographicScope": "local",
+      "affectedArea": "Katraj",
+      "talukas": [
+        "pune_city"
+      ],
+      "localities": [
+        "Katraj"
+      ]
+    },
+    {
+      "eventKind": "incident",
+      "sourceId": "sakal",
+      "collectionSourceId": "google_news_discovery",
+      "upstreamId": "google-news-17b74a13",
+      "title": "Developing: Katraj News : पेशवेकालीन भुयारी जलवाहिनीचा मुद्दा विधिमंडळात; दुरुस्ती करून वहिनी पूर्ववत करण्याची आमदार टिळेकर यांची मागणी",
+      "summary": "A current trusted-media report relevant to Pune District.",
+      "category": "flood",
+      "severity": "warning",
+      "source": "eSakal Pune",
+      "sourceTrust": "B",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUXduV2F4T091QS1xdjdRRE5XdEFKaWlKaU13ZG5UcWt1cTA1aDExZEpsOUdqZGRneUpXbVp1S2hGZTRqUTBJOTM4TVBac2ZhSU9BVTZKUmcxc1Z1TC11TERYZVV3Y25OczBjS1BLQWI4THUzWU1GNnRyOC02VDNpVU1FQUtScUhmYlhoWWh0TjFtTS1zTExJbFZIYV9xZ0pmb1N6MmRkaVA5M09UNWE1bklwWmdhM2xqWmM2OGw4SS1sNmNkYUZPSkdybUQ0QzFTQVc4Y2x1UmdXa3BHcWlIUjZZa0o?oc=5",
+      "sourceOrigin": "",
+      "publishedAt": "2026-12-18T11:35:49.000Z",
+      "discoveredAt": "2026-12-18T15:17:58.851Z",
+      "lastUpdated": "2026-12-18T11:35:49.000Z",
+      "sourceCheckedAt": "2026-12-18T15:17:58.851Z",
+      "lastVerifiedAt": "2026-12-18T15:17:58.851Z",
+      "expiresAt": "2026-12-20T11:35:49.000Z",
       "collectionProvider": "Google News RSS",
       "discoveryOnly": true,
       "reportedAuthority": "",
