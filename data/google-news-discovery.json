@@ -1,7 +1,7 @@
 {
   "schemaVersion": "6.1.0",
   "provider": "Google News RSS",
-  "sourceCheckedAt": "2026-12-19T14:45:15.577Z",
+  "sourceCheckedAt": "2026-12-19T18:55:54.925Z",
   "status": "healthy",
   "error": null,
   "items": [
@@ -13,7 +13,7 @@
       "category": "flood",
       "severity": "warning",
       "publishedAt": "2026-12-18T11:35:49.000Z",
-      "discoveredAt": "2026-12-19T14:45:15.577Z",
+      "discoveredAt": "2026-12-19T18:55:54.925Z",
       "reportedAuthority": "",
       "discoveryLink": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUXduV2F4T091QS1xdjdRRE5XdEFKaWlKaU13ZG5UcWt1cTA1aDExZEpsOUdqZGRneUpXbVp1S2hGZTRqUTBJOTM4TVBac2ZhSU9BVTZKUmcxc1Z1TC11TERYZVV3Y25OczBjS1BLQWI4THUzWU1GNnRyOC02VDNpVU1FQUtScUhmYlhoWWh0TjFtTS1zTExJbFZIYV9xZ0pmb1N6MmRkaVA5M09UNWE1bklwWmdhM2xqWmM2OGw4SS1sNmNkYUZPSkdybUQ0QzFTQVc4Y2x1UmdXa3BHcWlIUjZZa0o?oc=5",
       "discoveryProvider": "Google News RSS",
@@ -21,10 +21,27 @@
       "verifiedEventIds": [],
       "finalDecision": "materialized",
       "rejectionReason": null
+    },
+    {
+      "id": "google-news-80f9268c",
+      "publisherId": "sakal",
+      "publisher": "eSakal Pune",
+      "title": "gas tanker collision Pune : बारामती-फलटण रस्त्यावर गॅस टँकरची लुनाला जोरदार धडक; शिरवलीतील नागरिकाचा मृत्यू, चालकावर मद्यप्राशनाचा आरोप",
+      "category": "accident",
+      "severity": "watch",
+      "publishedAt": "2026-12-19T17:25:15.000Z",
+      "discoveredAt": "2026-12-19T18:55:54.925Z",
+      "reportedAuthority": "",
+      "discoveryLink": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUkdrTzFDX0tDQnNGMHAwNUNQQzNrMVgtTEMtM2FCUWd0MXZpajZ1ZHpBaHRrUjktRWUyQi1fanF0czkxa1BSVHNsTmZZQWVGUGRNR25ua3VWSzBCRUwxQWZoUDEwdTRfME5GQ3ZpQkljTHZTT0Z1SkJkTC10V3dJS0gxM0VOeUowU09TTWV6Q2lucmVnX3NVWVljZnJ4Nk5HTzRROVdGcGJROWN1bXdpcW9XVEFnTmNuOTE5UnJzaw?oc=5",
+      "discoveryProvider": "Google News RSS",
+      "verificationStatus": "awaiting_direct_article",
+      "verifiedEventIds": [],
+      "finalDecision": "materialized",
+      "rejectionReason": null
     }
   ],
-  "generatedAt": "2026-12-19T14:45:15.577Z",
-  "collectedItems": 1,
-  "qualifiedItems": 1,
-  "materializedItems": 1
+  "generatedAt": "2026-12-19T18:55:54.925Z",
+  "collectedItems": 2,
+  "qualifiedItems": 2,
+  "materializedItems": 2
 }
