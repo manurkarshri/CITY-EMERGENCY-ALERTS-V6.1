@@ -2,17 +2,17 @@
   "schemaVersion": "6.1.0",
   "mode": "live",
   "status": "stale",
-  "sourceCheckedAt": "2026-12-20T17:31:51.354Z",
-  "lastSuccessfulAt": "2026-12-20T17:31:51.354Z",
-  "error": "ndma_sachet: NDMA SACHET returned an invalid RSS document; indian_express_pune: Indian Express indexed RSS request failed with HTTP 429",
+  "sourceCheckedAt": "2026-12-20T20:43:15.024Z",
+  "lastSuccessfulAt": "2026-12-20T20:43:15.024Z",
+  "error": "ndma_sachet: NDMA SACHET returned an invalid RSS document",
   "optionalErrors": [],
   "sources": [
     {
       "id": "imd_nowcast",
       "name": "IMD Pune Nowcast",
       "status": "healthy",
-      "sourceCheckedAt": "2026-12-20T17:31:51.354Z",
-      "lastSuccessfulAt": "2026-12-20T17:31:51.354Z",
+      "sourceCheckedAt": "2026-12-20T20:43:15.024Z",
+      "lastSuccessfulAt": "2026-12-20T20:43:15.024Z",
       "error": null,
       "etag": null,
       "itemsCollected": 0
@@ -21,24 +21,26 @@
       "id": "ndma_sachet",
       "name": "NDMA SACHET Maharashtra CAP",
       "status": "unavailable",
-      "sourceCheckedAt": "2026-12-20T17:31:51.354Z",
+      "sourceCheckedAt": "2026-12-20T20:43:15.024Z",
       "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
       "error": "NDMA SACHET returned an invalid RSS document"
     },
     {
       "id": "indian_express_pune",
       "name": "Indian Express Pune",
-      "status": "unavailable",
-      "sourceCheckedAt": "2026-12-20T17:31:51.354Z",
-      "lastSuccessfulAt": "2026-12-20T12:40:33.588Z",
-      "error": "Indian Express indexed RSS request failed with HTTP 429"
+      "status": "healthy",
+      "sourceCheckedAt": "2026-12-20T20:43:15.024Z",
+      "lastSuccessfulAt": "2026-12-20T20:43:15.024Z",
+      "error": null,
+      "etag": null,
+      "itemsCollected": 0
     },
     {
       "id": "hindustan_times_pune",
       "name": "Hindustan Times Pune",
       "status": "healthy",
-      "sourceCheckedAt": "2026-12-20T17:31:51.354Z",
-      "lastSuccessfulAt": "2026-12-20T17:31:51.354Z",
+      "sourceCheckedAt": "2026-12-20T20:43:15.024Z",
+      "lastSuccessfulAt": "2026-12-20T20:43:15.024Z",
       "error": null,
       "etag": null,
       "itemsCollected": 0
@@ -47,8 +49,8 @@
       "id": "pune_metro",
       "name": "Pune Metro Official Updates",
       "status": "healthy",
-      "sourceCheckedAt": "2026-12-20T17:31:51.354Z",
-      "lastSuccessfulAt": "2026-12-20T17:31:51.354Z",
+      "sourceCheckedAt": "2026-12-20T20:43:15.024Z",
+      "lastSuccessfulAt": "2026-12-20T20:43:15.024Z",
       "error": null,
       "etag": null,
       "itemsCollected": 0
@@ -57,8 +59,8 @@
       "id": "free_news_api",
       "name": "FreeNewsAPI trusted-media discovery",
       "status": "healthy",
-      "sourceCheckedAt": "2026-12-20T17:31:51.354Z",
-      "lastSuccessfulAt": "2026-12-20T17:31:51.354Z",
+      "sourceCheckedAt": "2026-12-20T20:43:15.024Z",
+      "lastSuccessfulAt": "2026-12-20T20:43:15.024Z",
       "error": null,
       "etag": null,
       "itemsCollected": 0
@@ -67,8 +69,8 @@
       "id": "newsdata_io",
       "name": "NewsData.io trusted-media backup",
       "status": "healthy",
-      "sourceCheckedAt": "2026-12-20T17:31:51.354Z",
-      "lastSuccessfulAt": "2026-12-20T17:31:51.354Z",
+      "sourceCheckedAt": "2026-12-20T20:43:15.024Z",
+      "lastSuccessfulAt": "2026-12-20T20:43:15.024Z",
       "error": null,
       "etag": null,
       "itemsCollected": 0
@@ -77,13 +79,72 @@
       "id": "google_news_discovery",
       "name": "Google News trusted-media discovery",
       "status": "healthy",
-      "sourceCheckedAt": "2026-12-20T17:31:51.354Z",
-      "lastSuccessfulAt": "2026-12-20T17:31:51.354Z",
+      "sourceCheckedAt": "2026-12-20T20:43:15.024Z",
+      "lastSuccessfulAt": "2026-12-20T20:43:15.024Z",
       "error": null,
-      "itemsCollected": 0,
-      "itemsQualified": 0,
-      "itemsMaterialized": 0
+      "itemsCollected": 3,
+      "itemsQualified": 3,
+      "itemsMaterialized": 2
     }
   ],
-  "items": []
+  "items": [
+    {
+      "eventKind": "incident",
+      "sourceId": "sakal",
+      "collectionSourceId": "google_news_discovery",
+      "upstreamId": "google-news-80f9268c",
+      "title": "Developing: gas tanker collision Pune : बारामती-फलटण रस्त्यावर गॅस टँकरची लुनाला जोरदार धडक; शिरवलीतील नागरिकाचा मृत्यू, चालकावर मद्यप्राशनाचा आरोप",
+      "summary": "A current trusted-media report relevant to Pune District.",
+      "category": "accident",
+      "severity": "watch",
+      "source": "eSakal Pune",
+      "sourceTrust": "B",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUkdrTzFDX0tDQnNGMHAwNUNQQzNrMVgtTEMtM2FCUWd0MXZpajZ1ZHpBaHRrUjktRWUyQi1fanF0czkxa1BSVHNsTmZZQWVGUGRNR25ua3VWSzBCRUwxQWZoUDEwdTRfME5GQ3ZpQkljTHZTT0Z1SkJkTC10V3dJS0gxM0VOeUowU09TTWV6Q2lucmVnX3NVWVljZnJ4Nk5HTzRROVdGcGJROWN1bXdpcW9XVEFnTmNuOTE5UnJzaw?oc=5",
+      "sourceOrigin": "",
+      "publishedAt": "2026-12-19T17:25:15.000Z",
+      "discoveredAt": "2026-12-20T20:43:15.024Z",
+      "lastUpdated": "2026-12-19T17:25:15.000Z",
+      "sourceCheckedAt": "2026-12-20T20:43:15.024Z",
+      "lastVerifiedAt": "2026-12-20T20:43:15.024Z",
+      "expiresAt": "2026-12-22T17:25:15.000Z",
+      "collectionProvider": "Google News RSS",
+      "discoveryOnly": true,
+      "reportedAuthority": "",
+      "geographicScope": "pune_district",
+      "affectedArea": "Pune District",
+      "talukas": [],
+      "localities": []
+    },
+    {
+      "eventKind": "incident",
+      "sourceId": "sakal",
+      "collectionSourceId": "google_news_discovery",
+      "upstreamId": "google-news-44b9a21a",
+      "title": "Developing: Manchar power outage : मंचर शहरासह सात गावांतील वीजपुरवठा रविवारी सकाळी दहा ते दुपारी अडीच या वेळेत खंडित झाल्याने रुग्णालये, दुकाने आणि घरगुती ग्राहकांचे हाल झाले.",
+      "summary": "A current trusted-media report relevant to Pune District.",
+      "category": "power_outage",
+      "severity": "advisory",
+      "source": "eSakal Pune",
+      "sourceTrust": "B",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUk1XcW0yWmtOZWtqZzVDUXVzSzZSbWxJMUYtZmh3dnhMLVZOc0hUcVBVS1JOS0VPN3FsWjdvV2YxbXdNbjF2VW1YQkxyaEtQMk1tdFk0VGh0M0FBcVhQQzZYcWRPLUV0ZDgwM0JWcEhGc1VGRjNIZUl2TFlrS0xqT3NjbkdMb2Vkb0h0Vy1XRlptYWZLY3ZDMU9sMzhxYWpDVXhKWW1yTTRSeWVWN1N2YjJ5UFBmZl9ycFp0UDQwY2ZnWnRSQ21BNlJ2UnpjYll2U0E3ZmlB?oc=5",
+      "sourceOrigin": "",
+      "publishedAt": "2026-12-20T11:43:02.000Z",
+      "discoveredAt": "2026-12-20T20:43:15.024Z",
+      "lastUpdated": "2026-12-20T11:43:02.000Z",
+      "sourceCheckedAt": "2026-12-20T20:43:15.024Z",
+      "lastVerifiedAt": "2026-12-20T20:43:15.024Z",
+      "expiresAt": "2026-12-21T11:43:02.000Z",
+      "collectionProvider": "Google News RSS",
+      "discoveryOnly": true,
+      "reportedAuthority": "",
+      "geographicScope": "local",
+      "affectedArea": "Manchar",
+      "talukas": [
+        "ambegaon"
+      ],
+      "localities": [
+        "Manchar"
+      ]
+    }
+  ]
 }

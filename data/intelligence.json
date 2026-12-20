@@ -1,11 +1,11 @@
 {
   "schemaVersion": "6.1.0",
-  "generatedAt": "2026-12-20T17:32:20.763Z",
+  "generatedAt": "2026-12-20T20:43:47.026Z",
   "status": "stale",
   "situation": {
-    "snapshot": "No major environmental disruption indicated from current data.",
+    "snapshot": "1 active transport-related event(s) may affect travel.",
     "weather": {
-      "generatedAt": "2026-12-20T17:32:20.816Z",
+      "generatedAt": "2026-12-20T20:43:47.089Z",
       "regions": {
         "pune_city": {
           "label": "Pune City",
@@ -13,17 +13,17 @@
           "longitude": 73.86876,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-20T17:31:51.174Z",
-          "observedAt": "2026-12-20T23:00:00+05:30",
-          "temp": 23.2,
+          "sourceCheckedAt": "2026-12-20T20:43:14.830Z",
+          "observedAt": "2026-12-21T02:00:00+05:30",
+          "temp": 20.7,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 9.4,
-          "gust": 9.4,
-          "humidity": 51,
-          "visibility": 11.2,
+          "wind": 6.5,
+          "gust": 6.5,
+          "humidity": 62,
+          "visibility": 9.9,
           "weatherCode": 3,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
@@ -40,17 +40,17 @@
           "longitude": 73.76471,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-20T17:31:51.174Z",
-          "observedAt": "2026-12-20T23:00:00+05:30",
-          "temp": 22.2,
+          "sourceCheckedAt": "2026-12-20T20:43:14.830Z",
+          "observedAt": "2026-12-21T02:00:00+05:30",
+          "temp": 19.4,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 5.4,
-          "gust": 5.4,
-          "humidity": 54,
-          "visibility": 9.9,
+          "wind": 5.8,
+          "gust": 5.8,
+          "humidity": 66,
+          "visibility": 8.5,
           "weatherCode": 3,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
@@ -67,17 +67,17 @@
           "longitude": 73.86876,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-20T17:31:51.174Z",
-          "observedAt": "2026-12-20T23:00:00+05:30",
-          "temp": 23.2,
+          "sourceCheckedAt": "2026-12-20T20:43:14.830Z",
+          "observedAt": "2026-12-21T02:00:00+05:30",
+          "temp": 20.7,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 9.4,
-          "gust": 9.4,
-          "humidity": 51,
-          "visibility": 11.2,
+          "wind": 6.5,
+          "gust": 6.5,
+          "humidity": 62,
+          "visibility": 9.9,
           "weatherCode": 3,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
@@ -94,17 +94,17 @@
           "longitude": 73.51617,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-20T17:31:51.174Z",
-          "observedAt": "2026-12-20T23:00:00+05:30",
-          "temp": 20,
+          "sourceCheckedAt": "2026-12-20T20:43:14.830Z",
+          "observedAt": "2026-12-21T02:00:00+05:30",
+          "temp": 18.6,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 6.1,
-          "gust": 6.1,
-          "humidity": 72,
-          "visibility": 10.8,
+          "wind": 5.4,
+          "gust": 5.4,
+          "humidity": 81,
+          "visibility": 8.1,
           "weatherCode": 3,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
@@ -121,16 +121,16 @@
           "longitude": 73.451324,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-20T17:31:51.174Z",
-          "observedAt": "2026-12-20T23:00:00+05:30",
-          "temp": 20.9,
+          "sourceCheckedAt": "2026-12-20T20:43:14.830Z",
+          "observedAt": "2026-12-21T02:00:00+05:30",
+          "temp": 18.4,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 13,
-          "gust": 13,
-          "humidity": 59,
+          "wind": 10.4,
+          "gust": 10.4,
+          "humidity": 79,
           "visibility": 10.2,
           "weatherCode": 3,
           "rainRisk": "Minimal",
@@ -146,17 +146,145 @@
     },
     "changes": [],
     "environmentalImpact": {
-      "generatedAt": "2026-12-20T17:32:20.818Z",
+      "generatedAt": "2026-12-20T20:43:47.091Z",
       "riskLevel": "Normal",
-      "impacts": [],
-      "citizenSummary": "No major environmental disruption indicated from current data.",
+      "impacts": [
+        "1 active transport-related event(s) may affect travel."
+      ],
+      "citizenSummary": "1 active transport-related event(s) may affect travel.",
       "seasonalContext": "winter"
     }
   },
   "alerts": [],
-  "incidents": [],
+  "incidents": [
+    {
+      "id": "accident-developing-gas-tanker-collision-pune-बारामती-फलटण-रस्त्यावर-गॅस-टँकरची-लुनाला-जोर",
+      "eventKind": "incident",
+      "sourceId": "sakal",
+      "title": "Developing: gas tanker collision Pune : बारामती-फलटण रस्त्यावर गॅस टँकरची लुनाला जोरदार धडक; शिरवलीतील नागरिकाचा मृत्यू, चालकावर मद्यप्राशनाचा आरोप",
+      "summary": "A current trusted-media report relevant to Pune District.",
+      "category": "accident",
+      "severity": "watch",
+      "source": "eSakal Pune",
+      "sourceTrust": "B",
+      "sources": [
+        {
+          "name": "eSakal Pune",
+          "trust": "B",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUkdrTzFDX0tDQnNGMHAwNUNQQzNrMVgtTEMtM2FCUWd0MXZpajZ1ZHpBaHRrUjktRWUyQi1fanF0czkxa1BSVHNsTmZZQWVGUGRNR25ua3VWSzBCRUwxQWZoUDEwdTRfME5GQ3ZpQkljTHZTT0Z1SkJkTC10V3dJS0gxM0VOeUowU09TTWV6Q2lucmVnX3NVWVljZnJ4Nk5HTzRROVdGcGJROWN1bXdpcW9XVEFnTmNuOTE5UnJzaw?oc=5",
+          "origin": ""
+        }
+      ],
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUkdrTzFDX0tDQnNGMHAwNUNQQzNrMVgtTEMtM2FCUWd0MXZpajZ1ZHpBaHRrUjktRWUyQi1fanF0czkxa1BSVHNsTmZZQWVGUGRNR25ua3VWSzBCRUwxQWZoUDEwdTRfME5GQ3ZpQkljTHZTT0Z1SkJkTC10V3dJS0gxM0VOeUowU09TTWV6Q2lucmVnX3NVWVljZnJ4Nk5HTzRROVdGcGJROWN1bXdpcW9XVEFnTmNuOTE5UnJzaw?oc=5",
+      "talukas": [],
+      "localities": [],
+      "operationalZones": [],
+      "publishedAt": "2026-12-19T17:25:15.000Z",
+      "lastUpdated": "2026-12-19T17:25:15.000Z",
+      "sourceCheckedAt": "2026-12-20T20:43:15.024Z",
+      "lastVerifiedAt": "2026-12-20T20:43:15.024Z",
+      "intelligenceGeneratedAt": "2026-12-20T20:43:47.026Z",
+      "expiresAt": "2026-12-22T17:25:15.000Z",
+      "lifecycle": "developing",
+      "confidence": "Low",
+      "confidenceScore": 35,
+      "impact": "Traffic delays are likely near the incident location.",
+      "recommendedAction": "Avoid the affected stretch if possible.",
+      "affectedArea": "Pune District",
+      "upstreamId": "google-news-80f9268c",
+      "collectionProvider": "Google News RSS",
+      "discoveryOnly": true,
+      "reportedAuthority": "",
+      "alertBasis": "",
+      "discoveredAt": "2026-12-20T20:43:15.024Z",
+      "capMessageType": "",
+      "capReferences": "",
+      "coordinates": [],
+      "roadNumbers": [],
+      "geographicScope": "pune_district",
+      "relatedEventIds": [],
+      "independentSourceCount": 1,
+      "corroboratedByIndependentSources": false
+    },
+    {
+      "id": "power-outage-developing-manchar-power-outage-मंचर-शहरासह-सात-गावांतील-वीजपुरवठा-रविवारी-सक",
+      "eventKind": "incident",
+      "sourceId": "sakal",
+      "title": "Developing: Manchar power outage : मंचर शहरासह सात गावांतील वीजपुरवठा रविवारी सकाळी दहा ते दुपारी अडीच या वेळेत खंडित झाल्याने रुग्णालये, दुकाने आणि घरगुती ग्राहकांचे हाल झाले.",
+      "summary": "A current trusted-media report relevant to Pune District.",
+      "category": "power_outage",
+      "severity": "advisory",
+      "source": "eSakal Pune",
+      "sourceTrust": "B",
+      "sources": [
+        {
+          "name": "eSakal Pune",
+          "trust": "B",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUk1XcW0yWmtOZWtqZzVDUXVzSzZSbWxJMUYtZmh3dnhMLVZOc0hUcVBVS1JOS0VPN3FsWjdvV2YxbXdNbjF2VW1YQkxyaEtQMk1tdFk0VGh0M0FBcVhQQzZYcWRPLUV0ZDgwM0JWcEhGc1VGRjNIZUl2TFlrS0xqT3NjbkdMb2Vkb0h0Vy1XRlptYWZLY3ZDMU9sMzhxYWpDVXhKWW1yTTRSeWVWN1N2YjJ5UFBmZl9ycFp0UDQwY2ZnWnRSQ21BNlJ2UnpjYll2U0E3ZmlB?oc=5",
+          "origin": ""
+        }
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUk1XcW0yWmtOZWtqZzVDUXVzSzZSbWxJMUYtZmh3dnhMLVZOc0hUcVBVS1JOS0VPN3FsWjdvV2YxbXdNbjF2VW1YQkxyaEtQMk1tdFk0VGh0M0FBcVhQQzZYcWRPLUV0ZDgwM0JWcEhGc1VGRjNIZUl2TFlrS0xqT3NjbkdMb2Vkb0h0Vy1XRlptYWZLY3ZDMU9sMzhxYWpDVXhKWW1yTTRSeWVWN1N2YjJ5UFBmZl9ycFp0UDQwY2ZnWnRSQ21BNlJ2UnpjYll2U0E3ZmlB?oc=5",
+      "talukas": [
+        "ambegaon"
+      ],
+      "localities": [
+        "Manchar"
+      ],
+      "operationalZones": [],
+      "publishedAt": "2026-12-20T11:43:02.000Z",
+      "lastUpdated": "2026-12-20T11:43:02.000Z",
+      "sourceCheckedAt": "2026-12-20T20:43:15.024Z",
+      "lastVerifiedAt": "2026-12-20T20:43:15.024Z",
+      "intelligenceGeneratedAt": "2026-12-20T20:43:47.026Z",
+      "expiresAt": "2026-12-21T11:43:02.000Z",
+      "lifecycle": "developing",
+      "confidence": "Medium",
+      "confidenceScore": 63,
+      "impact": "Local services and traffic signals may be affected.",
+      "recommendedAction": "Use caution and plan for delays.",
+      "affectedArea": "Manchar",
+      "upstreamId": "google-news-44b9a21a",
+      "collectionProvider": "Google News RSS",
+      "discoveryOnly": true,
+      "reportedAuthority": "",
+      "alertBasis": "",
+      "discoveredAt": "2026-12-20T20:43:15.024Z",
+      "capMessageType": "",
+      "capReferences": "",
+      "coordinates": [],
+      "roadNumbers": [],
+      "geographicScope": "local",
+      "relatedEventIds": [],
+      "independentSourceCount": 1,
+      "corroboratedByIndependentSources": false
+    }
+  ],
   "journeyContext": {
-    "activeRiskEvents": []
+    "activeRiskEvents": [
+      {
+        "id": "accident-developing-gas-tanker-collision-pune-बारामती-फलटण-रस्त्यावर-गॅस-टँकरची-लुनाला-जोर",
+        "category": "accident",
+        "severity": "watch",
+        "localities": [],
+        "talukas": [],
+        "operationalZones": [],
+        "impact": "Traffic delays are likely near the incident location."
+      },
+      {
+        "id": "power-outage-developing-manchar-power-outage-मंचर-शहरासह-सात-गावांतील-वीजपुरवठा-रविवारी-सक",
+        "category": "power_outage",
+        "severity": "advisory",
+        "localities": [
+          "Manchar"
+        ],
+        "talukas": [
+          "ambegaon"
+        ],
+        "operationalZones": [],
+        "impact": "Local services and traffic signals may be affected."
+      }
+    ]
   },
   "expiredEvents": [],
   "sourceHealth": {
@@ -165,15 +293,15 @@
       "name": "Alert and incident sources",
       "type": "events",
       "status": "stale",
-      "sourceCheckedAt": "2026-12-20T17:31:51.354Z",
-      "lastSuccessfulAt": "2026-12-20T17:31:51.354Z",
-      "error": "ndma_sachet: NDMA SACHET returned an invalid RSS document; indian_express_pune: Indian Express indexed RSS request failed with HTTP 429"
+      "sourceCheckedAt": "2026-12-20T20:43:15.024Z",
+      "lastSuccessfulAt": "2026-12-20T20:43:15.024Z",
+      "error": "ndma_sachet: NDMA SACHET returned an invalid RSS document"
     }
   },
   "environmentalContext": {
     "riverIntelligence": [],
     "seasonalIntelligence": {
-      "generatedAt": "2026-12-20T17:32:20.818Z",
+      "generatedAt": "2026-12-20T20:43:47.091Z",
       "activeSeason": "winter",
       "priorityHazards": [
         "fog",
@@ -184,7 +312,7 @@
       "advice": "Monitor fog, low visibility, cold wave and air quality."
     },
     "geographicIntelligence": {
-      "generatedAt": "2026-12-20T17:32:20.818Z",
+      "generatedAt": "2026-12-20T20:43:47.090Z",
       "model": "administrative-ui-operational-backend",
       "operationalZones": {
         "river_corridors": [
@@ -265,9 +393,11 @@
       "note": "UI remains Region → Taluka → Locality. Operational geography is used only by intelligence engines."
     },
     "criticalInfrastructure": {
-      "generatedAt": "2026-12-20T17:32:20.818Z",
+      "generatedAt": "2026-12-20T20:43:47.091Z",
       "mode": "on-demand",
-      "relevantDomains": [],
+      "relevantDomains": [
+        "highways"
+      ],
       "infrastructure": {
         "highways": [
           "Mumbai-Pune Expressway",
@@ -308,7 +438,7 @@
         "start": "Kharadi",
         "destination": "Hinjawadi",
         "departure": "now",
-        "generatedAt": "2026-12-20T17:32:20.873Z",
+        "generatedAt": "2026-12-20T20:43:47.152Z",
         "bestRoute": {
           "id": "kharadi-hinjawadi-nh48",
           "label": "Kharadi to Hinjawadi via NH48",
@@ -446,7 +576,7 @@
         "start": "Pune",
         "destination": "Lonavala",
         "departure": "now",
-        "generatedAt": "2026-12-20T17:32:20.873Z",
+        "generatedAt": "2026-12-20T20:43:47.152Z",
         "bestRoute": {
           "id": "pune-lonavala-expressway",
           "label": "Pune to Lonavala via Mumbai-Pune Expressway",
@@ -539,7 +669,7 @@
         "start": "Swargate",
         "destination": "Sinhagad Road",
         "departure": "now",
-        "generatedAt": "2026-12-20T17:32:20.873Z",
+        "generatedAt": "2026-12-20T20:43:47.152Z",
         "bestRoute": {
           "id": "swargate-sinhagad-road",
           "label": "Swargate to Sinhagad Road",

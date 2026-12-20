@@ -1,6 +1,29 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-20T17:32:20.763Z",
+  "generatedAt": "2026-12-20T20:43:47.026Z",
   "routes": [],
-  "risks": []
+  "risks": [
+    {
+      "id": "accident-developing-gas-tanker-collision-pune-बारामती-फलटण-रस्त्यावर-गॅस-टँकरची-लुनाला-जोर",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "Traffic delays are likely near the incident location."
+    },
+    {
+      "id": "power-outage-developing-manchar-power-outage-मंचर-शहरासह-सात-गावांतील-वीजपुरवठा-रविवारी-सक",
+      "category": "power_outage",
+      "severity": "advisory",
+      "localities": [
+        "Manchar"
+      ],
+      "talukas": [
+        "ambegaon"
+      ],
+      "operationalZones": [],
+      "impact": "Local services and traffic signals may be affected."
+    }
+  ]
 }
