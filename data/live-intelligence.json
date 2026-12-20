@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.1.0",
-  "generatedAt": "2026-12-20T20:43:47.200Z",
+  "generatedAt": "2026-12-20T23:59:00.451Z",
   "status": "partial",
   "releaseMode": "production-user-testing",
   "policy": {
@@ -16,8 +16,8 @@
         "name": "Open-Meteo",
         "type": "weather",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-20T20:43:14.830Z",
-        "lastSuccessfulAt": "2026-12-20T20:43:14.830Z",
+        "sourceCheckedAt": "2026-12-20T23:58:21.517Z",
+        "lastSuccessfulAt": "2026-12-20T23:58:21.517Z",
         "error": null
       },
       {
@@ -25,8 +25,8 @@
         "name": "Maharashtra WRD River & Dam RTDAS",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-20T20:43:18.419Z",
-        "lastSuccessfulAt": "2026-12-20T20:43:18.419Z",
+        "sourceCheckedAt": "2026-12-20T23:58:33.107Z",
+        "lastSuccessfulAt": "2026-12-20T23:58:33.107Z",
         "error": "RTDAS responded, but all configured readings are older than the freshness limit."
       },
       {
@@ -34,8 +34,8 @@
         "name": "Maharashtra WRD Pravah Daily Storage",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-20T20:43:18.419Z",
-        "lastSuccessfulAt": "2026-12-20T17:31:54.149Z",
+        "sourceCheckedAt": "2026-12-20T23:58:33.107Z",
+        "lastSuccessfulAt": "2026-12-20T20:43:18.419Z",
         "error": "Pravah daily report request timed out."
       },
       {
@@ -43,26 +43,24 @@
         "name": "Alert and incident sources",
         "type": "events",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-20T20:43:15.024Z",
-        "lastSuccessfulAt": "2026-12-20T20:43:15.024Z",
-        "error": "ndma_sachet: NDMA SACHET returned an invalid RSS document"
+        "sourceCheckedAt": "2026-12-20T23:58:21.784Z",
+        "lastSuccessfulAt": "2026-12-20T23:58:21.784Z",
+        "error": "imd_nowcast: fetch failed; ndma_sachet: NDMA SACHET returned an invalid RSS document"
       },
       {
         "id": "imd_nowcast",
         "name": "IMD Pune Nowcast",
-        "status": "healthy",
-        "sourceCheckedAt": "2026-12-20T20:43:15.024Z",
+        "status": "unavailable",
+        "sourceCheckedAt": "2026-12-20T23:58:21.784Z",
         "lastSuccessfulAt": "2026-12-20T20:43:15.024Z",
-        "error": null,
-        "etag": null,
-        "itemsCollected": 0,
+        "error": "fetch failed",
         "type": "alerts"
       },
       {
         "id": "ndma_sachet",
         "name": "NDMA SACHET Maharashtra CAP",
         "status": "unavailable",
-        "sourceCheckedAt": "2026-12-20T20:43:15.024Z",
+        "sourceCheckedAt": "2026-12-20T23:58:21.784Z",
         "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
         "error": "NDMA SACHET returned an invalid RSS document",
         "type": "alerts"
@@ -71,8 +69,8 @@
         "id": "indian_express_pune",
         "name": "Indian Express Pune",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-20T20:43:15.024Z",
-        "lastSuccessfulAt": "2026-12-20T20:43:15.024Z",
+        "sourceCheckedAt": "2026-12-20T23:58:21.784Z",
+        "lastSuccessfulAt": "2026-12-20T23:58:21.784Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -82,8 +80,8 @@
         "id": "hindustan_times_pune",
         "name": "Hindustan Times Pune",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-20T20:43:15.024Z",
-        "lastSuccessfulAt": "2026-12-20T20:43:15.024Z",
+        "sourceCheckedAt": "2026-12-20T23:58:21.784Z",
+        "lastSuccessfulAt": "2026-12-20T23:58:21.784Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -93,8 +91,8 @@
         "id": "pune_metro",
         "name": "Pune Metro Official Updates",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-20T20:43:15.024Z",
-        "lastSuccessfulAt": "2026-12-20T20:43:15.024Z",
+        "sourceCheckedAt": "2026-12-20T23:58:21.784Z",
+        "lastSuccessfulAt": "2026-12-20T23:58:21.784Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -104,8 +102,8 @@
         "id": "free_news_api",
         "name": "FreeNewsAPI trusted-media discovery",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-20T20:43:15.024Z",
-        "lastSuccessfulAt": "2026-12-20T20:43:15.024Z",
+        "sourceCheckedAt": "2026-12-20T23:58:21.784Z",
+        "lastSuccessfulAt": "2026-12-20T23:58:21.784Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -115,8 +113,8 @@
         "id": "newsdata_io",
         "name": "NewsData.io trusted-media backup",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-20T20:43:15.024Z",
-        "lastSuccessfulAt": "2026-12-20T20:43:15.024Z",
+        "sourceCheckedAt": "2026-12-20T23:58:21.784Z",
+        "lastSuccessfulAt": "2026-12-20T23:58:21.784Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -126,8 +124,8 @@
         "id": "google_news_discovery",
         "name": "Google News trusted-media discovery",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-20T20:43:15.024Z",
-        "lastSuccessfulAt": "2026-12-20T20:43:15.024Z",
+        "sourceCheckedAt": "2026-12-20T23:58:21.784Z",
+        "lastSuccessfulAt": "2026-12-20T23:58:21.784Z",
         "error": null,
         "itemsCollected": 3,
         "itemsQualified": 3,
@@ -139,8 +137,8 @@
         "name": "Official River & Dam Intelligence",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-20T20:43:18.419Z",
-        "lastSuccessfulAt": "2026-12-20T20:43:18.419Z",
+        "sourceCheckedAt": "2026-12-20T23:58:33.107Z",
+        "lastSuccessfulAt": "2026-12-20T23:58:33.107Z",
         "error": "Pravah: Pravah daily report request timed out."
       }
     ],
@@ -509,15 +507,6 @@
   },
   "developingSituations": [
     {
-      "id": "accident-developing-gas-tanker-collision-pune-बारामती-फलटण-रस्त्यावर-गॅस-टँकरची-लुनाला-जोर",
-      "title": "Developing: gas tanker collision Pune : बारामती-फलटण रस्त्यावर गॅस टँकरची लुनाला जोरदार धडक; शिरवलीतील नागरिकाचा मृत्यू, चालकावर मद्यप्राशनाचा आरोप",
-      "status": "developing",
-      "confirmation": "Awaiting official confirmation",
-      "source": "eSakal Pune",
-      "trust": "B",
-      "updatedAt": "2026-12-19T17:25:15.000Z"
-    },
-    {
       "id": "power-outage-developing-manchar-power-outage-मंचर-शहरासह-सात-गावांतील-वीजपुरवठा-रविवारी-सक",
       "title": "Developing: Manchar power outage : मंचर शहरासह सात गावांतील वीजपुरवठा रविवारी सकाळी दहा ते दुपारी अडीच या वेळेत खंडित झाल्याने रुग्णालये, दुकाने आणि घरगुती ग्राहकांचे हाल झाले.",
       "status": "developing",
@@ -525,6 +514,15 @@
       "source": "eSakal Pune",
       "trust": "B",
       "updatedAt": "2026-12-20T11:43:02.000Z"
+    },
+    {
+      "id": "accident-developing-gas-tanker-collision-pune-बारामती-फलटण-रस्त्यावर-गॅस-टँकरची-लुनाला-जोर",
+      "title": "Developing: gas tanker collision Pune : बारामती-फलटण रस्त्यावर गॅस टँकरची लुनाला जोरदार धडक; शिरवलीतील नागरिकाचा मृत्यू, चालकावर मद्यप्राशनाचा आरोप",
+      "status": "developing",
+      "confirmation": "Awaiting official confirmation",
+      "source": "eSakal Pune",
+      "trust": "B",
+      "updatedAt": "2026-12-19T17:25:15.000Z"
     }
   ],
   "citizenNote": "Production user testing release uses configured official/trusted source registry and generated intelligence. Some external feeds may require server-side collectors or API access."
