@@ -1,8 +1,21 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-20T06:11:53.130Z",
+  "generatedAt": "2026-12-20T12:41:06.950Z",
   "routes": [],
   "risks": [
+    {
+      "id": "power-outage-developing-मंचरसह-सात-गावांत-साडेचार-तास-वीजपुरवठा-खंडित-manchar-power-outage",
+      "category": "power_outage",
+      "severity": "advisory",
+      "localities": [
+        "Manchar"
+      ],
+      "talukas": [
+        "ambegaon"
+      ],
+      "operationalZones": [],
+      "impact": "Local services and traffic signals may be affected."
+    },
     {
       "id": "accident-developing-gas-tanker-collision-pune-बारामती-फलटण-रस्त्यावर-गॅस-टँकरची-लुनाला-जोर",
       "category": "accident",
@@ -11,19 +24,6 @@
       "talukas": [],
       "operationalZones": [],
       "impact": "Traffic delays are likely near the incident location."
-    },
-    {
-      "id": "flood-developing-katraj-news-पेशवेकालीन-भुयारी-जलवाहिनीचा-मुद्दा-विधिमंडळात-दुरुस्ती-करून-",
-      "category": "flood",
-      "severity": "warning",
-      "localities": [
-        "Katraj"
-      ],
-      "talukas": [
-        "pune_city"
-      ],
-      "operationalZones": [],
-      "impact": "This event may affect local awareness or movement."
     }
   ]
 }
