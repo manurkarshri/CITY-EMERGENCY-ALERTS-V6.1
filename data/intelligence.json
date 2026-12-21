@@ -1,11 +1,11 @@
 {
   "schemaVersion": "6.1.0",
-  "generatedAt": "2026-12-20T23:59:00.310Z",
+  "generatedAt": "2026-12-21T05:24:29.514Z",
   "status": "stale",
   "situation": {
-    "snapshot": "1 active transport-related event(s) may affect travel.",
+    "snapshot": "2 active transport-related event(s) may affect travel.",
     "weather": {
-      "generatedAt": "2026-12-20T23:59:00.362Z",
+      "generatedAt": "2026-12-21T05:24:29.576Z",
       "regions": {
         "pune_city": {
           "label": "Pune City",
@@ -13,17 +13,17 @@
           "longitude": 73.86876,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-20T23:58:21.517Z",
-          "observedAt": "2026-12-21T05:15:00+05:30",
-          "temp": 18.2,
+          "sourceCheckedAt": "2026-12-21T05:23:50.319Z",
+          "observedAt": "2026-12-21T10:45:00+05:30",
+          "temp": 25.6,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 5.4,
-          "gust": 5.4,
-          "humidity": 71,
-          "visibility": 9.9,
+          "wind": 16.6,
+          "gust": 16.6,
+          "humidity": 40,
+          "visibility": 15.7,
           "weatherCode": 3,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
@@ -40,18 +40,18 @@
           "longitude": 73.76471,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-20T23:58:21.517Z",
-          "observedAt": "2026-12-21T05:15:00+05:30",
-          "temp": 16.5,
+          "sourceCheckedAt": "2026-12-21T05:23:50.319Z",
+          "observedAt": "2026-12-21T10:45:00+05:30",
+          "temp": 24.8,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 2.5,
-          "gust": 2.5,
-          "humidity": 80,
-          "visibility": 8.5,
-          "weatherCode": 2,
+          "wind": 14.8,
+          "gust": 14.8,
+          "humidity": 42,
+          "visibility": 15.7,
+          "weatherCode": 3,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
           "visibilityRisk": "Minimal",
@@ -67,17 +67,17 @@
           "longitude": 73.86876,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-20T23:58:21.517Z",
-          "observedAt": "2026-12-21T05:15:00+05:30",
-          "temp": 18.2,
+          "sourceCheckedAt": "2026-12-21T05:23:50.319Z",
+          "observedAt": "2026-12-21T10:45:00+05:30",
+          "temp": 25.6,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 5.4,
-          "gust": 5.4,
-          "humidity": 71,
-          "visibility": 9.9,
+          "wind": 16.6,
+          "gust": 16.6,
+          "humidity": 40,
+          "visibility": 15.7,
           "weatherCode": 3,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
@@ -94,18 +94,18 @@
           "longitude": 73.51617,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-20T23:58:21.517Z",
-          "observedAt": "2026-12-21T05:15:00+05:30",
-          "temp": 17.5,
+          "sourceCheckedAt": "2026-12-21T05:23:50.319Z",
+          "observedAt": "2026-12-21T10:45:00+05:30",
+          "temp": 24.9,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 5.4,
-          "gust": 5.4,
-          "humidity": 86,
-          "visibility": 8.1,
-          "weatherCode": 2,
+          "wind": 17.6,
+          "gust": 17.6,
+          "humidity": 47,
+          "visibility": 17.2,
+          "weatherCode": 3,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
           "visibilityRisk": "Minimal",
@@ -121,20 +121,20 @@
           "longitude": 73.451324,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-20T23:58:21.517Z",
-          "observedAt": "2026-12-21T05:15:00+05:30",
-          "temp": 17.4,
+          "sourceCheckedAt": "2026-12-21T05:23:50.319Z",
+          "observedAt": "2026-12-21T10:45:00+05:30",
+          "temp": 25.1,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 10.8,
-          "gust": 10.8,
-          "humidity": 81,
-          "visibility": 10.1,
+          "wind": 25.2,
+          "gust": 25.2,
+          "humidity": 42,
+          "visibility": 16.1,
           "weatherCode": 3,
           "rainRisk": "Minimal",
-          "windRisk": "Minimal",
+          "windRisk": "Low",
           "visibilityRisk": "Minimal",
           "heatRisk": "Normal",
           "travelImpact": "Low",
@@ -146,22 +146,71 @@
     },
     "changes": [],
     "environmentalImpact": {
-      "generatedAt": "2026-12-20T23:59:00.363Z",
+      "generatedAt": "2026-12-21T05:24:29.578Z",
       "riskLevel": "Normal",
       "impacts": [
-        "1 active transport-related event(s) may affect travel."
+        "2 active transport-related event(s) may affect travel."
       ],
-      "citizenSummary": "1 active transport-related event(s) may affect travel.",
+      "citizenSummary": "2 active transport-related event(s) may affect travel.",
       "seasonalContext": "winter"
     }
   },
   "alerts": [],
   "incidents": [
     {
-      "id": "power-outage-developing-manchar-power-outage-मंचर-शहरासह-सात-गावांतील-वीजपुरवठा-रविवारी-सक",
+      "id": "accident-developing-3-killed-in-2-truck-collision-after-tyre-burst-on-pune-nagar-highway-2",
+      "eventKind": "incident",
+      "sourceId": "times_of_india",
+      "title": "Developing: 3 killed in 2-truck collision after tyre burst on Pune-Nagar highway",
+      "summary": "A current trusted-media report relevant to Pune District.",
+      "category": "accident",
+      "severity": "watch",
+      "source": "Times of India",
+      "sourceTrust": "B",
+      "sources": [
+        {
+          "name": "Times of India",
+          "trust": "B",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSnpRWDA4cGluV0VqUkFwYjhxLV9jeERXTTdWcS1IOWlSVHhveDNMX19tdnNGRVVvUXd0WWJHT3BqS3NwNFZRd1ZOeVRSbjNXMTlucUhfY3F2WkxJY2FxTDhzNmJnWG9MbDNxSG9KelN2UjFJdmlTaEhKLTQycTVORGNIWnFrZHR3eUJUSzBLQmVUZGpxQ1FqVmZZa1FKU2hxOHE2ZGNtZGJvTUszcE11a1pkSUlVN3RVVVBvVGU1LW5VemVEVHhabHY3NHZ5b0NTVENwQW5PUdIB3AFBVV95cUxQR3BLVWlVeGJ1THlaR1N2QWZTLVZMSktXeGJxLUdSYkhZVFlVd1JxQlhGRFUwcjBPTkRSRm5wNFdYYTNtMzNiQ19neGMycHNXMHdzSnRYNEI2cXVoVDFZOTJXbTFYV2ZfOVVzcFByQkt6d0ljTWxPU0R4ZE93amdmWnBpX3NWQ25MdXEtRHQtVkgyY2s0YzFfcXJXZjkyNTJEdWh6aUFRNXVIbWg5OEVXZ3pCSl9wNVpDeVVlakZkb3poN0lLaW4tUjlsR3IycDZJd0MtWjl0ZUlCckRD?oc=5",
+          "origin": ""
+        }
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSnpRWDA4cGluV0VqUkFwYjhxLV9jeERXTTdWcS1IOWlSVHhveDNMX19tdnNGRVVvUXd0WWJHT3BqS3NwNFZRd1ZOeVRSbjNXMTlucUhfY3F2WkxJY2FxTDhzNmJnWG9MbDNxSG9KelN2UjFJdmlTaEhKLTQycTVORGNIWnFrZHR3eUJUSzBLQmVUZGpxQ1FqVmZZa1FKU2hxOHE2ZGNtZGJvTUszcE11a1pkSUlVN3RVVVBvVGU1LW5VemVEVHhabHY3NHZ5b0NTVENwQW5PUdIB3AFBVV95cUxQR3BLVWlVeGJ1THlaR1N2QWZTLVZMSktXeGJxLUdSYkhZVFlVd1JxQlhGRFUwcjBPTkRSRm5wNFdYYTNtMzNiQ19neGMycHNXMHdzSnRYNEI2cXVoVDFZOTJXbTFYV2ZfOVVzcFByQkt6d0ljTWxPU0R4ZE93amdmWnBpX3NWQ25MdXEtRHQtVkgyY2s0YzFfcXJXZjkyNTJEdWh6aUFRNXVIbWg5OEVXZ3pCSl9wNVpDeVVlakZkb3poN0lLaW4tUjlsR3IycDZJd0MtWjl0ZUlCckRD?oc=5",
+      "talukas": [],
+      "localities": [],
+      "operationalZones": [],
+      "publishedAt": "2026-12-21T00:23:00.000Z",
+      "lastUpdated": "2026-12-21T00:23:00.000Z",
+      "sourceCheckedAt": "2026-12-21T05:23:50.549Z",
+      "lastVerifiedAt": "2026-12-21T05:23:50.549Z",
+      "intelligenceGeneratedAt": "2026-12-21T05:24:29.514Z",
+      "expiresAt": "2026-12-24T00:23:00.000Z",
+      "lifecycle": "developing",
+      "confidence": "Low",
+      "confidenceScore": 50,
+      "impact": "Traffic delays are likely near the incident location.",
+      "recommendedAction": "Avoid the affected stretch if possible.",
+      "affectedArea": "Pune District",
+      "upstreamId": "google-news-1e88a82d",
+      "collectionProvider": "Google News RSS",
+      "discoveryOnly": true,
+      "reportedAuthority": "",
+      "alertBasis": "",
+      "discoveredAt": "2026-12-21T05:23:50.549Z",
+      "capMessageType": "",
+      "capReferences": "",
+      "coordinates": [],
+      "roadNumbers": [],
+      "geographicScope": "pune_district",
+      "relatedEventIds": [],
+      "independentSourceCount": 1,
+      "corroboratedByIndependentSources": false
+    },
+    {
+      "id": "power-outage-developing-मंचरसह-सात-गावांत-साडेचार-तास-वीजपुरवठा-खंडित-manchar-power-outage",
       "eventKind": "incident",
       "sourceId": "sakal",
-      "title": "Developing: Manchar power outage : मंचर शहरासह सात गावांतील वीजपुरवठा रविवारी सकाळी दहा ते दुपारी अडीच या वेळेत खंडित झाल्याने रुग्णालये, दुकाने आणि घरगुती ग्राहकांचे हाल झाले.",
+      "title": "Developing: मंचरसह सात गावांत साडेचार तास वीजपुरवठा खंडित | Manchar Power Outage Fallen Wires Affect Hospitals",
       "summary": "A current trusted-media report relevant to Pune District.",
       "category": "power_outage",
       "severity": "advisory",
@@ -185,9 +234,9 @@
       "operationalZones": [],
       "publishedAt": "2026-12-20T11:43:02.000Z",
       "lastUpdated": "2026-12-20T11:43:02.000Z",
-      "sourceCheckedAt": "2026-12-20T23:58:21.784Z",
-      "lastVerifiedAt": "2026-12-20T23:58:21.784Z",
-      "intelligenceGeneratedAt": "2026-12-20T23:59:00.310Z",
+      "sourceCheckedAt": "2026-12-21T05:23:50.549Z",
+      "lastVerifiedAt": "2026-12-21T05:23:50.549Z",
+      "intelligenceGeneratedAt": "2026-12-21T05:24:29.514Z",
       "expiresAt": "2026-12-21T11:43:02.000Z",
       "lifecycle": "developing",
       "confidence": "Medium",
@@ -195,12 +244,12 @@
       "impact": "Local services and traffic signals may be affected.",
       "recommendedAction": "Use caution and plan for delays.",
       "affectedArea": "Manchar",
-      "upstreamId": "google-news-44b9a21a",
+      "upstreamId": "google-news-a1c89369",
       "collectionProvider": "Google News RSS",
       "discoveryOnly": true,
       "reportedAuthority": "",
       "alertBasis": "",
-      "discoveredAt": "2026-12-20T23:58:21.784Z",
+      "discoveredAt": "2026-12-21T05:23:50.549Z",
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
@@ -234,9 +283,9 @@
       "operationalZones": [],
       "publishedAt": "2026-12-19T17:25:15.000Z",
       "lastUpdated": "2026-12-19T17:25:15.000Z",
-      "sourceCheckedAt": "2026-12-20T23:58:21.784Z",
-      "lastVerifiedAt": "2026-12-20T23:58:21.784Z",
-      "intelligenceGeneratedAt": "2026-12-20T23:59:00.310Z",
+      "sourceCheckedAt": "2026-12-21T05:23:50.549Z",
+      "lastVerifiedAt": "2026-12-21T05:23:50.549Z",
+      "intelligenceGeneratedAt": "2026-12-21T05:24:29.514Z",
       "expiresAt": "2026-12-22T17:25:15.000Z",
       "lifecycle": "developing",
       "confidence": "Low",
@@ -249,7 +298,7 @@
       "discoveryOnly": true,
       "reportedAuthority": "",
       "alertBasis": "",
-      "discoveredAt": "2026-12-20T23:58:21.784Z",
+      "discoveredAt": "2026-12-21T05:23:50.549Z",
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
@@ -263,7 +312,16 @@
   "journeyContext": {
     "activeRiskEvents": [
       {
-        "id": "power-outage-developing-manchar-power-outage-मंचर-शहरासह-सात-गावांतील-वीजपुरवठा-रविवारी-सक",
+        "id": "accident-developing-3-killed-in-2-truck-collision-after-tyre-burst-on-pune-nagar-highway-2",
+        "category": "accident",
+        "severity": "watch",
+        "localities": [],
+        "talukas": [],
+        "operationalZones": [],
+        "impact": "Traffic delays are likely near the incident location."
+      },
+      {
+        "id": "power-outage-developing-मंचरसह-सात-गावांत-साडेचार-तास-वीजपुरवठा-खंडित-manchar-power-outage",
         "category": "power_outage",
         "severity": "advisory",
         "localities": [
@@ -293,15 +351,15 @@
       "name": "Alert and incident sources",
       "type": "events",
       "status": "stale",
-      "sourceCheckedAt": "2026-12-20T23:58:21.784Z",
-      "lastSuccessfulAt": "2026-12-20T23:58:21.784Z",
+      "sourceCheckedAt": "2026-12-21T05:23:50.549Z",
+      "lastSuccessfulAt": "2026-12-21T05:23:50.549Z",
       "error": "imd_nowcast: fetch failed; ndma_sachet: NDMA SACHET returned an invalid RSS document"
     }
   },
   "environmentalContext": {
     "riverIntelligence": [],
     "seasonalIntelligence": {
-      "generatedAt": "2026-12-20T23:59:00.363Z",
+      "generatedAt": "2026-12-21T05:24:29.577Z",
       "activeSeason": "winter",
       "priorityHazards": [
         "fog",
@@ -312,7 +370,7 @@
       "advice": "Monitor fog, low visibility, cold wave and air quality."
     },
     "geographicIntelligence": {
-      "generatedAt": "2026-12-20T23:59:00.363Z",
+      "generatedAt": "2026-12-21T05:24:29.577Z",
       "model": "administrative-ui-operational-backend",
       "operationalZones": {
         "river_corridors": [
@@ -393,7 +451,7 @@
       "note": "UI remains Region → Taluka → Locality. Operational geography is used only by intelligence engines."
     },
     "criticalInfrastructure": {
-      "generatedAt": "2026-12-20T23:59:00.363Z",
+      "generatedAt": "2026-12-21T05:24:29.577Z",
       "mode": "on-demand",
       "relevantDomains": [
         "highways"
@@ -438,36 +496,33 @@
         "start": "Kharadi",
         "destination": "Hinjawadi",
         "departure": "now",
-        "generatedAt": "2026-12-20T23:59:00.411Z",
+        "generatedAt": "2026-12-21T05:24:29.638Z",
         "bestRoute": {
-          "id": "kharadi-hinjawadi-nh48",
-          "label": "Kharadi to Hinjawadi via NH48",
+          "id": "kharadi-hinjawadi-pashan",
+          "label": "Kharadi to Hinjawadi via Pashan",
           "fromAliases": [
             "Kharadi",
-            "EON",
-            "World Trade Center"
+            "EON"
           ],
           "toAliases": [
             "Hinjawadi",
-            "Hinjewadi",
-            "Rajiv Gandhi Infotech Park"
+            "Hinjewadi"
           ],
           "via": [
             "Kharadi",
-            "Viman Nagar",
-            "Shivajinagar",
-            "Baner",
-            "Wakad",
+            "Yerwada",
+            "Aundh",
+            "Pashan",
+            "Mahalunge",
             "Hinjawadi"
           ],
           "operationalZones": [
-            "Pune-Ahmednagar Highway",
-            "NH48",
+            "Pashan Road",
             "IT Corridor"
           ],
-          "distanceKm": 33,
-          "baseTimeMin": 65,
-          "mapsQuery": "Kharadi to Hinjawadi via Baner Wakad",
+          "distanceKm": 36,
+          "baseTimeMin": 72,
+          "mapsQuery": "Kharadi to Hinjawadi via Pashan Mahalunge",
           "routeType": "known-corridor",
           "journeySuitability": {
             "score": 100,
@@ -476,58 +531,14 @@
             "reasons": [],
             "penalties": []
           },
-          "estimatedTimeMin": 65,
+          "estimatedTimeMin": 72,
           "estimatedDelayMin": 0,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Baner%20Wakad",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Pashan%20Mahalunge",
           "rank": 1,
           "recommended": true,
-          "explanation": "Best route: Kharadi to Hinjawadi via NH48. Journey suitability is Excellent (100/100). Estimated travel time is about 65 minutes. No major route-specific disruption detected."
+          "explanation": "Best route: Kharadi to Hinjawadi via Pashan. Journey suitability is Excellent (100/100). Estimated travel time is about 72 minutes. No major route-specific disruption detected."
         },
         "routes": [
-          {
-            "id": "kharadi-hinjawadi-nh48",
-            "label": "Kharadi to Hinjawadi via NH48",
-            "fromAliases": [
-              "Kharadi",
-              "EON",
-              "World Trade Center"
-            ],
-            "toAliases": [
-              "Hinjawadi",
-              "Hinjewadi",
-              "Rajiv Gandhi Infotech Park"
-            ],
-            "via": [
-              "Kharadi",
-              "Viman Nagar",
-              "Shivajinagar",
-              "Baner",
-              "Wakad",
-              "Hinjawadi"
-            ],
-            "operationalZones": [
-              "Pune-Ahmednagar Highway",
-              "NH48",
-              "IT Corridor"
-            ],
-            "distanceKm": 33,
-            "baseTimeMin": 65,
-            "mapsQuery": "Kharadi to Hinjawadi via Baner Wakad",
-            "routeType": "known-corridor",
-            "journeySuitability": {
-              "score": 100,
-              "label": "Excellent",
-              "recommendation": "Travel conditions look suitable.",
-              "reasons": [],
-              "penalties": []
-            },
-            "estimatedTimeMin": 65,
-            "estimatedDelayMin": 0,
-            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Baner%20Wakad",
-            "rank": 1,
-            "recommended": true,
-            "explanation": "Best route: Kharadi to Hinjawadi via NH48. Journey suitability is Excellent (100/100). Estimated travel time is about 65 minutes. No major route-specific disruption detected."
-          },
           {
             "id": "kharadi-hinjawadi-pashan",
             "label": "Kharadi to Hinjawadi via Pashan",
@@ -565,9 +576,62 @@
             "estimatedTimeMin": 72,
             "estimatedDelayMin": 0,
             "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Pashan%20Mahalunge",
+            "rank": 1,
+            "recommended": true,
+            "explanation": "Best route: Kharadi to Hinjawadi via Pashan. Journey suitability is Excellent (100/100). Estimated travel time is about 72 minutes. No major route-specific disruption detected."
+          },
+          {
+            "id": "kharadi-hinjawadi-nh48",
+            "label": "Kharadi to Hinjawadi via NH48",
+            "fromAliases": [
+              "Kharadi",
+              "EON",
+              "World Trade Center"
+            ],
+            "toAliases": [
+              "Hinjawadi",
+              "Hinjewadi",
+              "Rajiv Gandhi Infotech Park"
+            ],
+            "via": [
+              "Kharadi",
+              "Viman Nagar",
+              "Shivajinagar",
+              "Baner",
+              "Wakad",
+              "Hinjawadi"
+            ],
+            "operationalZones": [
+              "Pune-Ahmednagar Highway",
+              "NH48",
+              "IT Corridor"
+            ],
+            "distanceKm": 33,
+            "baseTimeMin": 65,
+            "mapsQuery": "Kharadi to Hinjawadi via Baner Wakad",
+            "routeType": "known-corridor",
+            "journeySuitability": {
+              "score": 80,
+              "label": "Good to Go",
+              "recommendation": "Travel is generally suitable. Allow minor buffer time.",
+              "reasons": [
+                "Developing: 3 killed in 2-truck collision after tyre burst on Pune-Nagar highway may cause delays or safety concerns."
+              ],
+              "penalties": [
+                {
+                  "eventId": "accident-developing-3-killed-in-2-truck-collision-after-tyre-burst-on-pune-nagar-highway-2",
+                  "category": "accident",
+                  "penalty": 20,
+                  "title": "Developing: 3 killed in 2-truck collision after tyre burst on Pune-Nagar highway"
+                }
+              ]
+            },
+            "estimatedTimeMin": 73,
+            "estimatedDelayMin": 8,
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Baner%20Wakad",
             "rank": 2,
             "recommended": false,
-            "explanation": "Kharadi to Hinjawadi via Pashan: Journey suitability is Excellent (100/100). Estimated travel time is about 72 minutes. No major route-specific disruption detected."
+            "explanation": "Kharadi to Hinjawadi via NH48: Journey suitability is Good to Go (80/100). Estimated travel time is about 73 minutes including around 8 minutes delay. Main reason: Developing: 3 killed in 2-truck collision after tyre burst on Pune-Nagar highway may cause delays or safety concerns."
           }
         ]
       },
@@ -576,7 +640,7 @@
         "start": "Pune",
         "destination": "Lonavala",
         "departure": "now",
-        "generatedAt": "2026-12-20T23:59:00.411Z",
+        "generatedAt": "2026-12-21T05:24:29.638Z",
         "bestRoute": {
           "id": "pune-lonavala-expressway",
           "label": "Pune to Lonavala via Mumbai-Pune Expressway",
@@ -669,7 +733,7 @@
         "start": "Swargate",
         "destination": "Sinhagad Road",
         "departure": "now",
-        "generatedAt": "2026-12-20T23:59:00.411Z",
+        "generatedAt": "2026-12-21T05:24:29.638Z",
         "bestRoute": {
           "id": "swargate-sinhagad-road",
           "label": "Swargate to Sinhagad Road",
