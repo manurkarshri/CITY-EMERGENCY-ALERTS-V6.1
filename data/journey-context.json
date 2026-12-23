@@ -1,6 +1,38 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-23T16:58:49.058Z",
+  "generatedAt": "2026-12-23T21:55:05.354Z",
   "routes": [],
-  "risks": []
+  "risks": [
+    {
+      "id": "flood-developing-pune-road-widening-पुणेकरांसाठी-महत्त्वाची-बातमी-संचेती-चौक-ते-विद्यापीठ-",
+      "category": "flood",
+      "severity": "warning",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "This event may affect local awareness or movement."
+    },
+    {
+      "id": "road-closure-developing-christmas-traffic-pune-नाताळनिमित्त-पुण्याच्या-लष्कर-भागात-दोन-दिव",
+      "category": "road_closure",
+      "severity": "warning",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "Route may be blocked or diverted."
+    },
+    {
+      "id": "accident-developing-chakan-चाकणमध्ये-अनधिकृत-दहा-महाकाय-फलक-हटवले-नगर-परिषदेकडून-महामार्ग-",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [
+        "Chakan"
+      ],
+      "talukas": [
+        "khed"
+      ],
+      "operationalZones": [],
+      "impact": "Traffic delays are likely near the incident location."
+    }
+  ]
 }
