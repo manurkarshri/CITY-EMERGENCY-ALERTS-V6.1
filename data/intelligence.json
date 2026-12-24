@@ -1,11 +1,11 @@
 {
   "schemaVersion": "6.1.0",
-  "generatedAt": "2026-12-24T09:18:43.866Z",
+  "generatedAt": "2026-12-24T16:40:38.514Z",
   "status": "stale",
   "situation": {
     "snapshot": "3 important alerts require attention.",
     "weather": {
-      "generatedAt": "2026-12-24T09:18:43.923Z",
+      "generatedAt": "2026-12-24T16:40:38.559Z",
       "regions": {
         "pune_city": {
           "label": "Pune City",
@@ -13,20 +13,20 @@
           "longitude": 73.86876,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-24T09:18:14.173Z",
-          "observedAt": "2026-12-24T14:45:00+05:30",
-          "temp": 31.4,
+          "sourceCheckedAt": "2026-12-24T16:39:57.320Z",
+          "observedAt": "2026-12-24T22:00:00+05:30",
+          "temp": 22.8,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 22.7,
-          "gust": 22.7,
-          "humidity": 20,
-          "visibility": 16,
+          "wind": 13.3,
+          "gust": 13.3,
+          "humidity": 45,
+          "visibility": 10.1,
           "weatherCode": 0,
           "rainRisk": "Minimal",
-          "windRisk": "Low",
+          "windRisk": "Minimal",
           "visibilityRisk": "Minimal",
           "heatRisk": "Normal",
           "travelImpact": "Low",
@@ -40,17 +40,17 @@
           "longitude": 73.76471,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-24T09:18:14.173Z",
-          "observedAt": "2026-12-24T14:45:00+05:30",
-          "temp": 30.8,
+          "sourceCheckedAt": "2026-12-24T16:39:57.320Z",
+          "observedAt": "2026-12-24T22:00:00+05:30",
+          "temp": 20.5,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 18.4,
-          "gust": 18.4,
-          "humidity": 23,
-          "visibility": 14.3,
+          "wind": 9.4,
+          "gust": 9.4,
+          "humidity": 67,
+          "visibility": 7.5,
           "weatherCode": 0,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
@@ -67,20 +67,20 @@
           "longitude": 73.86876,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-24T09:18:14.173Z",
-          "observedAt": "2026-12-24T14:45:00+05:30",
-          "temp": 31.4,
+          "sourceCheckedAt": "2026-12-24T16:39:57.320Z",
+          "observedAt": "2026-12-24T22:00:00+05:30",
+          "temp": 22.8,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 22.7,
-          "gust": 22.7,
-          "humidity": 20,
-          "visibility": 16,
+          "wind": 13.3,
+          "gust": 13.3,
+          "humidity": 45,
+          "visibility": 10.1,
           "weatherCode": 0,
           "rainRisk": "Minimal",
-          "windRisk": "Low",
+          "windRisk": "Minimal",
           "visibilityRisk": "Minimal",
           "heatRisk": "Normal",
           "travelImpact": "Low",
@@ -94,16 +94,16 @@
           "longitude": 73.51617,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-24T09:18:14.173Z",
-          "observedAt": "2026-12-24T14:45:00+05:30",
-          "temp": 28.9,
+          "sourceCheckedAt": "2026-12-24T16:39:57.320Z",
+          "observedAt": "2026-12-24T22:00:00+05:30",
+          "temp": 19.4,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 18.4,
-          "gust": 18.4,
-          "humidity": 32,
+          "wind": 4,
+          "gust": 4,
+          "humidity": 83,
           "visibility": 11,
           "weatherCode": 0,
           "rainRisk": "Minimal",
@@ -121,20 +121,20 @@
           "longitude": 73.451324,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-24T09:18:14.173Z",
-          "observedAt": "2026-12-24T14:45:00+05:30",
-          "temp": 28.8,
+          "sourceCheckedAt": "2026-12-24T16:39:57.320Z",
+          "observedAt": "2026-12-24T22:00:00+05:30",
+          "temp": 20,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 21.2,
-          "gust": 21.2,
-          "humidity": 32,
-          "visibility": 11.6,
+          "wind": 10.4,
+          "gust": 10.4,
+          "humidity": 69,
+          "visibility": 10.4,
           "weatherCode": 0,
           "rainRisk": "Minimal",
-          "windRisk": "Low",
+          "windRisk": "Minimal",
           "visibilityRisk": "Minimal",
           "heatRisk": "Normal",
           "travelImpact": "Low",
@@ -146,53 +146,59 @@
     },
     "changes": [],
     "environmentalImpact": {
-      "generatedAt": "2026-12-24T09:18:43.924Z",
+      "generatedAt": "2026-12-24T16:40:38.560Z",
       "riskLevel": "Normal",
       "impacts": [
-        "3 active transport-related event(s) may affect travel."
+        "2 active transport-related event(s) may affect travel."
       ],
-      "citizenSummary": "3 active transport-related event(s) may affect travel.",
+      "citizenSummary": "2 active transport-related event(s) may affect travel.",
       "seasonalContext": "winter"
     }
   },
   "alerts": [],
   "incidents": [
     {
-      "id": "food-safety-developing-four-year-old-girl-dies-of-suspected-food-poisoning-in-khed-2026-12",
+      "id": "structural-collapse-developing-2-dead-5-injured-after-12-ft-wall-collapse-on-workers-in-pu",
       "eventKind": "incident",
-      "sourceId": "hindustan_times_pune",
-      "title": "Developing: Four-year-old girl dies of suspected food poisoning in Khed",
-      "summary": "A four-year-old girl died, and four members of her family were hospitalised following a suspected food poisoning incident at Turukwadi in Kadus village of Khed taluka, Pune district, on Tuesday, December 22",
-      "category": "food_safety",
+      "sourceId": "indian_express_pune",
+      "title": "Developing: 2 dead, 5 injured after 12-ft wall collapse on workers in Pune’s Chimbli - The Indian Express",
+      "summary": "2 dead, 5 injured after 12-ft wall collapse on workers in Pune’s Chimbli &nbsp;&nbsp; The Indian Express",
+      "category": "structural_collapse",
       "severity": "warning",
-      "source": "Hindustan Times Pune",
+      "source": "Indian Express Pune (via Google News index)",
       "sourceTrust": "B",
       "sources": [
         {
-          "name": "Hindustan Times Pune",
+          "name": "Indian Express Pune (via Google News index)",
           "trust": "B",
-          "link": "https://www.hindustantimes.com/cities/pune-news/fouryearold-girl-dies-of-suspected-food-poisoning-in-khed-101798051971783.html",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVU12bWpzSjlnM1pjZ3NsQThJemV6UWVjczlJelhORnlaUG1feUtUMHdnZzJ2QW94SlJxYll5blk3WHRMVGNjeS11X0d0ajUxWW9DRjdoVTRFcHdQZjNJQUcwYWp3dUI0QUhQRTRSTEJObU13WE1BYlBfMG5QSzFPc19GcUJyNmlDOXNBVGNRbjBSbXZDbnNHZjJWLTNtZVJHX2lKSi15blN2cEhqVGdFVFZZX0JmVE51MnJFNkk1RGd2UU9zazVHQUNKbE9va2JQTEN6OUY0cmNPSHZTWFHSAeQBQVVfeXFMTWE5UXFWMzJOSUVaZFdhOThjMUh1WEJDZlNJdTMzYnJNYWtBT3N5RnV1UDNrMVpyX3kxdmdzaE1mdzJYNEpLc0twQnZHeE1IejY4aGI1aTc1anB5bW9IV0N2RUNjS1o3WXNBcGxMYUZFY2pyemI3aHAyRXBsRGVQQ1pHYmpEYk5wTnBvWEEyenRsZGJQeGZVVnYzRy1hbHV2dWUyLUZxWExOX3ZGZEQwTU9ZS0FzT1NIOUViREFNSzdBb3ZDYkhjNUxyeGZ4d2lPMGVPS2drM2dRMnUtVUhBQUY5TUh5?oc=5",
+          "origin": ""
+        },
+        {
+          "name": "Indian Express Pune",
+          "trust": "B",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVU12bWpzSjlnM1pjZ3NsQThJemV6UWVjczlJelhORnlaUG1feUtUMHdnZzJ2QW94SlJxYll5blk3WHRMVGNjeS11X0d0ajUxWW9DRjdoVTRFcHdQZjNJQUcwYWp3dUI0QUhQRTRSTEJObU13WE1BYlBfMG5QSzFPc19GcUJyNmlDOXNBVGNRbjBSbXZDbnNHZjJWLTNtZVJHX2lKSi15blN2cEhqVGdFVFZZX0JmVE51MnJFNkk1RGd2UU9zazVHQUNKbE9va2JQTEN6OUY0cmNPSHZTWFHSAeQBQVVfeXFMTWE5UXFWMzJOSUVaZFdhOThjMUh1WEJDZlNJdTMzYnJNYWtBT3N5RnV1UDNrMVpyX3kxdmdzaE1mdzJYNEpLc0twQnZHeE1IejY4aGI1aTc1anB5bW9IV0N2RUNjS1o3WXNBcGxMYUZFY2pyemI3aHAyRXBsRGVQQ1pHYmpEYk5wTnBvWEEyenRsZGJQeGZVVnYzRy1hbHV2dWUyLUZxWExOX3ZGZEQwTU9ZS0FzT1NIOUViREFNSzdBb3ZDYkhjNUxyeGZ4d2lPMGVPS2drM2dRMnUtVUhBQUY5TUh5?oc=5",
           "origin": ""
         }
       ],
-      "link": "https://www.hindustantimes.com/cities/pune-news/fouryearold-girl-dies-of-suspected-food-poisoning-in-khed-101798051971783.html",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVU12bWpzSjlnM1pjZ3NsQThJemV6UWVjczlJelhORnlaUG1feUtUMHdnZzJ2QW94SlJxYll5blk3WHRMVGNjeS11X0d0ajUxWW9DRjdoVTRFcHdQZjNJQUcwYWp3dUI0QUhQRTRSTEJObU13WE1BYlBfMG5QSzFPc19GcUJyNmlDOXNBVGNRbjBSbXZDbnNHZjJWLTNtZVJHX2lKSi15blN2cEhqVGdFVFZZX0JmVE51MnJFNkk1RGd2UU9zazVHQUNKbE9va2JQTEN6OUY0cmNPSHZTWFHSAeQBQVVfeXFMTWE5UXFWMzJOSUVaZFdhOThjMUh1WEJDZlNJdTMzYnJNYWtBT3N5RnV1UDNrMVpyX3kxdmdzaE1mdzJYNEpLc0twQnZHeE1IejY4aGI1aTc1anB5bW9IV0N2RUNjS1o3WXNBcGxMYUZFY2pyemI3aHAyRXBsRGVQQ1pHYmpEYk5wTnBvWEEyenRsZGJQeGZVVnYzRy1hbHV2dWUyLUZxWExOX3ZGZEQwTU9ZS0FzT1NIOUViREFNSzdBb3ZDYkhjNUxyeGZ4d2lPMGVPS2drM2dRMnUtVUhBQUY5TUh5?oc=5",
       "talukas": [],
       "localities": [],
       "operationalZones": [],
-      "publishedAt": "2026-12-24T02:15:00.000Z",
-      "lastUpdated": "2026-12-24T02:15:00.000Z",
-      "sourceCheckedAt": "2026-12-24T09:18:14.390Z",
-      "lastVerifiedAt": "2026-12-24T09:18:14.390Z",
-      "intelligenceGeneratedAt": "2026-12-24T09:18:43.866Z",
-      "expiresAt": "2026-12-24T14:15:00.000Z",
+      "publishedAt": "2026-12-24T15:15:59.000Z",
+      "lastUpdated": "2026-12-24T15:15:59.000Z",
+      "sourceCheckedAt": "2026-12-24T16:39:57.528Z",
+      "lastVerifiedAt": "2026-12-24T16:39:57.528Z",
+      "intelligenceGeneratedAt": "2026-12-24T16:40:38.514Z",
+      "expiresAt": "2026-12-25T03:15:59.000Z",
       "lifecycle": "developing",
-      "confidence": "Low",
-      "confidenceScore": 43,
-      "impact": "Unsafe or contaminated food may affect people who consumed the reported product or visited the location.",
-      "recommendedAction": "Avoid the suspected item or outlet, follow recall or health guidance, and seek medical help if symptoms develop.",
+      "confidence": "Medium",
+      "confidenceScore": 70,
+      "impact": "The area may remain hazardous while rescue, recovery or safety checks continue.",
+      "recommendedAction": "Avoid the immediate area and follow police, fire-service or civic instructions.",
       "affectedArea": "",
       "upstreamId": "",
-      "collectionProvider": "",
+      "collectionProvider": "Google News RSS publisher index",
       "discoveryOnly": false,
       "reportedAuthority": "",
       "alertBasis": "",
@@ -203,54 +209,58 @@
       "roadNumbers": [],
       "geographicScope": "broader_area",
       "relatedEventIds": [],
-      "independentSourceCount": 1,
-      "corroboratedByIndependentSources": false
+      "independentSourceCount": 2,
+      "corroboratedByIndependentSources": true
     },
     {
-      "id": "road-closure-developing-christmas-traffic-pune-नाताळनिमित्त-पुण्याच्या-लष्कर-भागात-दोन-दिव",
+      "id": "road-closure-developing-पुणे-नाताळनिमित्त-लष्कर-भागात-आज-उद्या-वाहतूक-बदल-2026-12-24t04-31",
       "eventKind": "incident",
-      "sourceId": "sakal",
-      "title": "Developing: Christmas Traffic Pune : नाताळनिमित्त पुण्याच्या लष्कर भागात दोन दिवस तात्पुरते वाहतूक बदल; वाहतूक शाखेकडून बंद आणि पर्यायी मार्गांची सविस्तर माहिती जाहीर",
-      "summary": "A current trusted-media report relevant to Pune District.",
+      "sourceId": "loksatta",
+      "title": "Developing: पुणे : नाताळनिमित्त लष्कर भागात आज-उद्या वाहतूक बदल",
+      "summary": "Pune traffic diversion on MG Road Camp for Christmas 24-25 Dec | नाताळनिमित्त लष्कर परिसरात सायंकाळी ७ नंतर वाहतूक बदल व पर्यायी मार्ग.",
       "category": "road_closure",
       "severity": "warning",
-      "source": "eSakal Pune",
+      "source": "Loksatta Pune",
       "sourceTrust": "B",
       "sources": [
         {
-          "name": "eSakal Pune",
+          "name": "Loksatta Pune",
           "trust": "B",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQY29nN2Fwb0hyU1d3LXZfN1lJN1ZlRGljS0lRNzEwaERQMmVVWHNHM0ExTDFEb1N4cl9JcFkyTldEZHJmLXl2UzVpQ2lkeU5mT0hIYWtoUEdMblFCaEQ4R2lPY1Zhd3lLWF9sZUFPTDdRVHlIRjVWTFc4M1BzejlUWXV5QTNrUE1MVzNSaEJEdy01aDNjTnlDdVdnejRYYWVvSXlIb1hlblUzRnlidHlfWi1qNmd5NS0zNi1zUTg5WWFfOVc2WTJ2bGRUQUI2NldzY3V1TUY4SEZNc3IwekVV?oc=5",
+          "link": "https://www.loksatta.com/pune/pune-christmas-traffic-diversion-mg-road-camp-pune-print-news-ssb-93-6343317/",
           "origin": ""
         }
       ],
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQY29nN2Fwb0hyU1d3LXZfN1lJN1ZlRGljS0lRNzEwaERQMmVVWHNHM0ExTDFEb1N4cl9JcFkyTldEZHJmLXl2UzVpQ2lkeU5mT0hIYWtoUEdMblFCaEQ4R2lPY1Zhd3lLWF9sZUFPTDdRVHlIRjVWTFc4M1BzejlUWXV5QTNrUE1MVzNSaEJEdy01aDNjTnlDdVdnejRYYWVvSXlIb1hlblUzRnlidHlfWi1qNmd5NS0zNi1zUTg5WWFfOVc2WTJ2bGRUQUI2NldzY3V1TUY4SEZNc3IwekVV?oc=5",
-      "talukas": [],
-      "localities": [],
+      "link": "https://www.loksatta.com/pune/pune-christmas-traffic-diversion-mg-road-camp-pune-print-news-ssb-93-6343317/",
+      "talukas": [
+        "pune_city"
+      ],
+      "localities": [
+        "Camp"
+      ],
       "operationalZones": [],
-      "publishedAt": "2026-12-23T16:45:27.000Z",
-      "lastUpdated": "2026-12-23T16:45:27.000Z",
-      "sourceCheckedAt": "2026-12-24T09:18:14.390Z",
-      "lastVerifiedAt": "2026-12-24T09:18:14.390Z",
-      "intelligenceGeneratedAt": "2026-12-24T09:18:43.866Z",
-      "expiresAt": "2026-12-25T16:45:27.000Z",
+      "publishedAt": "2026-12-24T04:31:20.000Z",
+      "lastUpdated": "2026-12-24T04:31:20.000Z",
+      "sourceCheckedAt": "2026-12-24T16:39:57.528Z",
+      "lastVerifiedAt": "2026-12-24T16:39:57.528Z",
+      "intelligenceGeneratedAt": "2026-12-24T16:40:38.514Z",
+      "expiresAt": "2026-12-26T04:31:20.000Z",
       "lifecycle": "developing",
-      "confidence": "Low",
-      "confidenceScore": 43,
+      "confidence": "Medium",
+      "confidenceScore": 63,
       "impact": "Route may be blocked or diverted.",
       "recommendedAction": "Use an alternate route and check official updates.",
-      "affectedArea": "Pune District",
-      "upstreamId": "google-news-651511f",
-      "collectionProvider": "Google News RSS",
-      "discoveryOnly": true,
+      "affectedArea": "",
+      "upstreamId": "8ca84902fcb2d015122b047271fec8f9",
+      "collectionProvider": "NewsData.io",
+      "discoveryOnly": false,
       "reportedAuthority": "",
       "alertBasis": "",
-      "discoveredAt": "2026-12-24T09:18:14.390Z",
+      "discoveredAt": null,
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
       "roadNumbers": [],
-      "geographicScope": "pune_district",
+      "geographicScope": "local",
       "relatedEventIds": [],
       "independentSourceCount": 1,
       "corroboratedByIndependentSources": false
@@ -279,13 +289,13 @@
       "operationalZones": [],
       "publishedAt": "2026-12-24T03:23:31.000Z",
       "lastUpdated": "2026-12-24T03:23:31.000Z",
-      "sourceCheckedAt": "2026-12-24T09:18:14.390Z",
-      "lastVerifiedAt": "2026-12-24T09:18:14.390Z",
-      "intelligenceGeneratedAt": "2026-12-24T09:18:43.866Z",
+      "sourceCheckedAt": "2026-12-24T16:39:57.528Z",
+      "lastVerifiedAt": "2026-12-24T16:39:57.528Z",
+      "intelligenceGeneratedAt": "2026-12-24T16:40:38.514Z",
       "expiresAt": "2026-12-26T03:23:31.000Z",
       "lifecycle": "developing",
       "confidence": "Low",
-      "confidenceScore": 50,
+      "confidenceScore": 43,
       "impact": "Route may be blocked or diverted.",
       "recommendedAction": "Use an alternate route and check official updates.",
       "affectedArea": "Pune District",
@@ -294,7 +304,7 @@
       "discoveryOnly": true,
       "reportedAuthority": "",
       "alertBasis": "",
-      "discoveredAt": "2026-12-24T09:18:14.390Z",
+      "discoveredAt": "2026-12-24T16:39:57.528Z",
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
@@ -303,78 +313,29 @@
       "relatedEventIds": [],
       "independentSourceCount": 1,
       "corroboratedByIndependentSources": false
-    },
-    {
-      "id": "accident-developing-chakan-चाकणमध्ये-अनधिकृत-दहा-महाकाय-फलक-हटवले-नगर-परिषदेकडून-महामार्ग-",
-      "eventKind": "incident",
-      "sourceId": "sakal",
-      "title": "Developing: Chakan : चाकणमध्ये अनधिकृत दहा महाकाय फलक हटवले; नगर परिषदेकडून महामार्ग व अंतर्गत रस्त्यांवर धडक कारवाई सुरू",
-      "summary": "A current trusted-media report relevant to Pune District.",
-      "category": "accident",
-      "severity": "watch",
-      "source": "eSakal Pune",
-      "sourceTrust": "B",
-      "sources": [
-        {
-          "name": "eSakal Pune",
-          "trust": "B",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQVhaUktwR25zaWZlREhxQ3l2cm5mQVBkVEpNTGZDRjRfbGFGdFZkUVhoaVc1emgtU2oxYTNlWkYwNE5iOVJtNkxSOG9QMDk3WmdwYXhEbWNCcllKRnFfcGE5ZEZFYnpBSUpfeVhZR1VUTnBXVHdIR1VHbU4yS3hjQ2RVUDdkXzNVX09taGFCcEh5dUVIaTVBUENIVGhKaHhlNjBjTVhRWVBtVUdXazIydzFOTWltY2xremxjckk0a2NydW1JbVVsbEg4MA?oc=5",
-          "origin": ""
-        }
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQVhaUktwR25zaWZlREhxQ3l2cm5mQVBkVEpNTGZDRjRfbGFGdFZkUVhoaVc1emgtU2oxYTNlWkYwNE5iOVJtNkxSOG9QMDk3WmdwYXhEbWNCcllKRnFfcGE5ZEZFYnpBSUpfeVhZR1VUTnBXVHdIR1VHbU4yS3hjQ2RVUDdkXzNVX09taGFCcEh5dUVIaTVBUENIVGhKaHhlNjBjTVhRWVBtVUdXazIydzFOTWltY2xremxjckk0a2NydW1JbVVsbEg4MA?oc=5",
-      "talukas": [
-        "khed"
-      ],
-      "localities": [
-        "Chakan"
-      ],
-      "operationalZones": [],
-      "publishedAt": "2026-12-23T17:16:55.000Z",
-      "lastUpdated": "2026-12-23T17:16:55.000Z",
-      "sourceCheckedAt": "2026-12-24T09:18:14.390Z",
-      "lastVerifiedAt": "2026-12-24T09:18:14.390Z",
-      "intelligenceGeneratedAt": "2026-12-24T09:18:43.866Z",
-      "expiresAt": "2026-12-26T17:16:55.000Z",
-      "lifecycle": "developing",
-      "confidence": "Medium",
-      "confidenceScore": 63,
-      "impact": "Traffic delays are likely near the incident location.",
-      "recommendedAction": "Avoid the affected stretch if possible.",
-      "affectedArea": "Chakan",
-      "upstreamId": "google-news-ae4bdd17",
-      "collectionProvider": "Google News RSS",
-      "discoveryOnly": true,
-      "reportedAuthority": "",
-      "alertBasis": "",
-      "discoveredAt": "2026-12-24T09:18:14.390Z",
-      "capMessageType": "",
-      "capReferences": "",
-      "coordinates": [],
-      "roadNumbers": [],
-      "geographicScope": "local",
-      "relatedEventIds": [],
-      "independentSourceCount": 1,
-      "corroboratedByIndependentSources": false
     }
   ],
   "journeyContext": {
     "activeRiskEvents": [
       {
-        "id": "food-safety-developing-four-year-old-girl-dies-of-suspected-food-poisoning-in-khed-2026-12",
-        "category": "food_safety",
+        "id": "structural-collapse-developing-2-dead-5-injured-after-12-ft-wall-collapse-on-workers-in-pu",
+        "category": "structural_collapse",
         "severity": "warning",
         "localities": [],
         "talukas": [],
         "operationalZones": [],
-        "impact": "Unsafe or contaminated food may affect people who consumed the reported product or visited the location."
+        "impact": "The area may remain hazardous while rescue, recovery or safety checks continue."
       },
       {
-        "id": "road-closure-developing-christmas-traffic-pune-नाताळनिमित्त-पुण्याच्या-लष्कर-भागात-दोन-दिव",
+        "id": "road-closure-developing-पुणे-नाताळनिमित्त-लष्कर-भागात-आज-उद्या-वाहतूक-बदल-2026-12-24t04-31",
         "category": "road_closure",
         "severity": "warning",
-        "localities": [],
-        "talukas": [],
+        "localities": [
+          "Camp"
+        ],
+        "talukas": [
+          "pune_city"
+        ],
         "operationalZones": [],
         "impact": "Route may be blocked or diverted."
       },
@@ -386,38 +347,75 @@
         "talukas": [],
         "operationalZones": [],
         "impact": "Route may be blocked or diverted."
-      },
-      {
-        "id": "accident-developing-chakan-चाकणमध्ये-अनधिकृत-दहा-महाकाय-फलक-हटवले-नगर-परिषदेकडून-महामार्ग-",
-        "category": "accident",
-        "severity": "watch",
-        "localities": [
-          "Chakan"
-        ],
-        "talukas": [
-          "khed"
-        ],
-        "operationalZones": [],
-        "impact": "Traffic delays are likely near the incident location."
       }
     ]
   },
-  "expiredEvents": [],
+  "expiredEvents": [
+    {
+      "id": "food-safety-developing-four-year-old-girl-dies-of-suspected-food-poisoning-in-khed-2026-12",
+      "eventKind": "incident",
+      "sourceId": "hindustan_times_pune",
+      "title": "Developing: Four-year-old girl dies of suspected food poisoning in Khed",
+      "summary": "A four-year-old girl died, and four members of her family were hospitalised following a suspected food poisoning incident at Turukwadi in Kadus village of Khed taluka, Pune district, on Tuesday, December 22",
+      "category": "food_safety",
+      "severity": "warning",
+      "source": "Hindustan Times Pune",
+      "sourceTrust": "B",
+      "sources": [
+        {
+          "name": "Hindustan Times Pune",
+          "trust": "B",
+          "link": "https://www.hindustantimes.com/cities/pune-news/fouryearold-girl-dies-of-suspected-food-poisoning-in-khed-101798051971783.html",
+          "origin": ""
+        }
+      ],
+      "link": "https://www.hindustantimes.com/cities/pune-news/fouryearold-girl-dies-of-suspected-food-poisoning-in-khed-101798051971783.html",
+      "talukas": [],
+      "localities": [],
+      "operationalZones": [],
+      "publishedAt": "2026-12-24T02:15:00.000Z",
+      "lastUpdated": "2026-12-24T02:15:00.000Z",
+      "sourceCheckedAt": "2026-12-24T16:39:57.528Z",
+      "lastVerifiedAt": "2026-12-24T16:39:57.528Z",
+      "intelligenceGeneratedAt": "2026-12-24T16:40:38.514Z",
+      "expiresAt": "2026-12-24T14:15:00.000Z",
+      "lifecycle": "expired",
+      "confidence": "Low",
+      "confidenceScore": 43,
+      "impact": "Unsafe or contaminated food may affect people who consumed the reported product or visited the location.",
+      "recommendedAction": "Avoid the suspected item or outlet, follow recall or health guidance, and seek medical help if symptoms develop.",
+      "affectedArea": "",
+      "upstreamId": "",
+      "collectionProvider": "",
+      "discoveryOnly": false,
+      "reportedAuthority": "",
+      "alertBasis": "",
+      "discoveredAt": null,
+      "capMessageType": "",
+      "capReferences": "",
+      "coordinates": [],
+      "roadNumbers": [],
+      "geographicScope": "broader_area",
+      "relatedEventIds": [],
+      "independentSourceCount": 1,
+      "corroboratedByIndependentSources": false
+    }
+  ],
   "sourceHealth": {
     "events": {
       "id": "event_feeds",
       "name": "Alert and incident sources",
       "type": "events",
       "status": "stale",
-      "sourceCheckedAt": "2026-12-24T09:18:14.390Z",
-      "lastSuccessfulAt": "2026-12-24T09:18:14.390Z",
-      "error": "imd_nowcast: IMD RSS request failed with HTTP 500; ndma_sachet: NDMA SACHET returned an invalid RSS document"
+      "sourceCheckedAt": "2026-12-24T16:39:57.528Z",
+      "lastSuccessfulAt": "2026-12-24T16:39:57.528Z",
+      "error": "imd_nowcast: fetch failed; ndma_sachet: NDMA SACHET returned an invalid RSS document"
     }
   },
   "environmentalContext": {
     "riverIntelligence": [],
     "seasonalIntelligence": {
-      "generatedAt": "2026-12-24T09:18:43.924Z",
+      "generatedAt": "2026-12-24T16:40:38.560Z",
       "activeSeason": "winter",
       "priorityHazards": [
         "fog",
@@ -428,7 +426,7 @@
       "advice": "Monitor fog, low visibility, cold wave and air quality."
     },
     "geographicIntelligence": {
-      "generatedAt": "2026-12-24T09:18:43.924Z",
+      "generatedAt": "2026-12-24T16:40:38.560Z",
       "model": "administrative-ui-operational-backend",
       "operationalZones": {
         "river_corridors": [
@@ -509,7 +507,7 @@
       "note": "UI remains Region → Taluka → Locality. Operational geography is used only by intelligence engines."
     },
     "criticalInfrastructure": {
-      "generatedAt": "2026-12-24T09:18:43.924Z",
+      "generatedAt": "2026-12-24T16:40:38.560Z",
       "mode": "on-demand",
       "relevantDomains": [
         "highways"
@@ -554,7 +552,7 @@
         "start": "Kharadi",
         "destination": "Hinjawadi",
         "departure": "now",
-        "generatedAt": "2026-12-24T09:18:43.976Z",
+        "generatedAt": "2026-12-24T16:40:38.612Z",
         "bestRoute": {
           "id": "kharadi-hinjawadi-nh48",
           "label": "Kharadi to Hinjawadi via NH48",
@@ -692,7 +690,7 @@
         "start": "Pune",
         "destination": "Lonavala",
         "departure": "now",
-        "generatedAt": "2026-12-24T09:18:43.977Z",
+        "generatedAt": "2026-12-24T16:40:38.612Z",
         "bestRoute": {
           "id": "pune-lonavala-expressway",
           "label": "Pune to Lonavala via Mumbai-Pune Expressway",
@@ -722,18 +720,27 @@
           "mapsQuery": "Pune to Lonavala via Mumbai Pune Expressway",
           "routeType": "known-corridor",
           "journeySuitability": {
-            "score": 100,
-            "label": "Excellent",
-            "recommendation": "Travel conditions look suitable.",
-            "reasons": [],
-            "penalties": []
+            "score": 80,
+            "label": "Good to Go",
+            "recommendation": "Travel is generally suitable. Allow minor buffer time.",
+            "reasons": [
+              "Developing: 2 dead, 5 injured after 12-ft wall collapse on workers in Pune’s Chimbli - The Indian Express may cause delays or safety concerns."
+            ],
+            "penalties": [
+              {
+                "eventId": "structural-collapse-developing-2-dead-5-injured-after-12-ft-wall-collapse-on-workers-in-pu",
+                "category": "structural_collapse",
+                "penalty": 20,
+                "title": "Developing: 2 dead, 5 injured after 12-ft wall collapse on workers in Pune’s Chimbli - The Indian Express"
+              }
+            ]
           },
-          "estimatedTimeMin": 95,
-          "estimatedDelayMin": 0,
+          "estimatedTimeMin": 103,
+          "estimatedDelayMin": 8,
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pune%20to%20Lonavala%20via%20Mumbai%20Pune%20Expressway",
           "rank": 1,
           "recommended": true,
-          "explanation": "Best route: Pune to Lonavala via Mumbai-Pune Expressway. Journey suitability is Excellent (100/100). Estimated travel time is about 95 minutes. No major route-specific disruption detected."
+          "explanation": "Best route: Pune to Lonavala via Mumbai-Pune Expressway. Journey suitability is Good to Go (80/100). Estimated travel time is about 103 minutes including around 8 minutes delay. Main reason: Developing: 2 dead, 5 injured after 12-ft wall collapse on workers in Pune’s Chimbli - The Indian Express may cause delays or safety concerns."
         },
         "routes": [
           {
@@ -765,18 +772,27 @@
             "mapsQuery": "Pune to Lonavala via Mumbai Pune Expressway",
             "routeType": "known-corridor",
             "journeySuitability": {
-              "score": 100,
-              "label": "Excellent",
-              "recommendation": "Travel conditions look suitable.",
-              "reasons": [],
-              "penalties": []
+              "score": 80,
+              "label": "Good to Go",
+              "recommendation": "Travel is generally suitable. Allow minor buffer time.",
+              "reasons": [
+                "Developing: 2 dead, 5 injured after 12-ft wall collapse on workers in Pune’s Chimbli - The Indian Express may cause delays or safety concerns."
+              ],
+              "penalties": [
+                {
+                  "eventId": "structural-collapse-developing-2-dead-5-injured-after-12-ft-wall-collapse-on-workers-in-pu",
+                  "category": "structural_collapse",
+                  "penalty": 20,
+                  "title": "Developing: 2 dead, 5 injured after 12-ft wall collapse on workers in Pune’s Chimbli - The Indian Express"
+                }
+              ]
             },
-            "estimatedTimeMin": 95,
-            "estimatedDelayMin": 0,
+            "estimatedTimeMin": 103,
+            "estimatedDelayMin": 8,
             "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pune%20to%20Lonavala%20via%20Mumbai%20Pune%20Expressway",
             "rank": 1,
             "recommended": true,
-            "explanation": "Best route: Pune to Lonavala via Mumbai-Pune Expressway. Journey suitability is Excellent (100/100). Estimated travel time is about 95 minutes. No major route-specific disruption detected."
+            "explanation": "Best route: Pune to Lonavala via Mumbai-Pune Expressway. Journey suitability is Good to Go (80/100). Estimated travel time is about 103 minutes including around 8 minutes delay. Main reason: Developing: 2 dead, 5 injured after 12-ft wall collapse on workers in Pune’s Chimbli - The Indian Express may cause delays or safety concerns."
           }
         ]
       },
@@ -785,7 +801,7 @@
         "start": "Swargate",
         "destination": "Sinhagad Road",
         "departure": "now",
-        "generatedAt": "2026-12-24T09:18:43.977Z",
+        "generatedAt": "2026-12-24T16:40:38.612Z",
         "bestRoute": {
           "id": "swargate-sinhagad-road",
           "label": "Swargate to Sinhagad Road",
