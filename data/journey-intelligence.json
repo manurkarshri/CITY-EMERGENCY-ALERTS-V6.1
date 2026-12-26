@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-26T14:40:05.642Z",
+  "generatedAt": "2026-12-26T19:09:47.542Z",
   "status": "healthy",
   "journeys": [
     {
@@ -8,7 +8,7 @@
       "start": "Kharadi",
       "destination": "Hinjawadi",
       "departure": "now",
-      "generatedAt": "2026-12-26T14:40:05.642Z",
+      "generatedAt": "2026-12-26T19:09:47.542Z",
       "bestRoute": {
         "id": "kharadi-hinjawadi-nh48",
         "label": "Kharadi to Hinjawadi via NH48",
@@ -173,7 +173,7 @@
       "start": "Pune",
       "destination": "Lonavala",
       "departure": "now",
-      "generatedAt": "2026-12-26T14:40:05.642Z",
+      "generatedAt": "2026-12-26T19:09:47.542Z",
       "bestRoute": {
         "id": "pune-lonavala-expressway",
         "label": "Pune to Lonavala via Mumbai-Pune Expressway",
@@ -207,21 +207,21 @@
           "label": "Proceed with Caution",
           "recommendation": "Proceed with caution and allow extra travel time.",
           "reasons": [
-            "Developing: मुंबई-पुणे एक्सप्रेस वेवर भीषण अपघात, दोघांचा मृत्यू; बस, टेम्पो आणि कारची धडक may cause delays or safety concerns.",
-            "Developing: Mumbai-Pune Expressway Accident: Multi-Vehicle Collision; Woman Killed, Several Injured. What We Know may cause delays or safety concerns."
+            "Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express may cause delays or safety concerns.",
+            "Developing: Video | Woman Killed, 7 Injured In Multi-Vehicle Crash On Mumbai-Pune Expressway may cause delays or safety concerns."
           ],
           "penalties": [
             {
-              "eventId": "accident-developing-मुंबई-पुणे-एक्सप्रेस-वेवर-भीषण-अपघात-दोघांचा-मृत्यू-बस-टेम्पो-आणि-कारच",
+              "eventId": "accident-developing-after-fatal-delhi-bus-crash-pmpml-to-introduce-driver-monitoring-syste",
               "category": "accident",
               "penalty": 20,
-              "title": "Developing: मुंबई-पुणे एक्सप्रेस वेवर भीषण अपघात, दोघांचा मृत्यू; बस, टेम्पो आणि कारची धडक"
+              "title": "Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express"
             },
             {
-              "eventId": "accident-developing-mumbai-pune-expressway-accident-multi-vehicle-collision-woman-killed-s",
+              "eventId": "accident-developing-video-woman-killed-7-injured-in-multi-vehicle-crash-on-mumbai-pune-exp",
               "category": "accident",
               "penalty": 20,
-              "title": "Developing: Mumbai-Pune Expressway Accident: Multi-Vehicle Collision; Woman Killed, Several Injured. What We Know"
+              "title": "Developing: Video | Woman Killed, 7 Injured In Multi-Vehicle Crash On Mumbai-Pune Expressway"
             }
           ]
         },
@@ -230,7 +230,7 @@
         "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pune%20to%20Lonavala%20via%20Mumbai%20Pune%20Expressway",
         "rank": 1,
         "recommended": true,
-        "explanation": "Best route: Pune to Lonavala via Mumbai-Pune Expressway. Journey suitability is Proceed with Caution (60/100). Estimated travel time is about 110 minutes including around 15 minutes delay. Main reason: Developing: मुंबई-पुणे एक्सप्रेस वेवर भीषण अपघात, दोघांचा मृत्यू; बस, टेम्पो आणि कारची धडक may cause delays or safety concerns."
+        "explanation": "Best route: Pune to Lonavala via Mumbai-Pune Expressway. Journey suitability is Proceed with Caution (60/100). Estimated travel time is about 110 minutes including around 15 minutes delay. Main reason: Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express may cause delays or safety concerns."
       },
       "routes": [
         {
@@ -266,21 +266,21 @@
             "label": "Proceed with Caution",
             "recommendation": "Proceed with caution and allow extra travel time.",
             "reasons": [
-              "Developing: मुंबई-पुणे एक्सप्रेस वेवर भीषण अपघात, दोघांचा मृत्यू; बस, टेम्पो आणि कारची धडक may cause delays or safety concerns.",
-              "Developing: Mumbai-Pune Expressway Accident: Multi-Vehicle Collision; Woman Killed, Several Injured. What We Know may cause delays or safety concerns."
+              "Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express may cause delays or safety concerns.",
+              "Developing: Video | Woman Killed, 7 Injured In Multi-Vehicle Crash On Mumbai-Pune Expressway may cause delays or safety concerns."
             ],
             "penalties": [
               {
-                "eventId": "accident-developing-मुंबई-पुणे-एक्सप्रेस-वेवर-भीषण-अपघात-दोघांचा-मृत्यू-बस-टेम्पो-आणि-कारच",
+                "eventId": "accident-developing-after-fatal-delhi-bus-crash-pmpml-to-introduce-driver-monitoring-syste",
                 "category": "accident",
                 "penalty": 20,
-                "title": "Developing: मुंबई-पुणे एक्सप्रेस वेवर भीषण अपघात, दोघांचा मृत्यू; बस, टेम्पो आणि कारची धडक"
+                "title": "Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express"
               },
               {
-                "eventId": "accident-developing-mumbai-pune-expressway-accident-multi-vehicle-collision-woman-killed-s",
+                "eventId": "accident-developing-video-woman-killed-7-injured-in-multi-vehicle-crash-on-mumbai-pune-exp",
                 "category": "accident",
                 "penalty": 20,
-                "title": "Developing: Mumbai-Pune Expressway Accident: Multi-Vehicle Collision; Woman Killed, Several Injured. What We Know"
+                "title": "Developing: Video | Woman Killed, 7 Injured In Multi-Vehicle Crash On Mumbai-Pune Expressway"
               }
             ]
           },
@@ -289,7 +289,7 @@
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pune%20to%20Lonavala%20via%20Mumbai%20Pune%20Expressway",
           "rank": 1,
           "recommended": true,
-          "explanation": "Best route: Pune to Lonavala via Mumbai-Pune Expressway. Journey suitability is Proceed with Caution (60/100). Estimated travel time is about 110 minutes including around 15 minutes delay. Main reason: Developing: मुंबई-पुणे एक्सप्रेस वेवर भीषण अपघात, दोघांचा मृत्यू; बस, टेम्पो आणि कारची धडक may cause delays or safety concerns."
+          "explanation": "Best route: Pune to Lonavala via Mumbai-Pune Expressway. Journey suitability is Proceed with Caution (60/100). Estimated travel time is about 110 minutes including around 15 minutes delay. Main reason: Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express may cause delays or safety concerns."
         }
       ]
     },
@@ -298,7 +298,7 @@
       "start": "Swargate",
       "destination": "Sinhagad Road",
       "departure": "now",
-      "generatedAt": "2026-12-26T14:40:05.642Z",
+      "generatedAt": "2026-12-26T19:09:47.542Z",
       "bestRoute": {
         "id": "swargate-sinhagad-road",
         "label": "Swargate to Sinhagad Road",
@@ -327,18 +327,27 @@
         "mapsQuery": "Swargate to Sinhagad Road Dhayari",
         "routeType": "known-corridor",
         "journeySuitability": {
-          "score": 100,
-          "label": "Excellent",
-          "recommendation": "Travel conditions look suitable.",
-          "reasons": [],
-          "penalties": []
+          "score": 80,
+          "label": "Good to Go",
+          "recommendation": "Travel is generally suitable. Allow minor buffer time.",
+          "reasons": [
+            "Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express may cause delays or safety concerns."
+          ],
+          "penalties": [
+            {
+              "eventId": "accident-developing-after-fatal-delhi-bus-crash-pmpml-to-introduce-driver-monitoring-syste",
+              "category": "accident",
+              "penalty": 20,
+              "title": "Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express"
+            }
+          ]
         },
-        "estimatedTimeMin": 35,
-        "estimatedDelayMin": 0,
+        "estimatedTimeMin": 43,
+        "estimatedDelayMin": 8,
         "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Swargate%20to%20Sinhagad%20Road%20Dhayari",
         "rank": 1,
         "recommended": true,
-        "explanation": "Best route: Swargate to Sinhagad Road. Journey suitability is Excellent (100/100). Estimated travel time is about 35 minutes. No major route-specific disruption detected."
+        "explanation": "Best route: Swargate to Sinhagad Road. Journey suitability is Good to Go (80/100). Estimated travel time is about 43 minutes including around 8 minutes delay. Main reason: Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express may cause delays or safety concerns."
       },
       "routes": [
         {
@@ -369,18 +378,27 @@
           "mapsQuery": "Swargate to Sinhagad Road Dhayari",
           "routeType": "known-corridor",
           "journeySuitability": {
-            "score": 100,
-            "label": "Excellent",
-            "recommendation": "Travel conditions look suitable.",
-            "reasons": [],
-            "penalties": []
+            "score": 80,
+            "label": "Good to Go",
+            "recommendation": "Travel is generally suitable. Allow minor buffer time.",
+            "reasons": [
+              "Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express may cause delays or safety concerns."
+            ],
+            "penalties": [
+              {
+                "eventId": "accident-developing-after-fatal-delhi-bus-crash-pmpml-to-introduce-driver-monitoring-syste",
+                "category": "accident",
+                "penalty": 20,
+                "title": "Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express"
+              }
+            ]
           },
-          "estimatedTimeMin": 35,
-          "estimatedDelayMin": 0,
+          "estimatedTimeMin": 43,
+          "estimatedDelayMin": 8,
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Swargate%20to%20Sinhagad%20Road%20Dhayari",
           "rank": 1,
           "recommended": true,
-          "explanation": "Best route: Swargate to Sinhagad Road. Journey suitability is Excellent (100/100). Estimated travel time is about 35 minutes. No major route-specific disruption detected."
+          "explanation": "Best route: Swargate to Sinhagad Road. Journey suitability is Good to Go (80/100). Estimated travel time is about 43 minutes including around 8 minutes delay. Main reason: Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express may cause delays or safety concerns."
         }
       ]
     }
