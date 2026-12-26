@@ -1,45 +1,23 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-26T07:52:50.361Z",
+  "generatedAt": "2026-12-26T14:40:05.560Z",
   "routes": [],
   "risks": [
     {
-      "id": "structural-collapse-developing-wall-collapse-kills-two-women-workers-landowner-contractor-",
-      "category": "structural_collapse",
-      "severity": "warning",
-      "localities": [],
+      "id": "accident-developing-मुंबई-पुणे-एक्सप्रेस-वेवर-भीषण-अपघात-दोघांचा-मृत्यू-बस-टेम्पो-आणि-कारच",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [
+        "Mumbai-Pune Expressway"
+      ],
       "talukas": [],
-      "operationalZones": [],
-      "impact": "The area may remain hazardous while rescue, recovery or safety checks continue."
+      "operationalZones": [
+        "Mumbai-Pune Expressway"
+      ],
+      "impact": "Traffic delays are likely near the incident location."
     },
     {
-      "id": "fire-developing-fire-breaks-out-at-thakkar-book-near-goodluck-chowk-over-six-students-safe",
-      "category": "fire",
-      "severity": "warning",
-      "localities": [
-        "Erandwane"
-      ],
-      "talukas": [
-        "pune_city"
-      ],
-      "operationalZones": [],
-      "impact": "This event may affect local awareness or movement."
-    },
-    {
-      "id": "flood-developing-pmc-plans-285-crore-riverfront-development-project-to-protect-flood-prone",
-      "category": "flood",
-      "severity": "warning",
-      "localities": [
-        "Warje"
-      ],
-      "talukas": [
-        "pune_city"
-      ],
-      "operationalZones": [],
-      "impact": "This event may affect local awareness or movement."
-    },
-    {
-      "id": "accident-developing-video-woman-killed-7-injured-in-multi-vehicle-crash-on-mumbai-pune-exp",
+      "id": "accident-developing-mumbai-pune-expressway-accident-multi-vehicle-collision-woman-killed-s",
       "category": "accident",
       "severity": "watch",
       "localities": [
@@ -68,17 +46,17 @@
       "impact": "Pollution, contaminated water or hazardous waste may affect health and nearby public spaces."
     },
     {
-      "id": "structural-collapse-developing-two-women-workers-killed-five-injured-as-compound-wall-coll",
-      "category": "structural_collapse",
+      "id": "flood-developing-पीडितेला-दिलेल्या-वेदनेची-किंमत-कोण-मोजणार-नसरापूर-प्रकरणातील-पीडित-चिमुक",
+      "category": "flood",
       "severity": "warning",
       "localities": [
-        "Alandi"
+        "Nasrapur"
       ],
       "talukas": [
-        "khed"
+        "bhor"
       ],
       "operationalZones": [],
-      "impact": "The area may remain hazardous while rescue, recovery or safety checks continue."
+      "impact": "This event may affect local awareness or movement."
     }
   ]
 }
