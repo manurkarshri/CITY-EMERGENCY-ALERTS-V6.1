@@ -1,16 +1,55 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-26T01:45:24.493Z",
+  "generatedAt": "2026-12-26T07:52:50.361Z",
   "routes": [],
   "risks": [
     {
-      "id": "structural-collapse-developing-2-dead-5-injured-after-12-ft-wall-collapse-on-workers-in-pu",
+      "id": "structural-collapse-developing-wall-collapse-kills-two-women-workers-landowner-contractor-",
       "category": "structural_collapse",
       "severity": "warning",
       "localities": [],
       "talukas": [],
       "operationalZones": [],
       "impact": "The area may remain hazardous while rescue, recovery or safety checks continue."
+    },
+    {
+      "id": "fire-developing-fire-breaks-out-at-thakkar-book-near-goodluck-chowk-over-six-students-safe",
+      "category": "fire",
+      "severity": "warning",
+      "localities": [
+        "Erandwane"
+      ],
+      "talukas": [
+        "pune_city"
+      ],
+      "operationalZones": [],
+      "impact": "This event may affect local awareness or movement."
+    },
+    {
+      "id": "flood-developing-pmc-plans-285-crore-riverfront-development-project-to-protect-flood-prone",
+      "category": "flood",
+      "severity": "warning",
+      "localities": [
+        "Warje"
+      ],
+      "talukas": [
+        "pune_city"
+      ],
+      "operationalZones": [],
+      "impact": "This event may affect local awareness or movement."
+    },
+    {
+      "id": "accident-developing-video-woman-killed-7-injured-in-multi-vehicle-crash-on-mumbai-pune-exp",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [
+        "Mumbai-Pune Expressway"
+      ],
+      "talukas": [],
+      "operationalZones": [
+        "Mumbai-Pune Expressway"
+      ],
+      "impact": "Traffic delays are likely near the incident location."
     },
     {
       "id": "environmental-hazard-developing-excess-sewage-diversion-from-pashan-lake-to-baner-stp-to-b",
@@ -29,26 +68,17 @@
       "impact": "Pollution, contaminated water or hazardous waste may affect health and nearby public spaces."
     },
     {
-      "id": "road-closure-developing-pune-traffic-पुणेकरांनो-लक्ष-असू-द्या-शहरातील-मुख्य-रस्त्यावरील-वा",
-      "category": "road_closure",
+      "id": "structural-collapse-developing-two-women-workers-killed-five-injured-as-compound-wall-coll",
+      "category": "structural_collapse",
       "severity": "warning",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "Route may be blocked or diverted."
-    },
-    {
-      "id": "accident-developing-chakan-चाकणमध्ये-अनधिकृत-दहा-महाकाय-फलक-हटवले-नगर-परिषदेकडून-महामार्ग-",
-      "category": "accident",
-      "severity": "watch",
       "localities": [
-        "Chakan"
+        "Alandi"
       ],
       "talukas": [
         "khed"
       ],
       "operationalZones": [],
-      "impact": "Traffic delays are likely near the incident location."
+      "impact": "The area may remain hazardous while rescue, recovery or safety checks continue."
     }
   ]
 }
