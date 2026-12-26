@@ -1,11 +1,11 @@
 {
   "schemaVersion": "6.1.0",
-  "generatedAt": "2026-12-25T21:34:52.987Z",
+  "generatedAt": "2026-12-26T01:45:24.493Z",
   "status": "stale",
   "situation": {
-    "snapshot": "2 important alerts require attention.",
+    "snapshot": "3 important alerts require attention.",
     "weather": {
-      "generatedAt": "2026-12-25T21:34:53.031Z",
+      "generatedAt": "2026-12-26T01:45:24.539Z",
       "regions": {
         "pune_city": {
           "label": "Pune City",
@@ -13,17 +13,17 @@
           "longitude": 73.86876,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-25T21:34:07.578Z",
-          "observedAt": "2026-12-26T03:00:00+05:30",
-          "temp": 20.1,
+          "sourceCheckedAt": "2026-12-26T01:44:46.840Z",
+          "observedAt": "2026-12-26T07:00:00+05:30",
+          "temp": 19,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 6.8,
-          "gust": 6.8,
-          "humidity": 77,
-          "visibility": 7.6,
+          "wind": 5.4,
+          "gust": 5.4,
+          "humidity": 85,
+          "visibility": 8.8,
           "weatherCode": 3,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
@@ -40,15 +40,15 @@
           "longitude": 73.76471,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-25T21:34:07.578Z",
-          "observedAt": "2026-12-26T03:00:00+05:30",
-          "temp": 18.2,
+          "sourceCheckedAt": "2026-12-26T01:44:46.840Z",
+          "observedAt": "2026-12-26T07:00:00+05:30",
+          "temp": 17.9,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 5,
-          "gust": 5,
+          "wind": 6.1,
+          "gust": 6.1,
           "humidity": 88,
           "visibility": 7.5,
           "weatherCode": 3,
@@ -67,17 +67,17 @@
           "longitude": 73.86876,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-25T21:34:07.578Z",
-          "observedAt": "2026-12-26T03:00:00+05:30",
-          "temp": 20.1,
+          "sourceCheckedAt": "2026-12-26T01:44:46.840Z",
+          "observedAt": "2026-12-26T07:00:00+05:30",
+          "temp": 19,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 6.8,
-          "gust": 6.8,
-          "humidity": 77,
-          "visibility": 7.6,
+          "wind": 5.4,
+          "gust": 5.4,
+          "humidity": 85,
+          "visibility": 8.8,
           "weatherCode": 3,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
@@ -94,17 +94,17 @@
           "longitude": 73.51617,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-25T21:34:07.578Z",
-          "observedAt": "2026-12-26T03:00:00+05:30",
-          "temp": 18.8,
+          "sourceCheckedAt": "2026-12-26T01:44:46.840Z",
+          "observedAt": "2026-12-26T07:00:00+05:30",
+          "temp": 18.6,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
-          "precipitationProbability": 2,
-          "wind": 3.2,
-          "gust": 3.2,
+          "precipitationProbability": 0,
+          "wind": 4.3,
+          "gust": 4.3,
           "humidity": 92,
-          "visibility": 6.7,
+          "visibility": 8.3,
           "weatherCode": 3,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
@@ -121,16 +121,16 @@
           "longitude": 73.451324,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-25T21:34:07.578Z",
-          "observedAt": "2026-12-26T03:00:00+05:30",
-          "temp": 18.1,
+          "sourceCheckedAt": "2026-12-26T01:44:46.840Z",
+          "observedAt": "2026-12-26T07:00:00+05:30",
+          "temp": 17.9,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 7.2,
-          "gust": 7.2,
-          "humidity": 87,
+          "wind": 6.8,
+          "gust": 6.8,
+          "humidity": 90,
           "visibility": 9,
           "weatherCode": 3,
           "rainRisk": "Minimal",
@@ -146,7 +146,7 @@
     },
     "changes": [],
     "environmentalImpact": {
-      "generatedAt": "2026-12-25T21:34:53.032Z",
+      "generatedAt": "2026-12-26T01:45:24.540Z",
       "riskLevel": "Normal",
       "impacts": [
         "2 active transport-related event(s) may affect travel."
@@ -155,7 +155,64 @@
       "seasonalContext": "winter"
     }
   },
-  "alerts": [],
+  "alerts": [
+    {
+      "id": "environmental-hazard-developing-excess-sewage-diversion-from-pashan-lake-to-baner-stp-to-b",
+      "eventKind": "alert",
+      "sourceId": "times_of_india",
+      "title": "Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT",
+      "summary": "A current trusted-media report relevant to Pune District. Times of India attributes this alert to Pune Municipal Corporation. The original official feed was not available to the app at collection time.",
+      "category": "environmental_hazard",
+      "severity": "warning",
+      "source": "Times of India",
+      "sourceTrust": "B",
+      "sources": [
+        {
+          "name": "Times of India",
+          "trust": "B",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQei1heThsaVNnaXVrU2lFdE9iUjZVNkxSeHhvV2I1N1h6ZmVVb1pmU2dsaTZ6VGx6d2lQWEtqMXB0ZlhzYlVVb1ktempvcDU1UXNvQnMzSnFTUEJvU29hNEIybWx3b3lxbTlpcU5fX2pNS1B0MkdydDN0ZTgwenJZV3JyMDh4WXhjejgwZG9RRzh6Z1ZfdDUxd2RQUGR1LTZfc0FVLUxlNlI5bVBNbklZSUEzbktvSkVGWDZ2bll3Q1VzLUZRdnpSTHRSRGw0VnpsTnFNSlNDa3ZpaTUwSEk2OHBaX0lISVcxRlRrMnNYSlhVYXFEUG82eNIB_gFBVV95cUxQNmxaYU9iRU0tckc5X0lGSXY4dlRWUS1iRFRuZDFNSHg5Y2JRZnZsM1htd0thRXFDa1dzT0lpU3k3S1EzZ1lnWnJLUEZlc2FUWGlpWjFxM09nNlRxZF9DdWR1bXdfZWhONFpXb2FLOGJLamNWUjgxb1Bld0tWeEMweTVsOTBqTzZFdWdCOEdDRmJMYklURUhmSndVM3VhcmVsZ0VHWHFSNFNsYjNrbWhncG1qQ2kzcXlvUWlxcm96cGNuNUczTXNoQ0FLZk1OSGJsa1NmZ29ZeWdzdzhxZlJmdmh3Tmpod0t5djF5Nlo3WW5sQjV6U2QtS3NRdEdVdw?oc=5",
+          "origin": ""
+        }
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQei1heThsaVNnaXVrU2lFdE9iUjZVNkxSeHhvV2I1N1h6ZmVVb1pmU2dsaTZ6VGx6d2lQWEtqMXB0ZlhzYlVVb1ktempvcDU1UXNvQnMzSnFTUEJvU29hNEIybWx3b3lxbTlpcU5fX2pNS1B0MkdydDN0ZTgwenJZV3JyMDh4WXhjejgwZG9RRzh6Z1ZfdDUxd2RQUGR1LTZfc0FVLUxlNlI5bVBNbklZSUEzbktvSkVGWDZ2bll3Q1VzLUZRdnpSTHRSRGw0VnpsTnFNSlNDa3ZpaTUwSEk2OHBaX0lISVcxRlRrMnNYSlhVYXFEUG82eNIB_gFBVV95cUxQNmxaYU9iRU0tckc5X0lGSXY4dlRWUS1iRFRuZDFNSHg5Y2JRZnZsM1htd0thRXFDa1dzT0lpU3k3S1EzZ1lnWnJLUEZlc2FUWGlpWjFxM09nNlRxZF9DdWR1bXdfZWhONFpXb2FLOGJLamNWUjgxb1Bld0tWeEMweTVsOTBqTzZFdWdCOEdDRmJMYklURUhmSndVM3VhcmVsZ0VHWHFSNFNsYjNrbWhncG1qQ2kzcXlvUWlxcm96cGNuNUczTXNoQ0FLZk1OSGJsa1NmZ29ZeWdzdzhxZlJmdmh3Tmpod0t5djF5Nlo3WW5sQjV6U2QtS3NRdEdVdw?oc=5",
+      "talukas": [
+        "pune_city"
+      ],
+      "localities": [
+        "Baner",
+        "Pashan"
+      ],
+      "operationalZones": [
+        "Baner"
+      ],
+      "publishedAt": "2026-12-25T22:28:00.000Z",
+      "lastUpdated": "2026-12-25T22:28:00.000Z",
+      "sourceCheckedAt": "2026-12-26T01:44:47.035Z",
+      "lastVerifiedAt": "2026-12-26T01:44:47.035Z",
+      "intelligenceGeneratedAt": "2026-12-26T01:45:24.493Z",
+      "expiresAt": "2026-12-28T22:28:00.000Z",
+      "lifecycle": "developing",
+      "confidence": "Medium",
+      "confidenceScore": 70,
+      "impact": "Pollution, contaminated water or hazardous waste may affect health and nearby public spaces.",
+      "recommendedAction": "Avoid exposure and follow civic, pollution-control or health-authority guidance.",
+      "affectedArea": "Baner, Pashan",
+      "upstreamId": "google-news-b405a4b0",
+      "collectionProvider": "Google News RSS",
+      "discoveryOnly": true,
+      "reportedAuthority": "Pune Municipal Corporation",
+      "alertBasis": "trusted_media_attributed_official",
+      "discoveredAt": "2026-12-26T01:44:47.035Z",
+      "capMessageType": "",
+      "capReferences": "",
+      "coordinates": [],
+      "roadNumbers": [],
+      "geographicScope": "local",
+      "relatedEventIds": [],
+      "independentSourceCount": 1,
+      "corroboratedByIndependentSources": false
+    }
+  ],
   "incidents": [
     {
       "id": "structural-collapse-developing-2-dead-5-injured-after-12-ft-wall-collapse-on-workers-in-pu",
@@ -187,9 +244,9 @@
       "operationalZones": [],
       "publishedAt": "2026-12-24T15:15:59.000Z",
       "lastUpdated": "2026-12-24T15:15:59.000Z",
-      "sourceCheckedAt": "2026-12-25T21:34:07.865Z",
-      "lastVerifiedAt": "2026-12-25T21:34:07.865Z",
-      "intelligenceGeneratedAt": "2026-12-25T21:34:52.987Z",
+      "sourceCheckedAt": "2026-12-26T01:44:47.035Z",
+      "lastVerifiedAt": "2026-12-26T01:44:47.035Z",
+      "intelligenceGeneratedAt": "2026-12-26T01:45:24.493Z",
       "expiresAt": "2026-12-26T03:15:59.000Z",
       "lifecycle": "developing",
       "confidence": "Medium",
@@ -202,7 +259,7 @@
       "discoveryOnly": true,
       "reportedAuthority": "",
       "alertBasis": "",
-      "discoveredAt": "2026-12-25T21:34:07.865Z",
+      "discoveredAt": "2026-12-26T01:44:47.035Z",
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
@@ -238,9 +295,9 @@
       "operationalZones": [],
       "publishedAt": "2026-12-24T03:23:31.000Z",
       "lastUpdated": "2026-12-24T03:23:31.000Z",
-      "sourceCheckedAt": "2026-12-25T21:34:07.865Z",
-      "lastVerifiedAt": "2026-12-25T21:34:07.865Z",
-      "intelligenceGeneratedAt": "2026-12-25T21:34:52.987Z",
+      "sourceCheckedAt": "2026-12-26T01:44:47.035Z",
+      "lastVerifiedAt": "2026-12-26T01:44:47.035Z",
+      "intelligenceGeneratedAt": "2026-12-26T01:45:24.493Z",
       "expiresAt": "2026-12-26T03:23:31.000Z",
       "lifecycle": "developing",
       "confidence": "Low",
@@ -253,7 +310,7 @@
       "discoveryOnly": true,
       "reportedAuthority": "",
       "alertBasis": "",
-      "discoveredAt": "2026-12-25T21:34:07.865Z",
+      "discoveredAt": "2026-12-26T01:44:47.035Z",
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
@@ -291,9 +348,9 @@
       "operationalZones": [],
       "publishedAt": "2026-12-23T17:16:55.000Z",
       "lastUpdated": "2026-12-23T17:16:55.000Z",
-      "sourceCheckedAt": "2026-12-25T21:34:07.865Z",
-      "lastVerifiedAt": "2026-12-25T21:34:07.865Z",
-      "intelligenceGeneratedAt": "2026-12-25T21:34:52.987Z",
+      "sourceCheckedAt": "2026-12-26T01:44:47.035Z",
+      "lastVerifiedAt": "2026-12-26T01:44:47.035Z",
+      "intelligenceGeneratedAt": "2026-12-26T01:45:24.493Z",
       "expiresAt": "2026-12-26T17:16:55.000Z",
       "lifecycle": "developing",
       "confidence": "Medium",
@@ -306,7 +363,7 @@
       "discoveryOnly": true,
       "reportedAuthority": "",
       "alertBasis": "",
-      "discoveredAt": "2026-12-25T21:34:07.865Z",
+      "discoveredAt": "2026-12-26T01:44:47.035Z",
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
@@ -327,6 +384,22 @@
         "talukas": [],
         "operationalZones": [],
         "impact": "The area may remain hazardous while rescue, recovery or safety checks continue."
+      },
+      {
+        "id": "environmental-hazard-developing-excess-sewage-diversion-from-pashan-lake-to-baner-stp-to-b",
+        "category": "environmental_hazard",
+        "severity": "warning",
+        "localities": [
+          "Baner",
+          "Pashan"
+        ],
+        "talukas": [
+          "pune_city"
+        ],
+        "operationalZones": [
+          "Baner"
+        ],
+        "impact": "Pollution, contaminated water or hazardous waste may affect health and nearby public spaces."
       },
       {
         "id": "road-closure-developing-pune-traffic-पुणेकरांनो-लक्ष-असू-द्या-शहरातील-मुख्य-रस्त्यावरील-वा",
@@ -359,15 +432,15 @@
       "name": "Alert and incident sources",
       "type": "events",
       "status": "stale",
-      "sourceCheckedAt": "2026-12-25T21:34:07.865Z",
-      "lastSuccessfulAt": "2026-12-25T21:34:07.865Z",
+      "sourceCheckedAt": "2026-12-26T01:44:47.035Z",
+      "lastSuccessfulAt": "2026-12-26T01:44:47.035Z",
       "error": "imd_nowcast: fetch failed; ndma_sachet: NDMA SACHET returned an invalid RSS document"
     }
   },
   "environmentalContext": {
     "riverIntelligence": [],
     "seasonalIntelligence": {
-      "generatedAt": "2026-12-25T21:34:53.032Z",
+      "generatedAt": "2026-12-26T01:45:24.540Z",
       "activeSeason": "winter",
       "priorityHazards": [
         "fog",
@@ -378,7 +451,7 @@
       "advice": "Monitor fog, low visibility, cold wave and air quality."
     },
     "geographicIntelligence": {
-      "generatedAt": "2026-12-25T21:34:53.032Z",
+      "generatedAt": "2026-12-26T01:45:24.540Z",
       "model": "administrative-ui-operational-backend",
       "operationalZones": {
         "river_corridors": [
@@ -459,7 +532,7 @@
       "note": "UI remains Region → Taluka → Locality. Operational geography is used only by intelligence engines."
     },
     "criticalInfrastructure": {
-      "generatedAt": "2026-12-25T21:34:53.032Z",
+      "generatedAt": "2026-12-26T01:45:24.540Z",
       "mode": "on-demand",
       "relevantDomains": [
         "highways"
@@ -504,7 +577,7 @@
         "start": "Kharadi",
         "destination": "Hinjawadi",
         "departure": "now",
-        "generatedAt": "2026-12-25T21:34:53.078Z",
+        "generatedAt": "2026-12-26T01:45:24.584Z",
         "bestRoute": {
           "id": "kharadi-hinjawadi-nh48",
           "label": "Kharadi to Hinjawadi via NH48",
@@ -536,18 +609,27 @@
           "mapsQuery": "Kharadi to Hinjawadi via Baner Wakad",
           "routeType": "known-corridor",
           "journeySuitability": {
-            "score": 100,
-            "label": "Excellent",
-            "recommendation": "Travel conditions look suitable.",
-            "reasons": [],
-            "penalties": []
+            "score": 80,
+            "label": "Good to Go",
+            "recommendation": "Travel is generally suitable. Allow minor buffer time.",
+            "reasons": [
+              "Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT may cause delays or safety concerns."
+            ],
+            "penalties": [
+              {
+                "eventId": "environmental-hazard-developing-excess-sewage-diversion-from-pashan-lake-to-baner-stp-to-b",
+                "category": "environmental_hazard",
+                "penalty": 20,
+                "title": "Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT"
+              }
+            ]
           },
-          "estimatedTimeMin": 65,
-          "estimatedDelayMin": 0,
+          "estimatedTimeMin": 73,
+          "estimatedDelayMin": 8,
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Baner%20Wakad",
           "rank": 1,
           "recommended": true,
-          "explanation": "Best route: Kharadi to Hinjawadi via NH48. Journey suitability is Excellent (100/100). Estimated travel time is about 65 minutes. No major route-specific disruption detected."
+          "explanation": "Best route: Kharadi to Hinjawadi via NH48. Journey suitability is Good to Go (80/100). Estimated travel time is about 73 minutes including around 8 minutes delay. Main reason: Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT may cause delays or safety concerns."
         },
         "routes": [
           {
@@ -581,18 +663,27 @@
             "mapsQuery": "Kharadi to Hinjawadi via Baner Wakad",
             "routeType": "known-corridor",
             "journeySuitability": {
-              "score": 100,
-              "label": "Excellent",
-              "recommendation": "Travel conditions look suitable.",
-              "reasons": [],
-              "penalties": []
+              "score": 80,
+              "label": "Good to Go",
+              "recommendation": "Travel is generally suitable. Allow minor buffer time.",
+              "reasons": [
+                "Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT may cause delays or safety concerns."
+              ],
+              "penalties": [
+                {
+                  "eventId": "environmental-hazard-developing-excess-sewage-diversion-from-pashan-lake-to-baner-stp-to-b",
+                  "category": "environmental_hazard",
+                  "penalty": 20,
+                  "title": "Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT"
+                }
+              ]
             },
-            "estimatedTimeMin": 65,
-            "estimatedDelayMin": 0,
+            "estimatedTimeMin": 73,
+            "estimatedDelayMin": 8,
             "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Baner%20Wakad",
             "rank": 1,
             "recommended": true,
-            "explanation": "Best route: Kharadi to Hinjawadi via NH48. Journey suitability is Excellent (100/100). Estimated travel time is about 65 minutes. No major route-specific disruption detected."
+            "explanation": "Best route: Kharadi to Hinjawadi via NH48. Journey suitability is Good to Go (80/100). Estimated travel time is about 73 minutes including around 8 minutes delay. Main reason: Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT may cause delays or safety concerns."
           },
           {
             "id": "kharadi-hinjawadi-pashan",
@@ -622,18 +713,27 @@
             "mapsQuery": "Kharadi to Hinjawadi via Pashan Mahalunge",
             "routeType": "known-corridor",
             "journeySuitability": {
-              "score": 100,
-              "label": "Excellent",
-              "recommendation": "Travel conditions look suitable.",
-              "reasons": [],
-              "penalties": []
+              "score": 80,
+              "label": "Good to Go",
+              "recommendation": "Travel is generally suitable. Allow minor buffer time.",
+              "reasons": [
+                "Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT may cause delays or safety concerns."
+              ],
+              "penalties": [
+                {
+                  "eventId": "environmental-hazard-developing-excess-sewage-diversion-from-pashan-lake-to-baner-stp-to-b",
+                  "category": "environmental_hazard",
+                  "penalty": 20,
+                  "title": "Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT"
+                }
+              ]
             },
-            "estimatedTimeMin": 72,
-            "estimatedDelayMin": 0,
+            "estimatedTimeMin": 80,
+            "estimatedDelayMin": 8,
             "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Pashan%20Mahalunge",
             "rank": 2,
             "recommended": false,
-            "explanation": "Kharadi to Hinjawadi via Pashan: Journey suitability is Excellent (100/100). Estimated travel time is about 72 minutes. No major route-specific disruption detected."
+            "explanation": "Kharadi to Hinjawadi via Pashan: Journey suitability is Good to Go (80/100). Estimated travel time is about 80 minutes including around 8 minutes delay. Main reason: Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT may cause delays or safety concerns."
           }
         ]
       },
@@ -642,7 +742,7 @@
         "start": "Pune",
         "destination": "Lonavala",
         "departure": "now",
-        "generatedAt": "2026-12-25T21:34:53.078Z",
+        "generatedAt": "2026-12-26T01:45:24.584Z",
         "bestRoute": {
           "id": "pune-lonavala-expressway",
           "label": "Pune to Lonavala via Mumbai-Pune Expressway",
@@ -735,7 +835,7 @@
         "start": "Swargate",
         "destination": "Sinhagad Road",
         "departure": "now",
-        "generatedAt": "2026-12-25T21:34:53.078Z",
+        "generatedAt": "2026-12-26T01:45:24.584Z",
         "bestRoute": {
           "id": "swargate-sinhagad-road",
           "label": "Swargate to Sinhagad Road",
