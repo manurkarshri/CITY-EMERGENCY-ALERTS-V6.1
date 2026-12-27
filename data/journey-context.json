@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-26T22:53:45.223Z",
+  "generatedAt": "2026-12-27T02:30:09.657Z",
   "routes": [],
   "risks": [
     {
@@ -26,6 +26,54 @@
       "impact": "Traffic delays are likely near the incident location."
     },
     {
+      "id": "public-safety-developing-pune-pub-firing-man-shot-outside-ballr-in-kalyani-nagar-days-afte",
+      "category": "public_safety",
+      "severity": "warning",
+      "localities": [
+        "Kalyani Nagar"
+      ],
+      "talukas": [
+        "pune_city"
+      ],
+      "operationalZones": [],
+      "impact": "The incident may create an immediate safety risk in the affected area."
+    },
+    {
+      "id": "animal-hazard-developing-pune-seven-year-old-girl-killed-in-leopard-attack-while-playing-o",
+      "category": "animal_hazard",
+      "severity": "warning",
+      "localities": [
+        "Junnar"
+      ],
+      "talukas": [
+        "junnar"
+      ],
+      "operationalZones": [],
+      "impact": "A reported animal hazard may create a safety or rabies risk nearby."
+    },
+    {
+      "id": "accident-developing-20-year-old-engineering-student-killed-as-fuel-tanker-hits-scooter-in-",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [
+        "Pimpri"
+      ],
+      "talukas": [
+        "pcmc"
+      ],
+      "operationalZones": [],
+      "impact": "Traffic delays are likely near the incident location."
+    },
+    {
+      "id": "flood-developing-pmc-plans-285-crore-riverfront-development-project-to-protect-flood-prone",
+      "category": "flood",
+      "severity": "warning",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "This event may affect local awareness or movement."
+    },
+    {
       "id": "environmental-hazard-developing-excess-sewage-diversion-from-pashan-lake-to-baner-stp-to-b",
       "category": "environmental_hazard",
       "severity": "warning",
@@ -42,13 +90,35 @@
       "impact": "Pollution, contaminated water or hazardous waste may affect health and nearby public spaces."
     },
     {
-      "id": "public-safety-developing-पुणे-पब-पार्किंगबाहेर-गोळीबारामागे-बिश्नोई-टोळीचा-हात-पोलिस-आयुक्",
+      "id": "public-safety-developing-pune-firing-पुण्यातील-ballr-पबच्या-पार्किंगमध्ये-गोळीबार-एक-जण-जख",
       "category": "public_safety",
       "severity": "warning",
       "localities": [],
       "talukas": [],
       "operationalZones": [],
       "impact": "The incident may create an immediate safety risk in the affected area."
+    },
+    {
+      "id": "public-safety-developing-बॉलर-पबच्या-पार्किंगमध्ये-गोळीबार-करणाऱ्या-आरोपीला-४-तासांत-बेड्य",
+      "category": "public_safety",
+      "severity": "warning",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "The incident may create an immediate safety risk in the affected area."
+    },
+    {
+      "id": "flood-developing-पीडितेला-दिलेल्या-वेदनेची-किंमत-कोण-मोजणार-नसरापूर-प्रकरणातील-पीडित-चिमुक",
+      "category": "flood",
+      "severity": "warning",
+      "localities": [
+        "Nasrapur"
+      ],
+      "talukas": [
+        "bhor"
+      ],
+      "operationalZones": [],
+      "impact": "This event may affect local awareness or movement."
     }
   ]
 }

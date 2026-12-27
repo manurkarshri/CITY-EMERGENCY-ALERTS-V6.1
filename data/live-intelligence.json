@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.1.0",
-  "generatedAt": "2026-12-26T22:53:45.380Z",
+  "generatedAt": "2026-12-27T02:30:09.797Z",
   "status": "partial",
   "releaseMode": "production-user-testing",
   "policy": {
@@ -16,8 +16,8 @@
         "name": "Open-Meteo",
         "type": "weather",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-26T22:53:03.604Z",
-        "lastSuccessfulAt": "2026-12-26T22:53:03.604Z",
+        "sourceCheckedAt": "2026-12-27T02:29:31.048Z",
+        "lastSuccessfulAt": "2026-12-27T02:29:31.048Z",
         "error": null
       },
       {
@@ -25,8 +25,8 @@
         "name": "Maharashtra WRD River & Dam RTDAS",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-26T22:53:15.603Z",
-        "lastSuccessfulAt": "2026-12-26T22:53:15.603Z",
+        "sourceCheckedAt": "2026-12-27T02:29:42.533Z",
+        "lastSuccessfulAt": "2026-12-27T02:29:42.533Z",
         "error": "RTDAS responded, but all configured readings are older than the freshness limit."
       },
       {
@@ -34,8 +34,8 @@
         "name": "Maharashtra WRD Pravah Daily Storage",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-26T22:53:15.603Z",
-        "lastSuccessfulAt": "2026-12-26T19:09:20.783Z",
+        "sourceCheckedAt": "2026-12-27T02:29:42.533Z",
+        "lastSuccessfulAt": "2026-12-26T22:53:15.603Z",
         "error": "Pravah daily report request timed out."
       },
       {
@@ -43,15 +43,15 @@
         "name": "Alert and incident sources",
         "type": "events",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-26T22:53:03.864Z",
-        "lastSuccessfulAt": "2026-12-26T22:53:03.864Z",
+        "sourceCheckedAt": "2026-12-27T02:29:31.228Z",
+        "lastSuccessfulAt": "2026-12-27T02:29:31.228Z",
         "error": "imd_nowcast: fetch failed; ndma_sachet: NDMA SACHET returned an invalid RSS document"
       },
       {
         "id": "imd_nowcast",
         "name": "IMD Pune Nowcast",
         "status": "unavailable",
-        "sourceCheckedAt": "2026-12-26T22:53:03.864Z",
+        "sourceCheckedAt": "2026-12-27T02:29:31.228Z",
         "lastSuccessfulAt": "2026-12-20T20:43:15.024Z",
         "error": "fetch failed",
         "type": "alerts"
@@ -60,7 +60,7 @@
         "id": "ndma_sachet",
         "name": "NDMA SACHET Maharashtra CAP",
         "status": "unavailable",
-        "sourceCheckedAt": "2026-12-26T22:53:03.864Z",
+        "sourceCheckedAt": "2026-12-27T02:29:31.228Z",
         "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
         "error": "NDMA SACHET returned an invalid RSS document",
         "type": "alerts"
@@ -69,8 +69,8 @@
         "id": "indian_express_pune",
         "name": "Indian Express Pune",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-26T22:53:03.864Z",
-        "lastSuccessfulAt": "2026-12-26T22:53:03.864Z",
+        "sourceCheckedAt": "2026-12-27T02:29:31.228Z",
+        "lastSuccessfulAt": "2026-12-27T02:29:31.228Z",
         "error": null,
         "etag": null,
         "itemsCollected": 1,
@@ -80,19 +80,19 @@
         "id": "hindustan_times_pune",
         "name": "Hindustan Times Pune",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-26T22:53:03.864Z",
-        "lastSuccessfulAt": "2026-12-26T22:53:03.864Z",
+        "sourceCheckedAt": "2026-12-27T02:29:31.228Z",
+        "lastSuccessfulAt": "2026-12-27T02:29:31.228Z",
         "error": null,
         "etag": null,
-        "itemsCollected": 3,
+        "itemsCollected": 0,
         "type": "incidents"
       },
       {
         "id": "pune_metro",
         "name": "Pune Metro Official Updates",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-26T22:53:03.864Z",
-        "lastSuccessfulAt": "2026-12-26T22:53:03.864Z",
+        "sourceCheckedAt": "2026-12-27T02:29:31.228Z",
+        "lastSuccessfulAt": "2026-12-27T02:29:31.228Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -102,8 +102,8 @@
         "id": "free_news_api",
         "name": "FreeNewsAPI trusted-media discovery",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-26T22:53:03.864Z",
-        "lastSuccessfulAt": "2026-12-26T22:53:03.864Z",
+        "sourceCheckedAt": "2026-12-27T02:29:31.228Z",
+        "lastSuccessfulAt": "2026-12-27T02:29:31.228Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -113,8 +113,8 @@
         "id": "newsdata_io",
         "name": "NewsData.io trusted-media backup",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-26T22:53:03.864Z",
-        "lastSuccessfulAt": "2026-12-26T22:53:03.864Z",
+        "sourceCheckedAt": "2026-12-27T02:29:31.228Z",
+        "lastSuccessfulAt": "2026-12-27T02:29:31.228Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -124,12 +124,12 @@
         "id": "google_news_discovery",
         "name": "Google News trusted-media discovery",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-26T22:53:03.864Z",
-        "lastSuccessfulAt": "2026-12-26T22:53:03.864Z",
+        "sourceCheckedAt": "2026-12-27T02:29:31.228Z",
+        "lastSuccessfulAt": "2026-12-27T02:29:31.228Z",
         "error": null,
-        "itemsCollected": 13,
-        "itemsQualified": 13,
-        "itemsMaterialized": 10,
+        "itemsCollected": 18,
+        "itemsQualified": 18,
+        "itemsMaterialized": 17,
         "type": "incidents"
       },
       {
@@ -137,8 +137,8 @@
         "name": "Official River & Dam Intelligence",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-26T22:53:15.603Z",
-        "lastSuccessfulAt": "2026-12-26T22:53:15.603Z",
+        "sourceCheckedAt": "2026-12-27T02:29:42.533Z",
+        "lastSuccessfulAt": "2026-12-27T02:29:42.533Z",
         "error": "Pravah: Pravah daily report request timed out."
       }
     ],
@@ -500,12 +500,30 @@
   "liveReadiness": {
     "officialSourcesConfigured": 7,
     "trustedMediaSourcesConfigured": 28,
-    "alertsAvailable": 1,
-    "incidentsAvailable": 3,
+    "alertsAvailable": 3,
+    "incidentsAvailable": 7,
     "weatherRegionsAvailable": 5,
     "journeyAssessmentsAvailable": 3
   },
   "developingSituations": [
+    {
+      "id": "animal-hazard-developing-pune-seven-year-old-girl-killed-in-leopard-attack-while-playing-o",
+      "title": "Developing: Pune: Seven-year-old girl killed in leopard attack while playing outside house in Junnar",
+      "status": "developing",
+      "confirmation": "Awaiting official confirmation",
+      "source": "Mid-day",
+      "trust": "B",
+      "updatedAt": "2026-12-27T02:04:00.000Z"
+    },
+    {
+      "id": "flood-developing-pmc-plans-285-crore-riverfront-development-project-to-protect-flood-prone",
+      "title": "Developing: PMC plans ₹285 crore riverfront development project to protect flood-prone areas | Hindustan Times",
+      "status": "developing",
+      "confirmation": "Awaiting official confirmation",
+      "source": "Hindustan Times Pune",
+      "trust": "B",
+      "updatedAt": "2026-12-26T02:07:30.000Z"
+    },
     {
       "id": "environmental-hazard-developing-excess-sewage-diversion-from-pashan-lake-to-baner-stp-to-b",
       "title": "Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT",
@@ -534,13 +552,49 @@
       "updatedAt": "2026-12-26T05:44:54.000Z"
     },
     {
-      "id": "public-safety-developing-पुणे-पब-पार्किंगबाहेर-गोळीबारामागे-बिश्नोई-टोळीचा-हात-पोलिस-आयुक्",
-      "title": "Developing: पुणे पब पार्किंगबाहेर गोळीबारामागे बिश्नोई टोळीचा हात? पोलिस आयुक्त अमितेश कुमार म्हणाले...",
+      "id": "public-safety-developing-pune-pub-firing-man-shot-outside-ballr-in-kalyani-nagar-days-afte",
+      "title": "Developing: Pune pub firing: Man shot outside Ballr in Kalyani Nagar days after reported extortion threat",
+      "status": "developing",
+      "confirmation": "Awaiting official confirmation",
+      "source": "Moneycontrol",
+      "trust": "B",
+      "updatedAt": "2026-12-27T01:49:22.000Z"
+    },
+    {
+      "id": "accident-developing-20-year-old-engineering-student-killed-as-fuel-tanker-hits-scooter-in-",
+      "title": "Developing: 20-year-old engineering student killed as fuel tanker hits scooter in Pimpri | Hindustan Times",
+      "status": "developing",
+      "confirmation": "Awaiting official confirmation",
+      "source": "Hindustan Times Pune",
+      "trust": "B",
+      "updatedAt": "2026-12-27T02:11:20.000Z"
+    },
+    {
+      "id": "public-safety-developing-pune-firing-पुण्यातील-ballr-पबच्या-पार्किंगमध्ये-गोळीबार-एक-जण-जख",
+      "title": "Developing: Pune Firing: पुण्यातील Ballr पबच्या पार्किंगमध्ये गोळीबार; एक जण जखमी; तरूणाच्या पायाला लागली गोळी",
       "status": "developing",
       "confirmation": "Awaiting official confirmation",
       "source": "Lokmat Pune",
       "trust": "B",
-      "updatedAt": "2026-12-26T19:13:00.000Z"
+      "updatedAt": "2026-12-26T17:34:00.000Z"
+    },
+    {
+      "id": "public-safety-developing-बॉलर-पबच्या-पार्किंगमध्ये-गोळीबार-करणाऱ्या-आरोपीला-४-तासांत-बेड्य",
+      "title": "Developing: बॉलर पबच्या पार्किंगमध्ये गोळीबार करणाऱ्या आरोपीला ४ तासांत बेड्या; पोलीस आणि हल्लेखोरात चकमक - Marathi News | Pune ballr pub-firing-accused-arrested-within-4-hours-after-police-encounter | Latest Pune News at Lok",
+      "status": "developing",
+      "confirmation": "Awaiting official confirmation",
+      "source": "Lokmat Pune",
+      "trust": "B",
+      "updatedAt": "2026-12-26T23:45:10.000Z"
+    },
+    {
+      "id": "flood-developing-पीडितेला-दिलेल्या-वेदनेची-किंमत-कोण-मोजणार-नसरापूर-प्रकरणातील-पीडित-चिमुक",
+      "title": "Developing: पीडितेला दिलेल्या वेदनेची किंमत कोण मोजणार? नसरापूर प्रकरणातील पीडित चिमुकलीच्या वडिलांचा संतप्त सवाल Pune Marathi News | nasrapur case update Who will pay the price for the pain inflicted on the victim? Angry",
+      "status": "developing",
+      "confirmation": "Awaiting official confirmation",
+      "source": "Lokmat Pune",
+      "trust": "B",
+      "updatedAt": "2026-12-25T15:41:43.000Z"
     }
   ],
   "citizenNote": "Production user testing release uses configured official/trusted source registry and generated intelligence. Some external feeds may require server-side collectors or API access."

@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-26T22:53:45.335Z",
+  "generatedAt": "2026-12-27T02:30:09.754Z",
   "status": "healthy",
   "journeys": [
     {
@@ -8,36 +8,33 @@
       "start": "Kharadi",
       "destination": "Hinjawadi",
       "departure": "now",
-      "generatedAt": "2026-12-26T22:53:45.334Z",
+      "generatedAt": "2026-12-27T02:30:09.754Z",
       "bestRoute": {
-        "id": "kharadi-hinjawadi-nh48",
-        "label": "Kharadi to Hinjawadi via NH48",
+        "id": "kharadi-hinjawadi-pashan",
+        "label": "Kharadi to Hinjawadi via Pashan",
         "fromAliases": [
           "Kharadi",
-          "EON",
-          "World Trade Center"
+          "EON"
         ],
         "toAliases": [
           "Hinjawadi",
-          "Hinjewadi",
-          "Rajiv Gandhi Infotech Park"
+          "Hinjewadi"
         ],
         "via": [
           "Kharadi",
-          "Viman Nagar",
-          "Shivajinagar",
-          "Baner",
-          "Wakad",
+          "Yerwada",
+          "Aundh",
+          "Pashan",
+          "Mahalunge",
           "Hinjawadi"
         ],
         "operationalZones": [
-          "Pune-Ahmednagar Highway",
-          "NH48",
+          "Pashan Road",
           "IT Corridor"
         ],
-        "distanceKm": 33,
-        "baseTimeMin": 65,
-        "mapsQuery": "Kharadi to Hinjawadi via Baner Wakad",
+        "distanceKm": 36,
+        "baseTimeMin": 72,
+        "mapsQuery": "Kharadi to Hinjawadi via Pashan Mahalunge",
         "routeType": "known-corridor",
         "journeySuitability": {
           "score": 80,
@@ -55,67 +52,14 @@
             }
           ]
         },
-        "estimatedTimeMin": 73,
+        "estimatedTimeMin": 80,
         "estimatedDelayMin": 8,
-        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Baner%20Wakad",
+        "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Pashan%20Mahalunge",
         "rank": 1,
         "recommended": true,
-        "explanation": "Best route: Kharadi to Hinjawadi via NH48. Journey suitability is Good to Go (80/100). Estimated travel time is about 73 minutes including around 8 minutes delay. Main reason: Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT may cause delays or safety concerns."
+        "explanation": "Best route: Kharadi to Hinjawadi via Pashan. Journey suitability is Good to Go (80/100). Estimated travel time is about 80 minutes including around 8 minutes delay. Main reason: Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT may cause delays or safety concerns."
       },
       "routes": [
-        {
-          "id": "kharadi-hinjawadi-nh48",
-          "label": "Kharadi to Hinjawadi via NH48",
-          "fromAliases": [
-            "Kharadi",
-            "EON",
-            "World Trade Center"
-          ],
-          "toAliases": [
-            "Hinjawadi",
-            "Hinjewadi",
-            "Rajiv Gandhi Infotech Park"
-          ],
-          "via": [
-            "Kharadi",
-            "Viman Nagar",
-            "Shivajinagar",
-            "Baner",
-            "Wakad",
-            "Hinjawadi"
-          ],
-          "operationalZones": [
-            "Pune-Ahmednagar Highway",
-            "NH48",
-            "IT Corridor"
-          ],
-          "distanceKm": 33,
-          "baseTimeMin": 65,
-          "mapsQuery": "Kharadi to Hinjawadi via Baner Wakad",
-          "routeType": "known-corridor",
-          "journeySuitability": {
-            "score": 80,
-            "label": "Good to Go",
-            "recommendation": "Travel is generally suitable. Allow minor buffer time.",
-            "reasons": [
-              "Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT may cause delays or safety concerns."
-            ],
-            "penalties": [
-              {
-                "eventId": "environmental-hazard-developing-excess-sewage-diversion-from-pashan-lake-to-baner-stp-to-b",
-                "category": "environmental_hazard",
-                "penalty": 20,
-                "title": "Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT"
-              }
-            ]
-          },
-          "estimatedTimeMin": 73,
-          "estimatedDelayMin": 8,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Baner%20Wakad",
-          "rank": 1,
-          "recommended": true,
-          "explanation": "Best route: Kharadi to Hinjawadi via NH48. Journey suitability is Good to Go (80/100). Estimated travel time is about 73 minutes including around 8 minutes delay. Main reason: Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT may cause delays or safety concerns."
-        },
         {
           "id": "kharadi-hinjawadi-pashan",
           "label": "Kharadi to Hinjawadi via Pashan",
@@ -162,9 +106,69 @@
           "estimatedTimeMin": 80,
           "estimatedDelayMin": 8,
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Pashan%20Mahalunge",
+          "rank": 1,
+          "recommended": true,
+          "explanation": "Best route: Kharadi to Hinjawadi via Pashan. Journey suitability is Good to Go (80/100). Estimated travel time is about 80 minutes including around 8 minutes delay. Main reason: Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT may cause delays or safety concerns."
+        },
+        {
+          "id": "kharadi-hinjawadi-nh48",
+          "label": "Kharadi to Hinjawadi via NH48",
+          "fromAliases": [
+            "Kharadi",
+            "EON",
+            "World Trade Center"
+          ],
+          "toAliases": [
+            "Hinjawadi",
+            "Hinjewadi",
+            "Rajiv Gandhi Infotech Park"
+          ],
+          "via": [
+            "Kharadi",
+            "Viman Nagar",
+            "Shivajinagar",
+            "Baner",
+            "Wakad",
+            "Hinjawadi"
+          ],
+          "operationalZones": [
+            "Pune-Ahmednagar Highway",
+            "NH48",
+            "IT Corridor"
+          ],
+          "distanceKm": 33,
+          "baseTimeMin": 65,
+          "mapsQuery": "Kharadi to Hinjawadi via Baner Wakad",
+          "routeType": "known-corridor",
+          "journeySuitability": {
+            "score": 60,
+            "label": "Proceed with Caution",
+            "recommendation": "Proceed with caution and allow extra travel time.",
+            "reasons": [
+              "Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT may cause delays or safety concerns.",
+              "Developing: Pune pub firing: Man shot outside Ballr in Kalyani Nagar days after reported extortion threat may cause delays or safety concerns."
+            ],
+            "penalties": [
+              {
+                "eventId": "environmental-hazard-developing-excess-sewage-diversion-from-pashan-lake-to-baner-stp-to-b",
+                "category": "environmental_hazard",
+                "penalty": 20,
+                "title": "Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT"
+              },
+              {
+                "eventId": "public-safety-developing-pune-pub-firing-man-shot-outside-ballr-in-kalyani-nagar-days-afte",
+                "category": "public_safety",
+                "penalty": 20,
+                "title": "Developing: Pune pub firing: Man shot outside Ballr in Kalyani Nagar days after reported extortion threat"
+              }
+            ]
+          },
+          "estimatedTimeMin": 80,
+          "estimatedDelayMin": 15,
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Baner%20Wakad",
           "rank": 2,
           "recommended": false,
-          "explanation": "Kharadi to Hinjawadi via Pashan: Journey suitability is Good to Go (80/100). Estimated travel time is about 80 minutes including around 8 minutes delay. Main reason: Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT may cause delays or safety concerns."
+          "explanation": "Kharadi to Hinjawadi via NH48: Journey suitability is Proceed with Caution (60/100). Estimated travel time is about 80 minutes including around 15 minutes delay. Main reason: Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT may cause delays or safety concerns."
         }
       ]
     },
@@ -173,7 +177,7 @@
       "start": "Pune",
       "destination": "Lonavala",
       "departure": "now",
-      "generatedAt": "2026-12-26T22:53:45.334Z",
+      "generatedAt": "2026-12-27T02:30:09.754Z",
       "bestRoute": {
         "id": "pune-lonavala-expressway",
         "label": "Pune to Lonavala via Mumbai-Pune Expressway",
@@ -298,7 +302,7 @@
       "start": "Swargate",
       "destination": "Sinhagad Road",
       "departure": "now",
-      "generatedAt": "2026-12-26T22:53:45.335Z",
+      "generatedAt": "2026-12-27T02:30:09.754Z",
       "bestRoute": {
         "id": "swargate-sinhagad-road",
         "label": "Swargate to Sinhagad Road",
@@ -327,13 +331,20 @@
         "mapsQuery": "Swargate to Sinhagad Road Dhayari",
         "routeType": "known-corridor",
         "journeySuitability": {
-          "score": 80,
-          "label": "Good to Go",
-          "recommendation": "Travel is generally suitable. Allow minor buffer time.",
+          "score": 55,
+          "label": "Consider Delaying",
+          "recommendation": "Consider delaying or checking alternate routes.",
           "reasons": [
+            "Developing: PMC plans ₹285 crore riverfront development project to protect flood-prone areas | Hindustan Times may cause delays or safety concerns.",
             "Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express may cause delays or safety concerns."
           ],
           "penalties": [
+            {
+              "eventId": "flood-developing-pmc-plans-285-crore-riverfront-development-project-to-protect-flood-prone",
+              "category": "flood",
+              "penalty": 25,
+              "title": "Developing: PMC plans ₹285 crore riverfront development project to protect flood-prone areas | Hindustan Times"
+            },
             {
               "eventId": "accident-developing-after-fatal-delhi-bus-crash-pmpml-to-introduce-driver-monitoring-syste",
               "category": "accident",
@@ -342,12 +353,12 @@
             }
           ]
         },
-        "estimatedTimeMin": 43,
-        "estimatedDelayMin": 8,
+        "estimatedTimeMin": 60,
+        "estimatedDelayMin": 25,
         "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Swargate%20to%20Sinhagad%20Road%20Dhayari",
         "rank": 1,
         "recommended": true,
-        "explanation": "Best route: Swargate to Sinhagad Road. Journey suitability is Good to Go (80/100). Estimated travel time is about 43 minutes including around 8 minutes delay. Main reason: Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express may cause delays or safety concerns."
+        "explanation": "Best route: Swargate to Sinhagad Road. Journey suitability is Consider Delaying (55/100). Estimated travel time is about 60 minutes including around 25 minutes delay. Main reason: Developing: PMC plans ₹285 crore riverfront development project to protect flood-prone areas | Hindustan Times may cause delays or safety concerns."
       },
       "routes": [
         {
@@ -378,13 +389,20 @@
           "mapsQuery": "Swargate to Sinhagad Road Dhayari",
           "routeType": "known-corridor",
           "journeySuitability": {
-            "score": 80,
-            "label": "Good to Go",
-            "recommendation": "Travel is generally suitable. Allow minor buffer time.",
+            "score": 55,
+            "label": "Consider Delaying",
+            "recommendation": "Consider delaying or checking alternate routes.",
             "reasons": [
+              "Developing: PMC plans ₹285 crore riverfront development project to protect flood-prone areas | Hindustan Times may cause delays or safety concerns.",
               "Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express may cause delays or safety concerns."
             ],
             "penalties": [
+              {
+                "eventId": "flood-developing-pmc-plans-285-crore-riverfront-development-project-to-protect-flood-prone",
+                "category": "flood",
+                "penalty": 25,
+                "title": "Developing: PMC plans ₹285 crore riverfront development project to protect flood-prone areas | Hindustan Times"
+              },
               {
                 "eventId": "accident-developing-after-fatal-delhi-bus-crash-pmpml-to-introduce-driver-monitoring-syste",
                 "category": "accident",
@@ -393,12 +411,12 @@
               }
             ]
           },
-          "estimatedTimeMin": 43,
-          "estimatedDelayMin": 8,
+          "estimatedTimeMin": 60,
+          "estimatedDelayMin": 25,
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Swargate%20to%20Sinhagad%20Road%20Dhayari",
           "rank": 1,
           "recommended": true,
-          "explanation": "Best route: Swargate to Sinhagad Road. Journey suitability is Good to Go (80/100). Estimated travel time is about 43 minutes including around 8 minutes delay. Main reason: Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express may cause delays or safety concerns."
+          "explanation": "Best route: Swargate to Sinhagad Road. Journey suitability is Consider Delaying (55/100). Estimated travel time is about 60 minutes including around 25 minutes delay. Main reason: Developing: PMC plans ₹285 crore riverfront development project to protect flood-prone areas | Hindustan Times may cause delays or safety concerns."
         }
       ]
     }

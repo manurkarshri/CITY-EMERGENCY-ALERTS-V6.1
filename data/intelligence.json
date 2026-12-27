@@ -1,11 +1,11 @@
 {
   "schemaVersion": "6.1.0",
-  "generatedAt": "2026-12-26T22:53:45.223Z",
+  "generatedAt": "2026-12-27T02:30:09.657Z",
   "status": "stale",
   "situation": {
-    "snapshot": "2 important alerts require attention.",
+    "snapshot": "7 important alerts require attention.",
     "weather": {
-      "generatedAt": "2026-12-26T22:53:45.279Z",
+      "generatedAt": "2026-12-27T02:30:09.704Z",
       "regions": {
         "pune_city": {
           "label": "Pune City",
@@ -13,17 +13,17 @@
           "longitude": 73.86876,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-26T22:53:03.604Z",
-          "observedAt": "2026-12-27T04:15:00+05:30",
-          "temp": 20.6,
+          "sourceCheckedAt": "2026-12-27T02:29:31.048Z",
+          "observedAt": "2026-12-27T07:45:00+05:30",
+          "temp": 20.3,
           "currentRain": 0,
           "rain6h": 0,
-          "rain24h": 0.6,
-          "precipitationProbability": 16,
+          "rain24h": 0.3,
+          "precipitationProbability": 43,
           "wind": 3.2,
           "gust": 3.2,
-          "humidity": 81,
-          "visibility": 8.8,
+          "humidity": 79,
+          "visibility": 10.1,
           "weatherCode": 3,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
@@ -40,17 +40,17 @@
           "longitude": 73.76471,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-26T22:53:03.604Z",
-          "observedAt": "2026-12-27T04:15:00+05:30",
-          "temp": 18.9,
+          "sourceCheckedAt": "2026-12-27T02:29:31.048Z",
+          "observedAt": "2026-12-27T07:45:00+05:30",
+          "temp": 19.4,
           "currentRain": 0,
           "rain6h": 0,
-          "rain24h": 0.7,
-          "precipitationProbability": 25,
-          "wind": 5.4,
-          "gust": 5.4,
-          "humidity": 84,
-          "visibility": 8.8,
+          "rain24h": 0.6,
+          "precipitationProbability": 41,
+          "wind": 3.6,
+          "gust": 3.6,
+          "humidity": 81,
+          "visibility": 10.1,
           "weatherCode": 3,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
@@ -67,17 +67,17 @@
           "longitude": 73.86876,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-26T22:53:03.604Z",
-          "observedAt": "2026-12-27T04:15:00+05:30",
-          "temp": 20.6,
+          "sourceCheckedAt": "2026-12-27T02:29:31.048Z",
+          "observedAt": "2026-12-27T07:45:00+05:30",
+          "temp": 20.3,
           "currentRain": 0,
           "rain6h": 0,
-          "rain24h": 0.6,
-          "precipitationProbability": 16,
+          "rain24h": 0.3,
+          "precipitationProbability": 43,
           "wind": 3.2,
           "gust": 3.2,
-          "humidity": 81,
-          "visibility": 8.8,
+          "humidity": 79,
+          "visibility": 10.1,
           "weatherCode": 3,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
@@ -94,17 +94,17 @@
           "longitude": 73.51617,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-26T22:53:03.604Z",
-          "observedAt": "2026-12-27T04:15:00+05:30",
-          "temp": 19.6,
+          "sourceCheckedAt": "2026-12-27T02:29:31.048Z",
+          "observedAt": "2026-12-27T07:45:00+05:30",
+          "temp": 18.8,
           "currentRain": 0,
           "rain6h": 0,
-          "rain24h": 0.1,
-          "precipitationProbability": 6,
-          "wind": 4,
-          "gust": 4,
-          "humidity": 87,
-          "visibility": 6.6,
+          "rain24h": 0,
+          "precipitationProbability": 10,
+          "wind": 8.6,
+          "gust": 8.6,
+          "humidity": 94,
+          "visibility": 6.7,
           "weatherCode": 3,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
@@ -121,17 +121,17 @@
           "longitude": 73.451324,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-26T22:53:03.604Z",
-          "observedAt": "2026-12-27T04:15:00+05:30",
-          "temp": 18.2,
+          "sourceCheckedAt": "2026-12-27T02:29:31.048Z",
+          "observedAt": "2026-12-27T07:45:00+05:30",
+          "temp": 18.6,
           "currentRain": 0,
-          "rain6h": 0.1,
-          "rain24h": 0.7,
+          "rain6h": 0,
+          "rain24h": 0.1,
           "precipitationProbability": 6,
-          "wind": 6.1,
-          "gust": 6.1,
-          "humidity": 90,
-          "visibility": 5.4,
+          "wind": 7.9,
+          "gust": 7.9,
+          "humidity": 88,
+          "visibility": 10.4,
           "weatherCode": 3,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
@@ -146,16 +146,126 @@
     },
     "changes": [],
     "environmentalImpact": {
-      "generatedAt": "2026-12-26T22:53:45.280Z",
+      "generatedAt": "2026-12-27T02:30:09.705Z",
       "riskLevel": "Normal",
       "impacts": [
-        "2 active transport-related event(s) may affect travel."
+        "3 active transport-related event(s) may affect travel."
       ],
-      "citizenSummary": "2 active transport-related event(s) may affect travel.",
+      "citizenSummary": "3 active transport-related event(s) may affect travel.",
       "seasonalContext": "winter"
     }
   },
   "alerts": [
+    {
+      "id": "animal-hazard-developing-pune-seven-year-old-girl-killed-in-leopard-attack-while-playing-o",
+      "eventKind": "alert",
+      "sourceId": "mid_day",
+      "title": "Developing: Pune: Seven-year-old girl killed in leopard attack while playing outside house in Junnar",
+      "summary": "A current trusted-media report relevant to Pune District. Multiple independent trusted media sources report this. Official confirmation is not yet available.",
+      "category": "animal_hazard",
+      "severity": "warning",
+      "source": "Mid-day",
+      "sourceTrust": "B",
+      "sources": [
+        {
+          "name": "Mid-day",
+          "trust": "B",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZi1pLVdyUUNsNjg5Mmhia0R2YTlNcDI2Qk43eGhhUExwVlRMNndtM1pSVGxtekxSNEUwM19qM2FFOF81S2VFeURRWERiUVNUc3RFT3hUbzZ4aHN5SzJaWHUwOFJJMnV5blVaOXdoQXhVSjNweDdZVmtqdVBPbDRCZlFDdlNCTF9sVUNQYkZ3MjZtRkt6RlpzOGxDMVBpTFJGNVRzaTlBQ1dnVnhWMnBiSFhDc2hSMU13ZVI4Snk2NnVWdTctaThUVUpaNWNvVTQyRmxFbnhWVXpzQk5TcGdUMg?oc=5",
+          "origin": ""
+        },
+        {
+          "name": "Hindustan Times Pune",
+          "trust": "B",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVnNMV3JxN2dVejJ0QzlYUV9SaHVBcU14TExqWTI2MDVvME9VYWFlS2NJM0V3UmZRSW4wTEZ1bmxyV0FUVFZpel9WYkFZUkNkZXRjSEt4clJzSFpqSXhicDFYQk5mSUhGVG0zVWIxQ1Zvckp0Q3Q2cEJoVm5XVmc2QW55MjVxc05VQTJ5YkdTUmVhcFBRM2RKTWk3RmpXeXU0WlVud0VBNzdEanNwaVkwWGU2YlZITmtkaDMwanN30gHDAUFVX3lxTE9SaXlvWFNNd3R6RGFXN0VjeWhTQ0JFenZyaW9ITkwta1VzaE5wM2g4bnA4WnFDUUdMNUVyX1hTUzFDTFEtSXBGWmVFQWR2OTN6cy1qSHB6b3k2bE4wWVBYTVlmaHN4NjZBQTJ6ci01Z1dYVlRqWVBiN3pJSjlDc1dab3ZWZDRBbW5ZTWlMbFRGQVEzOUw5V2ZXQWk2clVfcmZoS3REQVRMOXhGYUlkQXJpdWd5eVRHb3VnSlZ1cGE1VklwOA?oc=5",
+          "origin": ""
+        }
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZi1pLVdyUUNsNjg5Mmhia0R2YTlNcDI2Qk43eGhhUExwVlRMNndtM1pSVGxtekxSNEUwM19qM2FFOF81S2VFeURRWERiUVNUc3RFT3hUbzZ4aHN5SzJaWHUwOFJJMnV5blVaOXdoQXhVSjNweDdZVmtqdVBPbDRCZlFDdlNCTF9sVUNQYkZ3MjZtRkt6RlpzOGxDMVBpTFJGNVRzaTlBQ1dnVnhWMnBiSFhDc2hSMU13ZVI4Snk2NnVWdTctaThUVUpaNWNvVTQyRmxFbnhWVXpzQk5TcGdUMg?oc=5",
+      "talukas": [
+        "junnar"
+      ],
+      "localities": [
+        "Junnar"
+      ],
+      "operationalZones": [],
+      "publishedAt": "2026-12-27T02:04:00.000Z",
+      "lastUpdated": "2026-12-27T02:04:00.000Z",
+      "sourceCheckedAt": "2026-12-27T02:29:31.228Z",
+      "lastVerifiedAt": "2026-12-27T02:29:31.228Z",
+      "intelligenceGeneratedAt": "2026-12-27T02:30:09.657Z",
+      "expiresAt": "2026-12-29T02:04:00.000Z",
+      "lifecycle": "developing",
+      "confidence": "High",
+      "confidenceScore": 90,
+      "impact": "A reported animal hazard may create a safety or rabies risk nearby.",
+      "recommendedAction": "Keep away, supervise children and pets, and contact emergency or animal-control authorities.",
+      "affectedArea": "Junnar",
+      "upstreamId": "google-news-22aed9d1",
+      "collectionProvider": "Google News RSS",
+      "discoveryOnly": true,
+      "reportedAuthority": "",
+      "alertBasis": "media_corroborated",
+      "discoveredAt": "2026-12-27T02:29:31.228Z",
+      "capMessageType": "",
+      "capReferences": "",
+      "coordinates": [],
+      "roadNumbers": [],
+      "geographicScope": "local",
+      "relatedEventIds": [
+        "animal-hazard-developing-seven-year-old-girl-killed-in-leopard-attack-in-junnar-hindustan-"
+      ],
+      "independentSourceCount": 2,
+      "corroboratedByIndependentSources": true
+    },
+    {
+      "id": "flood-developing-pmc-plans-285-crore-riverfront-development-project-to-protect-flood-prone",
+      "eventKind": "alert",
+      "sourceId": "hindustan_times_pune",
+      "title": "Developing: PMC plans ₹285 crore riverfront development project to protect flood-prone areas | Hindustan Times",
+      "summary": "A current trusted-media report relevant to Pune District. Hindustan Times Pune attributes this alert to Pune Municipal Corporation. The original official feed was not available to the app at collection time.",
+      "category": "flood",
+      "severity": "warning",
+      "source": "Hindustan Times Pune",
+      "sourceTrust": "B",
+      "sources": [
+        {
+          "name": "Hindustan Times Pune",
+          "trust": "B",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcXVIMXRlT3liTUxpTEtfZmdZZnJLOTJNdjNJQlQ0dUtjbGw3WnF1QUNXUFl2VEQ2WWpEdEVqeTZoOHp2dlFfUTRLZ3BhSVVPV041akUyS3NVMWN2d20wa29Vc2kwam5neTlUNVRtdDBmSHI1R3BoOUpVcU1FMXh5ZUZuS29VWmJWOHQwd2ZOMmFfc04ya1FZbm5hb0I2cElMM3pheWRIN282QTlwc2otbzBOTm5QaUdUWjJsZUJSZTNfZXk1WkIxNkN1U05wSm5ZZGFKNVdvTUo0Ym01WlpUWFJB0gHnAUFVX3lxTE9NV3lHQm54SGtxRmZDVXozbHk0b2htV3NTYWtkdEF6ZDdXR1RoSF82Y3VJb1Zncnh2dHhkS3d0dURwSWVQM1Q0LWs4ZjRQTkpod3lxak9RaFpRZ2wwbnFfSW5fdU8yeU1RaWdJazRPOUkyM1lTc0pES2Y3cmhjZjduQlZ3ZzRFSGxuZ1dxNkZFM25wU3EtQm9oNmFOVW4yejhoM3BZNVJ2MHhxVzFRaUNEdWJIT0RDZEw1TDFQb3lnUFZhRk9GS18taW94cnQteDVYcjRjMGk3aWRMZ2hJV0Q1T0M0MDRSNA?oc=5",
+          "origin": ""
+        }
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcXVIMXRlT3liTUxpTEtfZmdZZnJLOTJNdjNJQlQ0dUtjbGw3WnF1QUNXUFl2VEQ2WWpEdEVqeTZoOHp2dlFfUTRLZ3BhSVVPV041akUyS3NVMWN2d20wa29Vc2kwam5neTlUNVRtdDBmSHI1R3BoOUpVcU1FMXh5ZUZuS29VWmJWOHQwd2ZOMmFfc04ya1FZbm5hb0I2cElMM3pheWRIN282QTlwc2otbzBOTm5QaUdUWjJsZUJSZTNfZXk1WkIxNkN1U05wSm5ZZGFKNVdvTUo0Ym01WlpUWFJB0gHnAUFVX3lxTE9NV3lHQm54SGtxRmZDVXozbHk0b2htV3NTYWtkdEF6ZDdXR1RoSF82Y3VJb1Zncnh2dHhkS3d0dURwSWVQM1Q0LWs4ZjRQTkpod3lxak9RaFpRZ2wwbnFfSW5fdU8yeU1RaWdJazRPOUkyM1lTc0pES2Y3cmhjZjduQlZ3ZzRFSGxuZ1dxNkZFM25wU3EtQm9oNmFOVW4yejhoM3BZNVJ2MHhxVzFRaUNEdWJIT0RDZEw1TDFQb3lnUFZhRk9GS18taW94cnQteDVYcjRjMGk3aWRMZ2hJV0Q1T0M0MDRSNA?oc=5",
+      "talukas": [],
+      "localities": [],
+      "operationalZones": [],
+      "publishedAt": "2026-12-26T02:07:30.000Z",
+      "lastUpdated": "2026-12-26T02:07:30.000Z",
+      "sourceCheckedAt": "2026-12-27T02:29:31.228Z",
+      "lastVerifiedAt": "2026-12-27T02:29:31.228Z",
+      "intelligenceGeneratedAt": "2026-12-27T02:30:09.657Z",
+      "expiresAt": "2026-12-28T02:07:30.000Z",
+      "lifecycle": "developing",
+      "confidence": "Low",
+      "confidenceScore": 35,
+      "impact": "This event may affect local awareness or movement.",
+      "recommendedAction": "Monitor updates and verify through official sources where needed.",
+      "affectedArea": "Pune District",
+      "upstreamId": "google-news-994e7289",
+      "collectionProvider": "Google News RSS",
+      "discoveryOnly": true,
+      "reportedAuthority": "Pune Municipal Corporation",
+      "alertBasis": "trusted_media_attributed_official",
+      "discoveredAt": "2026-12-27T02:29:31.228Z",
+      "capMessageType": "",
+      "capReferences": "",
+      "coordinates": [],
+      "roadNumbers": [],
+      "geographicScope": "pune_district",
+      "relatedEventIds": [],
+      "independentSourceCount": 1,
+      "corroboratedByIndependentSources": false
+    },
     {
       "id": "environmental-hazard-developing-excess-sewage-diversion-from-pashan-lake-to-baner-stp-to-b",
       "eventKind": "alert",
@@ -187,9 +297,9 @@
       ],
       "publishedAt": "2026-12-25T22:28:00.000Z",
       "lastUpdated": "2026-12-25T22:28:00.000Z",
-      "sourceCheckedAt": "2026-12-26T22:53:03.864Z",
-      "lastVerifiedAt": "2026-12-26T22:53:03.864Z",
-      "intelligenceGeneratedAt": "2026-12-26T22:53:45.223Z",
+      "sourceCheckedAt": "2026-12-27T02:29:31.228Z",
+      "lastVerifiedAt": "2026-12-27T02:29:31.228Z",
+      "intelligenceGeneratedAt": "2026-12-27T02:30:09.657Z",
       "expiresAt": "2026-12-28T22:28:00.000Z",
       "lifecycle": "developing",
       "confidence": "Medium",
@@ -202,7 +312,7 @@
       "discoveryOnly": true,
       "reportedAuthority": "Pune Municipal Corporation",
       "alertBasis": "trusted_media_attributed_official",
-      "discoveredAt": "2026-12-26T22:53:03.864Z",
+      "discoveredAt": "2026-12-27T02:29:31.228Z",
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
@@ -238,13 +348,13 @@
       "operationalZones": [],
       "publishedAt": "2026-12-26T16:54:23.000Z",
       "lastUpdated": "2026-12-26T16:54:23.000Z",
-      "sourceCheckedAt": "2026-12-26T22:53:03.864Z",
-      "lastVerifiedAt": "2026-12-26T22:53:03.864Z",
-      "intelligenceGeneratedAt": "2026-12-26T22:53:45.223Z",
+      "sourceCheckedAt": "2026-12-27T02:29:31.228Z",
+      "lastVerifiedAt": "2026-12-27T02:29:31.228Z",
+      "intelligenceGeneratedAt": "2026-12-27T02:30:09.657Z",
       "expiresAt": "2026-12-27T16:54:23.000Z",
       "lifecycle": "developing",
       "confidence": "Low",
-      "confidenceScore": 50,
+      "confidenceScore": 43,
       "impact": "Traffic delays are likely near the incident location.",
       "recommendedAction": "Avoid the affected stretch if possible.",
       "affectedArea": "",
@@ -287,15 +397,27 @@
           "origin": ""
         },
         {
+          "name": "Deccan Herald",
+          "trust": "B",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVlCNzJGT2xlV0dMcjhfczhxaVloNzV4TFQwM09uWk02VklHQzdEQk5QbmRoVHN6b3o5Y1VrdkxfVk8tZUpuWmZEMGZrNHB4bUNzTllxMjI5U2FUYlpUMkFsaFhyNXNnM2J4NzNlNWFqNE5UOWhvX3J0dE45NHBuX01JS094VlJQN2pLNzYtWUMyQ3VoWTFVdWVKN3hiVHU2bXZOSkt5U0lwWDZyNWpXVjBqbmpkbkhDTDJsYw?oc=5",
+          "origin": ""
+        },
+        {
           "name": "NDTV",
           "trust": "B",
           "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRV9SLUFhM1JTVDJpVXlvSGxiYk1xRTQ5a1hlS1JEY2laTko1V1ppUFhuR29abGY2d0hRNjlVYjNWOUNBNTM4ZEZQZGRXcTg2NkxPSFRFTWdpQnlJQVdoMkljUGdVOVRiNDVMcHBWR1hMaXFTNExDYWNuVHR3RzJDQWVSSHBndC1BN2ZsSDZWTnF5RVg0THYwMXZQSmpRZmF1UmJHTEx4UVVyWEdra2JZajZpdVNDaHVvV0RMMmFBd1NITDdlRlh0RF9kaEdSY1Q1WmRqRHlB?oc=5",
           "origin": ""
         },
         {
-          "name": "Deccan Herald",
+          "name": "Hindustan Times Pune",
           "trust": "B",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVlCNzJGT2xlV0dMcjhfczhxaVloNzV4TFQwM09uWk02VklHQzdEQk5QbmRoVHN6b3o5Y1VrdkxfVk8tZUpuWmZEMGZrNHB4bUNzTllxMjI5U2FUYlpUMkFsaFhyNXNnM2J4NzNlNWFqNE5UOWhvX3J0dE45NHBuX01JS094VlJQN2pLNzYtWUMyQ3VoWTFVdWVKN3hiVHU2bXZOSkt5U0lwWDZyNWpXVjBqbmpkbkhDTDJsYw?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ2ZvQzN2NjlZYlJiQnRsSlgwSy01Z1FYSlJaaDBBdUxTUHNKb3J0cVotbzBPeVFMd05FSzR2TVpoWXBSYTRNa2FlVnFkekdyc3hBQVJIeEZ5SzQxQ2ZjODk4Nlc1SDVIaTBEN3BhanZQa2tnb0t2a3I2bWNOeWVJYWt2TGZYMlJPZUFJbDA5ZjFOZ0ZKejNyUXYwNUpjeVQ3aWs2Y1BaekdaU0NSU0U1LV9HMXhENGF3cnRkVGQ1a3NJMWfSAcgBQVVfeXFMTkhIZ2l1M2JHUHRaRHdEenNnRFZyeDVzdHBxYW16enl3RFM1ZDZqV0YyeTZoQXhGNFNfS3VrdWpGOVBvbEo4ZHc4TWVFOGZPU3FTNTUxX1RVcDRaV3FYV1ctWTgyQVhrajlnWmJLQ1hPa3RSVV9ZYmlNV0dHTlB1anhaZzc0SFYzaWtGaW9ReW5hSlRWR2w5Zkgxdkdab0pqUTdpQ2xWMWVKeVFFYTlQUHNJcFdDZnBEOVZMTDFQMjNFQTlVdXBZLWE?oc=5",
+          "origin": ""
+        },
+        {
+          "name": "Mid-day",
+          "trust": "B",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQbHU3RkdZNU1udTdQZUgtYlZ4UF94U2tfOU5DWVJFM0VqXzZXa2ZYNmdsMUFpRi1taERQTlQ5ODhTT09fMUNqMlBJX2szdnNIcnhkYXVGRnRlWVp6NW5HbFAtaXpwUE8zWHpBblRWc0QyNUx0TE1BQS1McjQzbENOTERyMUJnbDNpSGZqNkN6VDdSYUlUU0R2OWVaWnFReExHYXEzaDVfTmVGVEc0OVoxMnNvR0pLVWVHNXB6NFc4TVhaeGgyS09qbV9WSUlGZUJCOThpWlBfN0tPZkgwVE9BRXo2b1RPRFJ1Y1E?oc=5",
           "origin": ""
         },
         {
@@ -309,12 +431,6 @@
           "trust": "B",
           "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNLS0xZElmQnRHbUpCa0RLY3Rrd3ZjVklDTWxHTER4VTBRNVd1ZzZJVVhVR2FJVmdnMmVQRjNic0hJR3VpeTJKR21oWFV6R2Jya3FPd0NyT0NOY0R3c1Frd3RxaDZTSFRtYXZpQlM2TThBZVlXVld0NXFBZlhBa3V1VXZyaEVIZGZkbENYNWNiMWF4Z2hYbksxRmNzY0xzVklTeTdIV3poWDNrUEpnczRqMGxCRmRuYmZxTGxNMTNKZjQtUjdhdWF2Vk9HTURfQ3dLSzFQZWptTnlfa201T2E00gHkAUFVX3lxTE5pSnRUOGdfenh5Y3ROVzNLeXQ3V29uTnhBcW01MzJuREVDaTFlei1jNWlFbzBWeG5GYm9jTmhMOVBOTkpMRUlWSlNSU19kVWF1Umw4ZnR4VS1KanM0djNRc0xzaXRZbVloVjV5cjNMMGdYU3JLU2J3RVNqY1MwZ1JHN01vMTdjMjFORXZZeGlZd1R0OWg0emZVelZNYTd5cERxSmk4QkIydjVQLUxwd3lhOXFsekJCcGx1cHlsbzlIRlhLbDY4SVhoTGJZbGxFVlFPUFlXY2dUUDVieUNhTVBZRlJyOQ?oc=5",
           "origin": ""
-        },
-        {
-          "name": "Mid-day",
-          "trust": "B",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNTjdLNDJzVkFvVXZkcl8xUU9XM0RscnFmaTVhX3RYLVlRb1FfOXNjbnZ3MG16UU9oZFV6MS01Ni1kTVNKbFFfQ2dYbmxtZ0lSZ2xfWlhIR051bnp3Tkh3VkpiVW1xYlFiYllERVFKRnlyQVg3dmlUYVRBcUxVT3Q1Vm5SaGxvTHVhd1ZQSEVEaFFzSDl4SXZYLXotUEhZQTVhaHNIVjBvNjZCX0JaeHBzVTRtWDlKajlKMlB4Y0FKSDVPcERQM1I2R2lRcHJFTUZLbkJVa1Q5eUtPWDRJbFRMTlpURQ?oc=5",
-          "origin": ""
         }
       ],
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaXhfalZkY2RpLVo2MmFqWEI0NkhJZm9OTFVUYTN6ZzJwSS1DbjBfSURZUG1jU0pZSGNacEZHUDBiX0daSEZPTGt1UEZtbUxqelhNU2VGZjM0UWRrdGxMckNRS3lVb1dQN21JaUhEZGZ3dFVkMEU3ZGg2STZ4UDVVdVo5bDFTQ1B1aWZTb1dZR20wZzBOc1BVZnlHUjFnOVVfaWRRYjFoLTFQQQ?oc=5",
@@ -327,9 +443,9 @@
       ],
       "publishedAt": "2026-12-26T05:44:54.000Z",
       "lastUpdated": "2026-12-26T05:44:54.000Z",
-      "sourceCheckedAt": "2026-12-26T22:53:03.864Z",
-      "lastVerifiedAt": "2026-12-26T22:53:03.864Z",
-      "intelligenceGeneratedAt": "2026-12-26T22:53:45.223Z",
+      "sourceCheckedAt": "2026-12-27T02:29:31.228Z",
+      "lastVerifiedAt": "2026-12-27T02:29:31.228Z",
+      "intelligenceGeneratedAt": "2026-12-27T02:30:09.657Z",
       "expiresAt": "2026-12-29T05:44:54.000Z",
       "lifecycle": "developing",
       "confidence": "High",
@@ -342,7 +458,7 @@
       "discoveryOnly": true,
       "reportedAuthority": "",
       "alertBasis": "",
-      "discoveredAt": "2026-12-26T22:53:03.864Z",
+      "discoveredAt": "2026-12-27T02:29:31.228Z",
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
@@ -350,18 +466,126 @@
       "geographicScope": "local",
       "relatedEventIds": [
         "accident-developing-mumbai-pune-expressway-woman-killed-as-car-crashes-inside-missing-link",
-        "accident-developing-mumbai-pune-expressway-accident-multi-vehicle-collision-woman-killed-s",
         "accident-developing-woman-killed-15-injured-in-bus-accident-on-mumbai-pune-expressway-2026",
+        "accident-developing-mumbai-pune-expressway-accident-multi-vehicle-collision-woman-killed-s",
+        "accident-developing-24-yr-old-killed-14-injured-in-mum-pune-expressway-crash-mumbai-news-2",
+        "accident-developing-mumbai-pune-expressway-83-year-old-woman-killed-after-bus-crashes-into",
         "accident-developing-woman-killed-14-injured-after-bus-rams-into-sleeper-coach-on-mumbai-pu"
       ],
       "independentSourceCount": 5,
       "corroboratedByIndependentSources": true
     },
     {
-      "id": "public-safety-developing-पुणे-पब-पार्किंगबाहेर-गोळीबारामागे-बिश्नोई-टोळीचा-हात-पोलिस-आयुक्",
+      "id": "public-safety-developing-pune-pub-firing-man-shot-outside-ballr-in-kalyani-nagar-days-afte",
+      "eventKind": "incident",
+      "sourceId": "moneycontrol",
+      "title": "Developing: Pune pub firing: Man shot outside Ballr in Kalyani Nagar days after reported extortion threat",
+      "summary": "A current trusted-media report relevant to Pune District.",
+      "category": "public_safety",
+      "severity": "warning",
+      "source": "Moneycontrol",
+      "sourceTrust": "B",
+      "sources": [
+        {
+          "name": "Moneycontrol",
+          "trust": "B",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZVR6aTRxR0hOaG9uYnVyNmF0cEx2N0UxSTBSQzl3Z2R2amUyZ3luTVN3WDJIc05jQVFvUmgwMFEzNDBpTGhhd0hQS1hHLW5FcTg3WUwwRzJYYlVIeERlcmRBcm9BQTNWem5uT2tyNDZHTGlMVm5NbURsQUp2NWFMRW43V3BPa3Y3Q3JtOHRPQi1MZ3FLYzhQekNRQ3IxN2xSWUdhZ05sQTlhbzQtZjVuQUs0eFNVMDBEN0RNYjBQcENBU2NEeDQ3S2h4WGlfbGlaY0VYTzRqcS16RDd1NnJz0gHkAUFVX3lxTE1ub3lLRTRadFhWNUYzS2Zqc3NLUkQzMjMwcEZReEJINWg3Q0xEVzdia2ZYNy0yekNaNlVZcHQ0d25HeU9qWURDamMydjRXeW1NWmlaLWM2Z3NRc25PeF85NVlnZnZFSGVQWGx3cVhiLVhwQXRncFJJVHBsMmtJSGhlZ3NTSzZfVDVTVFAxaWpjbGttbUtDb1lDRTFWWXU3SWFHVmZLWTZNUXU0Q05OZkNjSGtZREZfQlBHZi11SzdVQUFNcGhXbk1FSGMwM1lQVURsR3M4aG5RbHZnWlViN3Q2d0ZTTg?oc=5",
+          "origin": ""
+        }
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZVR6aTRxR0hOaG9uYnVyNmF0cEx2N0UxSTBSQzl3Z2R2amUyZ3luTVN3WDJIc05jQVFvUmgwMFEzNDBpTGhhd0hQS1hHLW5FcTg3WUwwRzJYYlVIeERlcmRBcm9BQTNWem5uT2tyNDZHTGlMVm5NbURsQUp2NWFMRW43V3BPa3Y3Q3JtOHRPQi1MZ3FLYzhQekNRQ3IxN2xSWUdhZ05sQTlhbzQtZjVuQUs0eFNVMDBEN0RNYjBQcENBU2NEeDQ3S2h4WGlfbGlaY0VYTzRqcS16RDd1NnJz0gHkAUFVX3lxTE1ub3lLRTRadFhWNUYzS2Zqc3NLUkQzMjMwcEZReEJINWg3Q0xEVzdia2ZYNy0yekNaNlVZcHQ0d25HeU9qWURDamMydjRXeW1NWmlaLWM2Z3NRc25PeF85NVlnZnZFSGVQWGx3cVhiLVhwQXRncFJJVHBsMmtJSGhlZ3NTSzZfVDVTVFAxaWpjbGttbUtDb1lDRTFWWXU3SWFHVmZLWTZNUXU0Q05OZkNjSGtZREZfQlBHZi11SzdVQUFNcGhXbk1FSGMwM1lQVURsR3M4aG5RbHZnWlViN3Q2d0ZTTg?oc=5",
+      "talukas": [
+        "pune_city"
+      ],
+      "localities": [
+        "Kalyani Nagar"
+      ],
+      "operationalZones": [],
+      "publishedAt": "2026-12-27T01:49:22.000Z",
+      "lastUpdated": "2026-12-27T01:49:22.000Z",
+      "sourceCheckedAt": "2026-12-27T02:29:31.228Z",
+      "lastVerifiedAt": "2026-12-27T02:29:31.228Z",
+      "intelligenceGeneratedAt": "2026-12-27T02:30:09.657Z",
+      "expiresAt": "2026-12-28T13:49:22.000Z",
+      "lifecycle": "developing",
+      "confidence": "Medium",
+      "confidenceScore": 70,
+      "impact": "The incident may create an immediate safety risk in the affected area.",
+      "recommendedAction": "Avoid the area and follow police or emergency-service instructions.",
+      "affectedArea": "Kalyani Nagar",
+      "upstreamId": "google-news-c5fa3cd9",
+      "collectionProvider": "Google News RSS",
+      "discoveryOnly": true,
+      "reportedAuthority": "",
+      "alertBasis": "",
+      "discoveredAt": "2026-12-27T02:29:31.228Z",
+      "capMessageType": "",
+      "capReferences": "",
+      "coordinates": [],
+      "roadNumbers": [],
+      "geographicScope": "local",
+      "relatedEventIds": [],
+      "independentSourceCount": 1,
+      "corroboratedByIndependentSources": false
+    },
+    {
+      "id": "accident-developing-20-year-old-engineering-student-killed-as-fuel-tanker-hits-scooter-in-",
+      "eventKind": "incident",
+      "sourceId": "hindustan_times_pune",
+      "title": "Developing: 20-year-old engineering student killed as fuel tanker hits scooter in Pimpri | Hindustan Times",
+      "summary": "A current trusted-media report relevant to Pune District.",
+      "category": "accident",
+      "severity": "watch",
+      "source": "Hindustan Times Pune",
+      "sourceTrust": "B",
+      "sources": [
+        {
+          "name": "Hindustan Times Pune",
+          "trust": "B",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSTdDTjJaSEhMd1JDaXZCS1VOemE2YUg3TGx6ZGVKQjBLZVlFLTNIZlhjSjFuLUY0YUxibkpHaHJIZDFtR1h6bHpma3pQOFd0b2JyVTZrUFNFSDBxbVlrenh5d3Y2YzhNMy1QMnE0UjdEQ0h5TDg0emtkX2k1MXRlcWhERkpSX294Ym5sVTVDRkpPV1RYWWFMM1VCX1VUcjhxbjBrZjRRSmZvNFhDRzZZejdTVU11M2FNMEI5V3pGWHI3Zno4RktzeWpfRVA5MUF6a0daTTc5Mk1vZEXSAeABQVVfeXFMUFU0cExkY3YtSWhLSmlzYTlaT2lzMUdUS2dMRS1UeF9EelBsSkVDNU05WkxMMGZIWU5rSTRfQXVkUFNISGhvdzJPNzd6Sk9uOHJrOHE1T2d6OWE3Z3lyUTZiTk9Jb0c4QlFHR3VYWEZLMDFUVlluSy1HazV0dnFYSEJIOTBtbjdsSnVNUGJtVVcySkIzVHU5REE4d0N1OGFWM0VkR29OUXdlbXQtZnU3U21XZUROa2VDTndYazFMbl9XV2ZsVnFfWXdzcTkxYVhXZl90SHJFZVBlZkxjN19LdVo?oc=5",
+          "origin": ""
+        }
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSTdDTjJaSEhMd1JDaXZCS1VOemE2YUg3TGx6ZGVKQjBLZVlFLTNIZlhjSjFuLUY0YUxibkpHaHJIZDFtR1h6bHpma3pQOFd0b2JyVTZrUFNFSDBxbVlrenh5d3Y2YzhNMy1QMnE0UjdEQ0h5TDg0emtkX2k1MXRlcWhERkpSX294Ym5sVTVDRkpPV1RYWWFMM1VCX1VUcjhxbjBrZjRRSmZvNFhDRzZZejdTVU11M2FNMEI5V3pGWHI3Zno4RktzeWpfRVA5MUF6a0daTTc5Mk1vZEXSAeABQVVfeXFMUFU0cExkY3YtSWhLSmlzYTlaT2lzMUdUS2dMRS1UeF9EelBsSkVDNU05WkxMMGZIWU5rSTRfQXVkUFNISGhvdzJPNzd6Sk9uOHJrOHE1T2d6OWE3Z3lyUTZiTk9Jb0c4QlFHR3VYWEZLMDFUVlluSy1HazV0dnFYSEJIOTBtbjdsSnVNUGJtVVcySkIzVHU5REE4d0N1OGFWM0VkR29OUXdlbXQtZnU3U21XZUROa2VDTndYazFMbl9XV2ZsVnFfWXdzcTkxYVhXZl90SHJFZVBlZkxjN19LdVo?oc=5",
+      "talukas": [
+        "pcmc"
+      ],
+      "localities": [
+        "Pimpri"
+      ],
+      "operationalZones": [],
+      "publishedAt": "2026-12-27T02:11:20.000Z",
+      "lastUpdated": "2026-12-27T02:11:20.000Z",
+      "sourceCheckedAt": "2026-12-27T02:29:31.228Z",
+      "lastVerifiedAt": "2026-12-27T02:29:31.228Z",
+      "intelligenceGeneratedAt": "2026-12-27T02:30:09.657Z",
+      "expiresAt": "2026-12-30T02:11:20.000Z",
+      "lifecycle": "developing",
+      "confidence": "Medium",
+      "confidenceScore": 70,
+      "impact": "Traffic delays are likely near the incident location.",
+      "recommendedAction": "Avoid the affected stretch if possible.",
+      "affectedArea": "Pimpri",
+      "upstreamId": "google-news-cb4ff9f6",
+      "collectionProvider": "Google News RSS",
+      "discoveryOnly": true,
+      "reportedAuthority": "",
+      "alertBasis": "",
+      "discoveredAt": "2026-12-27T02:29:31.228Z",
+      "capMessageType": "",
+      "capReferences": "",
+      "coordinates": [],
+      "roadNumbers": [],
+      "geographicScope": "local",
+      "relatedEventIds": [],
+      "independentSourceCount": 1,
+      "corroboratedByIndependentSources": false
+    },
+    {
+      "id": "public-safety-developing-pune-firing-पुण्यातील-ballr-पबच्या-पार्किंगमध्ये-गोळीबार-एक-जण-जख",
       "eventKind": "incident",
       "sourceId": "lokmat",
-      "title": "Developing: पुणे पब पार्किंगबाहेर गोळीबारामागे बिश्नोई टोळीचा हात? पोलिस आयुक्त अमितेश कुमार म्हणाले...",
+      "title": "Developing: Pune Firing: पुण्यातील Ballr पबच्या पार्किंगमध्ये गोळीबार; एक जण जखमी; तरूणाच्या पायाला लागली गोळी",
       "summary": "A current trusted-media report relevant to Pune District.",
       "category": "public_safety",
       "severity": "warning",
@@ -371,37 +595,139 @@
         {
           "name": "Lokmat Pune",
           "trust": "B",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMDJ2ZmJCZXQ3RGh3V3RTVzNnMFl2ZnZpZmt0dXBzRmZsakRBRm1GTmRXRFktOFl1Mld3Skh4bmRiN1Q5eVlpTVVDaTl3X3l0MEctRkVzV0NabGlVd3NRaUhxX2JwdWVDcUVud3lqUmxiZzR0a0w3MVRZN0dKRklGdUJtQ1ppYzJmNlU2N1N4V21NVXVCdWg1VkFCUkRUSWo4WkxFVFZXOHVnTHRpR2YtNjFDUXJNYmR0SXfSAb8BQVVfeXFMUEp4cFVuMDlORWc5M1A5aTh6NGFwR1NHMlRhUzl3MFJRTndXMHpwVGNlRUtkUWwzekg5cUVVMTFtMnhEc2M1TUxYNWpMaVdXcW11U1pWR3RXOGZySl9ldlc5blJ4V21na3RTRVUyN2Q1XzBIZzFSdmRvcklOZ3VHOE9GdFdzeEhJaWhRcHFKRkVxM08zeDJFbUtDalBPdFpzeW1OX1pkUDVla0JFbFZIaDJyTXNsSWpUMXpZOGdVY0U?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSFZWeGpub2FNcWZiZ0htcU9VQzFYMmFDbGNycDZ5WkxjZG1Ia29Xa3c0Z24xNEcyTy1IMHpHckxaZzVDQzBmbU5KNFdYMU8wQk9WaFppZ2FsWkIwNE5aUU1mUk1sLUM2WnpqX19odUpqZEZnUC0zdHhQNTN2eTBrUTVHTFhKSHNPQmIyTkp4M1VVY2I4ajNkWlFfcmxBVGcySjc1NnBqTG9qdWJ5a04xV2lnY2dUenJGc0RF0gHAAUFVX3lxTE9RNzA0ZkFRUUNuOERiM2ZmSjVBLTdzaEplbjN0b2JIR25NVmZidFNMdXNqZVhGUnotQ3AwYkQ2QjE4SDFjRWx4Rl9RRVhNakFMbWd5d0E0MV82a1ZnNnhaeEFuTXZZQktRemQtLVJsbVdqc3UyMmJxd3BmZWtzS19HWGlEM1kzM1VseGNrNDlRa2JybFFNYlprQm9rRTNEQUhtOFBCTC1zbUJ3RF9KdlNVeFBIRFdSNkZSX25ZNmo2TA?oc=5",
           "origin": ""
         }
       ],
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMDJ2ZmJCZXQ3RGh3V3RTVzNnMFl2ZnZpZmt0dXBzRmZsakRBRm1GTmRXRFktOFl1Mld3Skh4bmRiN1Q5eVlpTVVDaTl3X3l0MEctRkVzV0NabGlVd3NRaUhxX2JwdWVDcUVud3lqUmxiZzR0a0w3MVRZN0dKRklGdUJtQ1ppYzJmNlU2N1N4V21NVXVCdWg1VkFCUkRUSWo4WkxFVFZXOHVnTHRpR2YtNjFDUXJNYmR0SXfSAb8BQVVfeXFMUEp4cFVuMDlORWc5M1A5aTh6NGFwR1NHMlRhUzl3MFJRTndXMHpwVGNlRUtkUWwzekg5cUVVMTFtMnhEc2M1TUxYNWpMaVdXcW11U1pWR3RXOGZySl9ldlc5blJ4V21na3RTRVUyN2Q1XzBIZzFSdmRvcklOZ3VHOE9GdFdzeEhJaWhRcHFKRkVxM08zeDJFbUtDalBPdFpzeW1OX1pkUDVla0JFbFZIaDJyTXNsSWpUMXpZOGdVY0U?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSFZWeGpub2FNcWZiZ0htcU9VQzFYMmFDbGNycDZ5WkxjZG1Ia29Xa3c0Z24xNEcyTy1IMHpHckxaZzVDQzBmbU5KNFdYMU8wQk9WaFppZ2FsWkIwNE5aUU1mUk1sLUM2WnpqX19odUpqZEZnUC0zdHhQNTN2eTBrUTVHTFhKSHNPQmIyTkp4M1VVY2I4ajNkWlFfcmxBVGcySjc1NnBqTG9qdWJ5a04xV2lnY2dUenJGc0RF0gHAAUFVX3lxTE9RNzA0ZkFRUUNuOERiM2ZmSjVBLTdzaEplbjN0b2JIR25NVmZidFNMdXNqZVhGUnotQ3AwYkQ2QjE4SDFjRWx4Rl9RRVhNakFMbWd5d0E0MV82a1ZnNnhaeEFuTXZZQktRemQtLVJsbVdqc3UyMmJxd3BmZWtzS19HWGlEM1kzM1VseGNrNDlRa2JybFFNYlprQm9rRTNEQUhtOFBCTC1zbUJ3RF9KdlNVeFBIRFdSNkZSX25ZNmo2TA?oc=5",
       "talukas": [],
       "localities": [],
       "operationalZones": [],
-      "publishedAt": "2026-12-26T19:13:00.000Z",
-      "lastUpdated": "2026-12-26T19:13:00.000Z",
-      "sourceCheckedAt": "2026-12-26T22:53:03.864Z",
-      "lastVerifiedAt": "2026-12-26T22:53:03.864Z",
-      "intelligenceGeneratedAt": "2026-12-26T22:53:45.223Z",
-      "expiresAt": "2026-12-28T07:13:00.000Z",
+      "publishedAt": "2026-12-26T17:34:00.000Z",
+      "lastUpdated": "2026-12-26T17:34:00.000Z",
+      "sourceCheckedAt": "2026-12-27T02:29:31.228Z",
+      "lastVerifiedAt": "2026-12-27T02:29:31.228Z",
+      "intelligenceGeneratedAt": "2026-12-27T02:30:09.657Z",
+      "expiresAt": "2026-12-28T05:34:00.000Z",
+      "lifecycle": "developing",
+      "confidence": "Low",
+      "confidenceScore": 43,
+      "impact": "The incident may create an immediate safety risk in the affected area.",
+      "recommendedAction": "Avoid the area and follow police or emergency-service instructions.",
+      "affectedArea": "Pune District",
+      "upstreamId": "google-news-637efa6d",
+      "collectionProvider": "Google News RSS",
+      "discoveryOnly": true,
+      "reportedAuthority": "",
+      "alertBasis": "",
+      "discoveredAt": "2026-12-27T02:29:31.228Z",
+      "capMessageType": "",
+      "capReferences": "",
+      "coordinates": [],
+      "roadNumbers": [],
+      "geographicScope": "pune_district",
+      "relatedEventIds": [],
+      "independentSourceCount": 1,
+      "corroboratedByIndependentSources": false
+    },
+    {
+      "id": "public-safety-developing-बॉलर-पबच्या-पार्किंगमध्ये-गोळीबार-करणाऱ्या-आरोपीला-४-तासांत-बेड्य",
+      "eventKind": "incident",
+      "sourceId": "lokmat",
+      "title": "Developing: बॉलर पबच्या पार्किंगमध्ये गोळीबार करणाऱ्या आरोपीला ४ तासांत बेड्या; पोलीस आणि हल्लेखोरात चकमक - Marathi News | Pune ballr pub-firing-accused-arrested-within-4-hours-after-police-encounter | Latest Pune News at Lok",
+      "summary": "A current trusted-media report relevant to Pune District.",
+      "category": "public_safety",
+      "severity": "warning",
+      "source": "Lokmat Pune",
+      "sourceTrust": "B",
+      "sources": [
+        {
+          "name": "Lokmat Pune",
+          "trust": "B",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPckRNN3ZnN21HZnpBM2JhdldYRFlla0ZUc0ZZTjFtQl96X2MyMFBWLTV4ZWU4QXpqcV92YmNQS2UyZXppYTdyY0hzRklMdEZ5SXJOby0xajlaZGJXUUZmVGNUeTloV0sybXBlQVNoaHAwTnhYMHhvUnYxVnR0ZFdZczZ1SEthSDRsekpSQXczd004SlpRYllRdXVKVkFOZXFSOEFhMUFQZ2Q?oc=5",
+          "origin": ""
+        }
+      ],
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPckRNN3ZnN21HZnpBM2JhdldYRFlla0ZUc0ZZTjFtQl96X2MyMFBWLTV4ZWU4QXpqcV92YmNQS2UyZXppYTdyY0hzRklMdEZ5SXJOby0xajlaZGJXUUZmVGNUeTloV0sybXBlQVNoaHAwTnhYMHhvUnYxVnR0ZFdZczZ1SEthSDRsekpSQXczd004SlpRYllRdXVKVkFOZXFSOEFhMUFQZ2Q?oc=5",
+      "talukas": [],
+      "localities": [],
+      "operationalZones": [],
+      "publishedAt": "2026-12-26T23:45:10.000Z",
+      "lastUpdated": "2026-12-26T23:45:10.000Z",
+      "sourceCheckedAt": "2026-12-27T02:29:31.228Z",
+      "lastVerifiedAt": "2026-12-27T02:29:31.228Z",
+      "intelligenceGeneratedAt": "2026-12-27T02:30:09.657Z",
+      "expiresAt": "2026-12-28T11:45:10.000Z",
       "lifecycle": "developing",
       "confidence": "Low",
       "confidenceScore": 50,
       "impact": "The incident may create an immediate safety risk in the affected area.",
       "recommendedAction": "Avoid the area and follow police or emergency-service instructions.",
       "affectedArea": "Pune District",
-      "upstreamId": "google-news-8a5bf881",
+      "upstreamId": "google-news-97d9b94d",
       "collectionProvider": "Google News RSS",
       "discoveryOnly": true,
       "reportedAuthority": "",
       "alertBasis": "",
-      "discoveredAt": "2026-12-26T22:53:03.864Z",
+      "discoveredAt": "2026-12-27T02:29:31.228Z",
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
       "roadNumbers": [],
       "geographicScope": "pune_district",
+      "relatedEventIds": [],
+      "independentSourceCount": 1,
+      "corroboratedByIndependentSources": false
+    },
+    {
+      "id": "flood-developing-पीडितेला-दिलेल्या-वेदनेची-किंमत-कोण-मोजणार-नसरापूर-प्रकरणातील-पीडित-चिमुक",
+      "eventKind": "incident",
+      "sourceId": "lokmat",
+      "title": "Developing: पीडितेला दिलेल्या वेदनेची किंमत कोण मोजणार? नसरापूर प्रकरणातील पीडित चिमुकलीच्या वडिलांचा संतप्त सवाल Pune Marathi News | nasrapur case update Who will pay the price for the pain inflicted on the victim? Angry",
+      "summary": "A current trusted-media report relevant to Pune District.",
+      "category": "flood",
+      "severity": "warning",
+      "source": "Lokmat Pune",
+      "sourceTrust": "B",
+      "sources": [
+        {
+          "name": "Lokmat Pune",
+          "trust": "B",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR2RmeFdGYk9Oanp2N2tWUTJlNWI3bDFacVRQazRqcmtDZVF2YzJrN0J3WXFRRDd2N25fbS1Ydl82TzlfRFVrSWh6QndILWJrRVRDVV9ZZkxPaGR0RlpybVRsSTUyelRTVVZfZFBiWTUtNGdKc2x2STlGSEFQWm56bXk2eWxDLUEtN3RBckRQOG11MWhlcmRoSA?oc=5",
+          "origin": ""
+        }
+      ],
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR2RmeFdGYk9Oanp2N2tWUTJlNWI3bDFacVRQazRqcmtDZVF2YzJrN0J3WXFRRDd2N25fbS1Ydl82TzlfRFVrSWh6QndILWJrRVRDVV9ZZkxPaGR0RlpybVRsSTUyelRTVVZfZFBiWTUtNGdKc2x2STlGSEFQWm56bXk2eWxDLUEtN3RBckRQOG11MWhlcmRoSA?oc=5",
+      "talukas": [
+        "bhor"
+      ],
+      "localities": [
+        "Nasrapur"
+      ],
+      "operationalZones": [],
+      "publishedAt": "2026-12-25T15:41:43.000Z",
+      "lastUpdated": "2026-12-25T15:41:43.000Z",
+      "sourceCheckedAt": "2026-12-27T02:29:31.228Z",
+      "lastVerifiedAt": "2026-12-27T02:29:31.228Z",
+      "intelligenceGeneratedAt": "2026-12-27T02:30:09.657Z",
+      "expiresAt": "2026-12-27T15:41:43.000Z",
+      "lifecycle": "developing",
+      "confidence": "Medium",
+      "confidenceScore": 55,
+      "impact": "This event may affect local awareness or movement.",
+      "recommendedAction": "Monitor updates and verify through official sources where needed.",
+      "affectedArea": "Nasrapur",
+      "upstreamId": "google-news-1e8b5642",
+      "collectionProvider": "Google News RSS",
+      "discoveryOnly": true,
+      "reportedAuthority": "",
+      "alertBasis": "",
+      "discoveredAt": "2026-12-27T02:29:31.228Z",
+      "capMessageType": "",
+      "capReferences": "",
+      "coordinates": [],
+      "roadNumbers": [],
+      "geographicScope": "local",
       "relatedEventIds": [],
       "independentSourceCount": 1,
       "corroboratedByIndependentSources": false
@@ -432,6 +758,54 @@
         "impact": "Traffic delays are likely near the incident location."
       },
       {
+        "id": "public-safety-developing-pune-pub-firing-man-shot-outside-ballr-in-kalyani-nagar-days-afte",
+        "category": "public_safety",
+        "severity": "warning",
+        "localities": [
+          "Kalyani Nagar"
+        ],
+        "talukas": [
+          "pune_city"
+        ],
+        "operationalZones": [],
+        "impact": "The incident may create an immediate safety risk in the affected area."
+      },
+      {
+        "id": "animal-hazard-developing-pune-seven-year-old-girl-killed-in-leopard-attack-while-playing-o",
+        "category": "animal_hazard",
+        "severity": "warning",
+        "localities": [
+          "Junnar"
+        ],
+        "talukas": [
+          "junnar"
+        ],
+        "operationalZones": [],
+        "impact": "A reported animal hazard may create a safety or rabies risk nearby."
+      },
+      {
+        "id": "accident-developing-20-year-old-engineering-student-killed-as-fuel-tanker-hits-scooter-in-",
+        "category": "accident",
+        "severity": "watch",
+        "localities": [
+          "Pimpri"
+        ],
+        "talukas": [
+          "pcmc"
+        ],
+        "operationalZones": [],
+        "impact": "Traffic delays are likely near the incident location."
+      },
+      {
+        "id": "flood-developing-pmc-plans-285-crore-riverfront-development-project-to-protect-flood-prone",
+        "category": "flood",
+        "severity": "warning",
+        "localities": [],
+        "talukas": [],
+        "operationalZones": [],
+        "impact": "This event may affect local awareness or movement."
+      },
+      {
         "id": "environmental-hazard-developing-excess-sewage-diversion-from-pashan-lake-to-baner-stp-to-b",
         "category": "environmental_hazard",
         "severity": "warning",
@@ -448,194 +822,54 @@
         "impact": "Pollution, contaminated water or hazardous waste may affect health and nearby public spaces."
       },
       {
-        "id": "public-safety-developing-पुणे-पब-पार्किंगबाहेर-गोळीबारामागे-बिश्नोई-टोळीचा-हात-पोलिस-आयुक्",
+        "id": "public-safety-developing-pune-firing-पुण्यातील-ballr-पबच्या-पार्किंगमध्ये-गोळीबार-एक-जण-जख",
         "category": "public_safety",
         "severity": "warning",
         "localities": [],
         "talukas": [],
         "operationalZones": [],
         "impact": "The incident may create an immediate safety risk in the affected area."
+      },
+      {
+        "id": "public-safety-developing-बॉलर-पबच्या-पार्किंगमध्ये-गोळीबार-करणाऱ्या-आरोपीला-४-तासांत-बेड्य",
+        "category": "public_safety",
+        "severity": "warning",
+        "localities": [],
+        "talukas": [],
+        "operationalZones": [],
+        "impact": "The incident may create an immediate safety risk in the affected area."
+      },
+      {
+        "id": "flood-developing-पीडितेला-दिलेल्या-वेदनेची-किंमत-कोण-मोजणार-नसरापूर-प्रकरणातील-पीडित-चिमुक",
+        "category": "flood",
+        "severity": "warning",
+        "localities": [
+          "Nasrapur"
+        ],
+        "talukas": [
+          "bhor"
+        ],
+        "operationalZones": [],
+        "impact": "This event may affect local awareness or movement."
       }
     ]
   },
-  "expiredEvents": [
-    {
-      "id": "structural-collapse-developing-wall-collapse-kills-two-women-workers-landowner-contractor-",
-      "eventKind": "incident",
-      "sourceId": "hindustan_times_pune",
-      "title": "Developing: Wall collapse kills two women workers; landowner, contractor held",
-      "summary": "A court has remanded the two accused arrested in connection with a compound wall collapse that claimed two lives and injured four others to police custody until Saturday",
-      "category": "structural_collapse",
-      "severity": "warning",
-      "source": "Hindustan Times Pune",
-      "sourceTrust": "B",
-      "sources": [
-        {
-          "name": "Hindustan Times Pune",
-          "trust": "B",
-          "link": "https://www.hindustantimes.com/cities/pune-news/wall-collapse-kills-two-women-workers-landowner-contractor-held-101798223916714.html",
-          "origin": ""
-        }
-      ],
-      "link": "https://www.hindustantimes.com/cities/pune-news/wall-collapse-kills-two-women-workers-landowner-contractor-held-101798223916714.html",
-      "talukas": [],
-      "localities": [],
-      "operationalZones": [],
-      "publishedAt": "2026-12-26T02:09:40.000Z",
-      "lastUpdated": "2026-12-26T02:09:40.000Z",
-      "sourceCheckedAt": "2026-12-26T22:53:03.864Z",
-      "lastVerifiedAt": "2026-12-26T22:53:03.864Z",
-      "intelligenceGeneratedAt": "2026-12-26T22:53:45.223Z",
-      "expiresAt": "2026-12-26T14:09:40.000Z",
-      "lifecycle": "expired",
-      "confidence": "Low",
-      "confidenceScore": 43,
-      "impact": "The area may remain hazardous while rescue, recovery or safety checks continue.",
-      "recommendedAction": "Avoid the immediate area and follow police, fire-service or civic instructions.",
-      "affectedArea": "",
-      "upstreamId": "",
-      "collectionProvider": "",
-      "discoveryOnly": false,
-      "reportedAuthority": "",
-      "alertBasis": "",
-      "discoveredAt": null,
-      "capMessageType": "",
-      "capReferences": "",
-      "coordinates": [],
-      "roadNumbers": [],
-      "geographicScope": "broader_area",
-      "relatedEventIds": [],
-      "independentSourceCount": 1,
-      "corroboratedByIndependentSources": false
-    },
-    {
-      "id": "fire-developing-fire-breaks-out-at-thakkar-book-near-goodluck-chowk-over-six-students-safe",
-      "eventKind": "incident",
-      "sourceId": "hindustan_times_pune",
-      "title": "Developing: Fire breaks out at Thakkar Book near Goodluck Chowk; over six students safely evacuated",
-      "summary": "Two fire tenders – one from Erandwane, and the other from Kasba fire station – were pressed into service",
-      "category": "fire",
-      "severity": "warning",
-      "source": "Hindustan Times Pune",
-      "sourceTrust": "B",
-      "sources": [
-        {
-          "name": "Hindustan Times Pune",
-          "trust": "B",
-          "link": "https://www.hindustantimes.com/cities/pune-news/fire-breaks-out-at-thakkar-book-near-goodluck-chowk-over-six-students-safely-evacuated-101798223616677.html",
-          "origin": ""
-        }
-      ],
-      "link": "https://www.hindustantimes.com/cities/pune-news/fire-breaks-out-at-thakkar-book-near-goodluck-chowk-over-six-students-safely-evacuated-101798223616677.html",
-      "talukas": [
-        "pune_city"
-      ],
-      "localities": [
-        "Erandwane"
-      ],
-      "operationalZones": [],
-      "publishedAt": "2026-12-26T02:09:00.000Z",
-      "lastUpdated": "2026-12-26T02:09:00.000Z",
-      "sourceCheckedAt": "2026-12-26T22:53:03.864Z",
-      "lastVerifiedAt": "2026-12-26T22:53:03.864Z",
-      "intelligenceGeneratedAt": "2026-12-26T22:53:45.223Z",
-      "expiresAt": "2026-12-26T14:09:00.000Z",
-      "lifecycle": "expired",
-      "confidence": "Medium",
-      "confidenceScore": 63,
-      "impact": "This event may affect local awareness or movement.",
-      "recommendedAction": "Monitor updates and verify through official sources where needed.",
-      "affectedArea": "",
-      "upstreamId": "",
-      "collectionProvider": "",
-      "discoveryOnly": false,
-      "reportedAuthority": "",
-      "alertBasis": "",
-      "discoveredAt": null,
-      "capMessageType": "",
-      "capReferences": "",
-      "coordinates": [],
-      "roadNumbers": [],
-      "geographicScope": "local",
-      "relatedEventIds": [],
-      "independentSourceCount": 1,
-      "corroboratedByIndependentSources": false
-    },
-    {
-      "id": "flood-developing-pmc-plans-285-crore-riverfront-development-project-to-protect-flood-prone",
-      "eventKind": "incident",
-      "sourceId": "hindustan_times_pune",
-      "title": "Developing: PMC plans ₹285 crore riverfront development project to protect flood-prone areas",
-      "summary": "The civic administration has decided to expedite work under stretch E6 of its river rejuvenation project, covering approximately 2.6 km between Warje and Rajaram bridge",
-      "category": "flood",
-      "severity": "warning",
-      "source": "Hindustan Times Pune",
-      "sourceTrust": "B",
-      "sources": [
-        {
-          "name": "Hindustan Times Pune",
-          "trust": "B",
-          "link": "https://www.hindustantimes.com/cities/pune-news/pmc-plans-285-crore-riverfront-development-project-to-protect-flood-prone-areas-101798222358902.html",
-          "origin": ""
-        },
-        {
-          "name": "Hindustan Times Pune",
-          "trust": "B",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQcXVIMXRlT3liTUxpTEtfZmdZZnJLOTJNdjNJQlQ0dUtjbGw3WnF1QUNXUFl2VEQ2WWpEdEVqeTZoOHp2dlFfUTRLZ3BhSVVPV041akUyS3NVMWN2d20wa29Vc2kwam5neTlUNVRtdDBmSHI1R3BoOUpVcU1FMXh5ZUZuS29VWmJWOHQwd2ZOMmFfc04ya1FZbm5hb0I2cElMM3pheWRIN282QTlwc2otbzBOTm5QaUdUWjJsZUJSZTNfZXk1WkIxNkN1U05wSm5ZZGFKNVdvTUo0Ym01WlpUWFJB0gHnAUFVX3lxTE9NV3lHQm54SGtxRmZDVXozbHk0b2htV3NTYWtkdEF6ZDdXR1RoSF82Y3VJb1Zncnh2dHhkS3d0dURwSWVQM1Q0LWs4ZjRQTkpod3lxak9RaFpRZ2wwbnFfSW5fdU8yeU1RaWdJazRPOUkyM1lTc0pES2Y3cmhjZjduQlZ3ZzRFSGxuZ1dxNkZFM25wU3EtQm9oNmFOVW4yejhoM3BZNVJ2MHhxVzFRaUNEdWJIT0RDZEw1TDFQb3lnUFZhRk9GS18taW94cnQteDVYcjRjMGk3aWRMZ2hJV0Q1T0M0MDRSNA?oc=5",
-          "origin": ""
-        }
-      ],
-      "link": "https://www.hindustantimes.com/cities/pune-news/pmc-plans-285-crore-riverfront-development-project-to-protect-flood-prone-areas-101798222358902.html",
-      "talukas": [
-        "pune_city"
-      ],
-      "localities": [
-        "Warje"
-      ],
-      "operationalZones": [],
-      "publishedAt": "2026-12-26T02:07:30.000Z",
-      "lastUpdated": "2026-12-26T02:07:30.000Z",
-      "sourceCheckedAt": "2026-12-26T22:53:03.864Z",
-      "lastVerifiedAt": "2026-12-26T22:53:03.864Z",
-      "intelligenceGeneratedAt": "2026-12-26T22:53:45.223Z",
-      "expiresAt": "2026-12-26T14:07:30.000Z",
-      "lifecycle": "expired",
-      "confidence": "Medium",
-      "confidenceScore": 63,
-      "impact": "This event may affect local awareness or movement.",
-      "recommendedAction": "Monitor updates and verify through official sources where needed.",
-      "affectedArea": "",
-      "upstreamId": "",
-      "collectionProvider": "",
-      "discoveryOnly": false,
-      "reportedAuthority": "",
-      "alertBasis": "",
-      "discoveredAt": null,
-      "capMessageType": "",
-      "capReferences": "",
-      "coordinates": [],
-      "roadNumbers": [],
-      "geographicScope": "local",
-      "relatedEventIds": [],
-      "independentSourceCount": 1,
-      "corroboratedByIndependentSources": false
-    }
-  ],
+  "expiredEvents": [],
   "sourceHealth": {
     "events": {
       "id": "event_feeds",
       "name": "Alert and incident sources",
       "type": "events",
       "status": "stale",
-      "sourceCheckedAt": "2026-12-26T22:53:03.864Z",
-      "lastSuccessfulAt": "2026-12-26T22:53:03.864Z",
+      "sourceCheckedAt": "2026-12-27T02:29:31.228Z",
+      "lastSuccessfulAt": "2026-12-27T02:29:31.228Z",
       "error": "imd_nowcast: fetch failed; ndma_sachet: NDMA SACHET returned an invalid RSS document"
     }
   },
   "environmentalContext": {
     "riverIntelligence": [],
     "seasonalIntelligence": {
-      "generatedAt": "2026-12-26T22:53:45.280Z",
+      "generatedAt": "2026-12-27T02:30:09.705Z",
       "activeSeason": "winter",
       "priorityHazards": [
         "fog",
@@ -646,7 +880,7 @@
       "advice": "Monitor fog, low visibility, cold wave and air quality."
     },
     "geographicIntelligence": {
-      "generatedAt": "2026-12-26T22:53:45.280Z",
+      "generatedAt": "2026-12-27T02:30:09.705Z",
       "model": "administrative-ui-operational-backend",
       "operationalZones": {
         "river_corridors": [
@@ -727,9 +961,10 @@
       "note": "UI remains Region → Taluka → Locality. Operational geography is used only by intelligence engines."
     },
     "criticalInfrastructure": {
-      "generatedAt": "2026-12-26T22:53:45.280Z",
+      "generatedAt": "2026-12-27T02:30:09.705Z",
       "mode": "on-demand",
       "relevantDomains": [
+        "bridges",
         "highways"
       ],
       "infrastructure": {
@@ -772,36 +1007,33 @@
         "start": "Kharadi",
         "destination": "Hinjawadi",
         "departure": "now",
-        "generatedAt": "2026-12-26T22:53:45.334Z",
+        "generatedAt": "2026-12-27T02:30:09.754Z",
         "bestRoute": {
-          "id": "kharadi-hinjawadi-nh48",
-          "label": "Kharadi to Hinjawadi via NH48",
+          "id": "kharadi-hinjawadi-pashan",
+          "label": "Kharadi to Hinjawadi via Pashan",
           "fromAliases": [
             "Kharadi",
-            "EON",
-            "World Trade Center"
+            "EON"
           ],
           "toAliases": [
             "Hinjawadi",
-            "Hinjewadi",
-            "Rajiv Gandhi Infotech Park"
+            "Hinjewadi"
           ],
           "via": [
             "Kharadi",
-            "Viman Nagar",
-            "Shivajinagar",
-            "Baner",
-            "Wakad",
+            "Yerwada",
+            "Aundh",
+            "Pashan",
+            "Mahalunge",
             "Hinjawadi"
           ],
           "operationalZones": [
-            "Pune-Ahmednagar Highway",
-            "NH48",
+            "Pashan Road",
             "IT Corridor"
           ],
-          "distanceKm": 33,
-          "baseTimeMin": 65,
-          "mapsQuery": "Kharadi to Hinjawadi via Baner Wakad",
+          "distanceKm": 36,
+          "baseTimeMin": 72,
+          "mapsQuery": "Kharadi to Hinjawadi via Pashan Mahalunge",
           "routeType": "known-corridor",
           "journeySuitability": {
             "score": 80,
@@ -819,67 +1051,14 @@
               }
             ]
           },
-          "estimatedTimeMin": 73,
+          "estimatedTimeMin": 80,
           "estimatedDelayMin": 8,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Baner%20Wakad",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Pashan%20Mahalunge",
           "rank": 1,
           "recommended": true,
-          "explanation": "Best route: Kharadi to Hinjawadi via NH48. Journey suitability is Good to Go (80/100). Estimated travel time is about 73 minutes including around 8 minutes delay. Main reason: Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT may cause delays or safety concerns."
+          "explanation": "Best route: Kharadi to Hinjawadi via Pashan. Journey suitability is Good to Go (80/100). Estimated travel time is about 80 minutes including around 8 minutes delay. Main reason: Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT may cause delays or safety concerns."
         },
         "routes": [
-          {
-            "id": "kharadi-hinjawadi-nh48",
-            "label": "Kharadi to Hinjawadi via NH48",
-            "fromAliases": [
-              "Kharadi",
-              "EON",
-              "World Trade Center"
-            ],
-            "toAliases": [
-              "Hinjawadi",
-              "Hinjewadi",
-              "Rajiv Gandhi Infotech Park"
-            ],
-            "via": [
-              "Kharadi",
-              "Viman Nagar",
-              "Shivajinagar",
-              "Baner",
-              "Wakad",
-              "Hinjawadi"
-            ],
-            "operationalZones": [
-              "Pune-Ahmednagar Highway",
-              "NH48",
-              "IT Corridor"
-            ],
-            "distanceKm": 33,
-            "baseTimeMin": 65,
-            "mapsQuery": "Kharadi to Hinjawadi via Baner Wakad",
-            "routeType": "known-corridor",
-            "journeySuitability": {
-              "score": 80,
-              "label": "Good to Go",
-              "recommendation": "Travel is generally suitable. Allow minor buffer time.",
-              "reasons": [
-                "Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT may cause delays or safety concerns."
-              ],
-              "penalties": [
-                {
-                  "eventId": "environmental-hazard-developing-excess-sewage-diversion-from-pashan-lake-to-baner-stp-to-b",
-                  "category": "environmental_hazard",
-                  "penalty": 20,
-                  "title": "Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT"
-                }
-              ]
-            },
-            "estimatedTimeMin": 73,
-            "estimatedDelayMin": 8,
-            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Baner%20Wakad",
-            "rank": 1,
-            "recommended": true,
-            "explanation": "Best route: Kharadi to Hinjawadi via NH48. Journey suitability is Good to Go (80/100). Estimated travel time is about 73 minutes including around 8 minutes delay. Main reason: Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT may cause delays or safety concerns."
-          },
           {
             "id": "kharadi-hinjawadi-pashan",
             "label": "Kharadi to Hinjawadi via Pashan",
@@ -926,9 +1105,69 @@
             "estimatedTimeMin": 80,
             "estimatedDelayMin": 8,
             "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Pashan%20Mahalunge",
+            "rank": 1,
+            "recommended": true,
+            "explanation": "Best route: Kharadi to Hinjawadi via Pashan. Journey suitability is Good to Go (80/100). Estimated travel time is about 80 minutes including around 8 minutes delay. Main reason: Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT may cause delays or safety concerns."
+          },
+          {
+            "id": "kharadi-hinjawadi-nh48",
+            "label": "Kharadi to Hinjawadi via NH48",
+            "fromAliases": [
+              "Kharadi",
+              "EON",
+              "World Trade Center"
+            ],
+            "toAliases": [
+              "Hinjawadi",
+              "Hinjewadi",
+              "Rajiv Gandhi Infotech Park"
+            ],
+            "via": [
+              "Kharadi",
+              "Viman Nagar",
+              "Shivajinagar",
+              "Baner",
+              "Wakad",
+              "Hinjawadi"
+            ],
+            "operationalZones": [
+              "Pune-Ahmednagar Highway",
+              "NH48",
+              "IT Corridor"
+            ],
+            "distanceKm": 33,
+            "baseTimeMin": 65,
+            "mapsQuery": "Kharadi to Hinjawadi via Baner Wakad",
+            "routeType": "known-corridor",
+            "journeySuitability": {
+              "score": 60,
+              "label": "Proceed with Caution",
+              "recommendation": "Proceed with caution and allow extra travel time.",
+              "reasons": [
+                "Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT may cause delays or safety concerns.",
+                "Developing: Pune pub firing: Man shot outside Ballr in Kalyani Nagar days after reported extortion threat may cause delays or safety concerns."
+              ],
+              "penalties": [
+                {
+                  "eventId": "environmental-hazard-developing-excess-sewage-diversion-from-pashan-lake-to-baner-stp-to-b",
+                  "category": "environmental_hazard",
+                  "penalty": 20,
+                  "title": "Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT"
+                },
+                {
+                  "eventId": "public-safety-developing-pune-pub-firing-man-shot-outside-ballr-in-kalyani-nagar-days-afte",
+                  "category": "public_safety",
+                  "penalty": 20,
+                  "title": "Developing: Pune pub firing: Man shot outside Ballr in Kalyani Nagar days after reported extortion threat"
+                }
+              ]
+            },
+            "estimatedTimeMin": 80,
+            "estimatedDelayMin": 15,
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Baner%20Wakad",
             "rank": 2,
             "recommended": false,
-            "explanation": "Kharadi to Hinjawadi via Pashan: Journey suitability is Good to Go (80/100). Estimated travel time is about 80 minutes including around 8 minutes delay. Main reason: Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT may cause delays or safety concerns."
+            "explanation": "Kharadi to Hinjawadi via NH48: Journey suitability is Proceed with Caution (60/100). Estimated travel time is about 80 minutes including around 15 minutes delay. Main reason: Developing: Excess sewage diversion from Pashan Lake to Baner STP to be completed in 7 days, PMC tells NGT may cause delays or safety concerns."
           }
         ]
       },
@@ -937,7 +1176,7 @@
         "start": "Pune",
         "destination": "Lonavala",
         "departure": "now",
-        "generatedAt": "2026-12-26T22:53:45.334Z",
+        "generatedAt": "2026-12-27T02:30:09.754Z",
         "bestRoute": {
           "id": "pune-lonavala-expressway",
           "label": "Pune to Lonavala via Mumbai-Pune Expressway",
@@ -1062,7 +1301,7 @@
         "start": "Swargate",
         "destination": "Sinhagad Road",
         "departure": "now",
-        "generatedAt": "2026-12-26T22:53:45.335Z",
+        "generatedAt": "2026-12-27T02:30:09.754Z",
         "bestRoute": {
           "id": "swargate-sinhagad-road",
           "label": "Swargate to Sinhagad Road",
@@ -1091,13 +1330,20 @@
           "mapsQuery": "Swargate to Sinhagad Road Dhayari",
           "routeType": "known-corridor",
           "journeySuitability": {
-            "score": 80,
-            "label": "Good to Go",
-            "recommendation": "Travel is generally suitable. Allow minor buffer time.",
+            "score": 55,
+            "label": "Consider Delaying",
+            "recommendation": "Consider delaying or checking alternate routes.",
             "reasons": [
+              "Developing: PMC plans ₹285 crore riverfront development project to protect flood-prone areas | Hindustan Times may cause delays or safety concerns.",
               "Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express may cause delays or safety concerns."
             ],
             "penalties": [
+              {
+                "eventId": "flood-developing-pmc-plans-285-crore-riverfront-development-project-to-protect-flood-prone",
+                "category": "flood",
+                "penalty": 25,
+                "title": "Developing: PMC plans ₹285 crore riverfront development project to protect flood-prone areas | Hindustan Times"
+              },
               {
                 "eventId": "accident-developing-after-fatal-delhi-bus-crash-pmpml-to-introduce-driver-monitoring-syste",
                 "category": "accident",
@@ -1106,12 +1352,12 @@
               }
             ]
           },
-          "estimatedTimeMin": 43,
-          "estimatedDelayMin": 8,
+          "estimatedTimeMin": 60,
+          "estimatedDelayMin": 25,
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Swargate%20to%20Sinhagad%20Road%20Dhayari",
           "rank": 1,
           "recommended": true,
-          "explanation": "Best route: Swargate to Sinhagad Road. Journey suitability is Good to Go (80/100). Estimated travel time is about 43 minutes including around 8 minutes delay. Main reason: Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express may cause delays or safety concerns."
+          "explanation": "Best route: Swargate to Sinhagad Road. Journey suitability is Consider Delaying (55/100). Estimated travel time is about 60 minutes including around 25 minutes delay. Main reason: Developing: PMC plans ₹285 crore riverfront development project to protect flood-prone areas | Hindustan Times may cause delays or safety concerns."
         },
         "routes": [
           {
@@ -1142,13 +1388,20 @@
             "mapsQuery": "Swargate to Sinhagad Road Dhayari",
             "routeType": "known-corridor",
             "journeySuitability": {
-              "score": 80,
-              "label": "Good to Go",
-              "recommendation": "Travel is generally suitable. Allow minor buffer time.",
+              "score": 55,
+              "label": "Consider Delaying",
+              "recommendation": "Consider delaying or checking alternate routes.",
               "reasons": [
+                "Developing: PMC plans ₹285 crore riverfront development project to protect flood-prone areas | Hindustan Times may cause delays or safety concerns.",
                 "Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express may cause delays or safety concerns."
               ],
               "penalties": [
+                {
+                  "eventId": "flood-developing-pmc-plans-285-crore-riverfront-development-project-to-protect-flood-prone",
+                  "category": "flood",
+                  "penalty": 25,
+                  "title": "Developing: PMC plans ₹285 crore riverfront development project to protect flood-prone areas | Hindustan Times"
+                },
                 {
                   "eventId": "accident-developing-after-fatal-delhi-bus-crash-pmpml-to-introduce-driver-monitoring-syste",
                   "category": "accident",
@@ -1157,12 +1410,12 @@
                 }
               ]
             },
-            "estimatedTimeMin": 43,
-            "estimatedDelayMin": 8,
+            "estimatedTimeMin": 60,
+            "estimatedDelayMin": 25,
             "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Swargate%20to%20Sinhagad%20Road%20Dhayari",
             "rank": 1,
             "recommended": true,
-            "explanation": "Best route: Swargate to Sinhagad Road. Journey suitability is Good to Go (80/100). Estimated travel time is about 43 minutes including around 8 minutes delay. Main reason: Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express may cause delays or safety concerns."
+            "explanation": "Best route: Swargate to Sinhagad Road. Journey suitability is Consider Delaying (55/100). Estimated travel time is about 60 minutes including around 25 minutes delay. Main reason: Developing: PMC plans ₹285 crore riverfront development project to protect flood-prone areas | Hindustan Times may cause delays or safety concerns."
           }
         ]
       }
