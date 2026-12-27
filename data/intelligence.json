@@ -1,11 +1,11 @@
 {
   "schemaVersion": "6.1.0",
-  "generatedAt": "2026-12-27T16:37:25.265Z",
+  "generatedAt": "2026-12-27T21:02:18.243Z",
   "status": "stale",
   "situation": {
-    "snapshot": "10 important alerts require attention.",
+    "snapshot": "9 important alerts require attention.",
     "weather": {
-      "generatedAt": "2026-12-27T16:37:25.311Z",
+      "generatedAt": "2026-12-27T21:02:18.286Z",
       "regions": {
         "pune_city": {
           "label": "Pune City",
@@ -13,17 +13,17 @@
           "longitude": 73.86876,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-27T16:36:46.284Z",
-          "observedAt": "2026-12-27T22:00:00+05:30",
-          "temp": 22.3,
+          "sourceCheckedAt": "2026-12-27T21:01:36.302Z",
+          "observedAt": "2026-12-28T02:30:00+05:30",
+          "temp": 19.5,
           "currentRain": 0,
           "rain6h": 0,
-          "rain24h": 0,
+          "rain24h": 0.1,
           "precipitationProbability": 39,
-          "wind": 6.8,
-          "gust": 6.8,
-          "humidity": 63,
-          "visibility": 10.2,
+          "wind": 4.7,
+          "gust": 4.7,
+          "humidity": 76,
+          "visibility": 8.8,
           "weatherCode": 0,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
@@ -40,17 +40,17 @@
           "longitude": 73.76471,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-27T16:36:46.284Z",
-          "observedAt": "2026-12-27T22:00:00+05:30",
-          "temp": 21.6,
+          "sourceCheckedAt": "2026-12-27T21:01:36.302Z",
+          "observedAt": "2026-12-28T02:30:00+05:30",
+          "temp": 18.5,
           "currentRain": 0,
           "rain6h": 0,
-          "rain24h": 0.3,
+          "rain24h": 0.1,
           "precipitationProbability": 16,
-          "wind": 5,
-          "gust": 5,
-          "humidity": 64,
-          "visibility": 11.3,
+          "wind": 5.4,
+          "gust": 5.4,
+          "humidity": 76,
+          "visibility": 10.1,
           "weatherCode": 0,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
@@ -67,17 +67,17 @@
           "longitude": 73.86876,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-27T16:36:46.284Z",
-          "observedAt": "2026-12-27T22:00:00+05:30",
-          "temp": 22.3,
+          "sourceCheckedAt": "2026-12-27T21:01:36.302Z",
+          "observedAt": "2026-12-28T02:30:00+05:30",
+          "temp": 19.5,
           "currentRain": 0,
           "rain6h": 0,
-          "rain24h": 0,
+          "rain24h": 0.1,
           "precipitationProbability": 39,
-          "wind": 6.8,
-          "gust": 6.8,
-          "humidity": 63,
-          "visibility": 10.2,
+          "wind": 4.7,
+          "gust": 4.7,
+          "humidity": 76,
+          "visibility": 8.8,
           "weatherCode": 0,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
@@ -94,17 +94,17 @@
           "longitude": 73.51617,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-27T16:36:46.284Z",
-          "observedAt": "2026-12-27T22:00:00+05:30",
-          "temp": 19.9,
+          "sourceCheckedAt": "2026-12-27T21:01:36.302Z",
+          "observedAt": "2026-12-28T02:30:00+05:30",
+          "temp": 18.6,
           "currentRain": 0,
           "rain6h": 0,
-          "rain24h": 0.7,
+          "rain24h": 0,
           "precipitationProbability": 27,
-          "wind": 7.6,
-          "gust": 7.6,
-          "humidity": 73,
-          "visibility": 11.1,
+          "wind": 6.8,
+          "gust": 6.8,
+          "humidity": 86,
+          "visibility": 8.3,
           "weatherCode": 0,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
@@ -121,17 +121,17 @@
           "longitude": 73.451324,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2026-12-27T16:36:46.284Z",
-          "observedAt": "2026-12-27T22:00:00+05:30",
-          "temp": 19.4,
+          "sourceCheckedAt": "2026-12-27T21:01:36.302Z",
+          "observedAt": "2026-12-28T02:30:00+05:30",
+          "temp": 18,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 31,
-          "wind": 13,
-          "gust": 13,
-          "humidity": 61,
-          "visibility": 10.4,
+          "wind": 8.3,
+          "gust": 8.3,
+          "humidity": 84,
+          "visibility": 9.1,
           "weatherCode": 0,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
@@ -146,71 +146,16 @@
     },
     "changes": [],
     "environmentalImpact": {
-      "generatedAt": "2026-12-27T16:37:25.312Z",
+      "generatedAt": "2026-12-27T21:02:18.287Z",
       "riskLevel": "Normal",
       "impacts": [
-        "5 active transport-related event(s) may affect travel."
+        "4 active transport-related event(s) may affect travel."
       ],
-      "citizenSummary": "5 active transport-related event(s) may affect travel.",
+      "citizenSummary": "4 active transport-related event(s) may affect travel.",
       "seasonalContext": "winter"
     }
   },
   "alerts": [
-    {
-      "id": "public-safety-developing-pune-pub-firing-suspect-injured-in-exchange-of-fire-held-after-4-",
-      "eventKind": "alert",
-      "sourceId": "indian_express_pune",
-      "title": "Developing: Pune pub-firing suspect injured in exchange of fire, held after 4-hour drone search - The Indian Express",
-      "summary": "Pune pub-firing suspect injured in exchange of fire, held after 4-hour drone search &nbsp;&nbsp; The Indian Express Multiple independent trusted media sources report this. Official confirmation is not yet available.",
-      "category": "public_safety",
-      "severity": "warning",
-      "source": "Indian Express Pune (via Google News index)",
-      "sourceTrust": "B",
-      "sources": [
-        {
-          "name": "Indian Express Pune (via Google News index)",
-          "trust": "B",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQV8xeUVfS3JZZTUtSkFQamE4Um52ZUZxTnNlMi1vd0Y5Q2UxdzBXRTgwa3hiSlp3NVJtVmpWMHlZRUFZdXQ1al9QY2J1UG9qcGk3TzkxZ3RRbDhndEN1dTc2am94ZjFQZUVGM0g1d183ZHdyenJhVlhmcWRVRDdaTTJYSmQ4LV9NYVJrNWNSMS03OTh3eUh0WVA5T3ZDRU9tWWfSAagBQVVfeXFMTW1NLTFJUUMtNTNzb2duczNUbVdrZlRLeFdCNzZobFFaSWkyRGFySVhCdHBUSnZKalhJMVlBdXIxQjlyTFdFRWNqNDhUVUVwY0JzSzVPeXplenhjdkF0Tl9tRXh4aVRxVndJUU42UjQzZURrSS01WkNnQ051NXRDcHpwNk4xSklNMldyYmo0ZWUyS2d4eGZodFJXT3ZYVkRFdFhwTWdLa1hL?oc=5",
-          "origin": ""
-        },
-        {
-          "name": "Indian Express Pune",
-          "trust": "B",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQV8xeUVfS3JZZTUtSkFQamE4Um52ZUZxTnNlMi1vd0Y5Q2UxdzBXRTgwa3hiSlp3NVJtVmpWMHlZRUFZdXQ1al9QY2J1UG9qcGk3TzkxZ3RRbDhndEN1dTc2am94ZjFQZUVGM0g1d183ZHdyenJhVlhmcWRVRDdaTTJYSmQ4LV9NYVJrNWNSMS03OTh3eUh0WVA5T3ZDRU9tWWfSAagBQVVfeXFMTW1NLTFJUUMtNTNzb2duczNUbVdrZlRLeFdCNzZobFFaSWkyRGFySVhCdHBUSnZKalhJMVlBdXIxQjlyTFdFRWNqNDhUVUVwY0JzSzVPeXplenhjdkF0Tl9tRXh4aVRxVndJUU42UjQzZURrSS01WkNnQ051NXRDcHpwNk4xSklNMldyYmo0ZWUyS2d4eGZodFJXT3ZYVkRFdFhwTWdLa1hL?oc=5",
-          "origin": ""
-        }
-      ],
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQV8xeUVfS3JZZTUtSkFQamE4Um52ZUZxTnNlMi1vd0Y5Q2UxdzBXRTgwa3hiSlp3NVJtVmpWMHlZRUFZdXQ1al9QY2J1UG9qcGk3TzkxZ3RRbDhndEN1dTc2am94ZjFQZUVGM0g1d183ZHdyenJhVlhmcWRVRDdaTTJYSmQ4LV9NYVJrNWNSMS03OTh3eUh0WVA5T3ZDRU9tWWfSAagBQVVfeXFMTW1NLTFJUUMtNTNzb2duczNUbVdrZlRLeFdCNzZobFFaSWkyRGFySVhCdHBUSnZKalhJMVlBdXIxQjlyTFdFRWNqNDhUVUVwY0JzSzVPeXplenhjdkF0Tl9tRXh4aVRxVndJUU42UjQzZURrSS01WkNnQ051NXRDcHpwNk4xSklNMldyYmo0ZWUyS2d4eGZodFJXT3ZYVkRFdFhwTWdLa1hL?oc=5",
-      "talukas": [],
-      "localities": [],
-      "operationalZones": [],
-      "publishedAt": "2026-12-27T04:57:58.000Z",
-      "lastUpdated": "2026-12-27T04:57:58.000Z",
-      "sourceCheckedAt": "2026-12-27T16:36:47.743Z",
-      "lastVerifiedAt": "2026-12-27T16:36:47.743Z",
-      "intelligenceGeneratedAt": "2026-12-27T16:37:25.265Z",
-      "expiresAt": "2026-12-27T16:57:58.000Z",
-      "lifecycle": "developing",
-      "confidence": "Medium",
-      "confidenceScore": 63,
-      "impact": "The incident may create an immediate safety risk in the affected area.",
-      "recommendedAction": "Avoid the area and follow police or emergency-service instructions.",
-      "affectedArea": "",
-      "upstreamId": "",
-      "collectionProvider": "Google News RSS publisher index",
-      "discoveryOnly": false,
-      "reportedAuthority": "",
-      "alertBasis": "media_corroborated",
-      "discoveredAt": null,
-      "capMessageType": "",
-      "capReferences": "",
-      "coordinates": [],
-      "roadNumbers": [],
-      "geographicScope": "broader_area",
-      "relatedEventIds": [],
-      "independentSourceCount": 2,
-      "corroboratedByIndependentSources": true
-    },
     {
       "id": "public-safety-developing-pune-pub-firing-one-injured-after-gunshots-fired-outside-pub-in-k",
       "eventKind": "alert",
@@ -239,6 +184,12 @@
           "trust": "B",
           "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVE80Nms3UG9jWmtwTDhUVWRla3NMLUpxOEdEeTN5b2l1NmQ1Z3JXa2IzUkZwdTJXNUdtQTRXeWFUeDB6VUllVXZqaTZGTmsyVlU2Y2x2Mk0yMW9Za1dLdTQyTzc3Zk55YTZHa3d3WVBRWlFrM2g5b180NndDaERzaWd6T2l3ZjU3WEE2dUJ1dGxLZ3J0ZHlUWHJFWFVYRWNlbm1fQlNCTU5TekpSS1M4NERRWll5VTRiN0R5UUZmOFJyN05OazNDOS11WUhOajFzSkMxdzE3b0FlaDg?oc=5",
           "origin": "ani"
+        },
+        {
+          "name": "Mid-day",
+          "trust": "B",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZWNtbDZBY2dUUkgxMDRFczEtcUJpdjNhTGlZcjlsVFZ5dFVqWS1kcmNMQmpZVGI2WFpVX2dJeG9Hci0zNmEzbDkxR2JIOHFKZXdnODE5bWhwZ2ZJSXdQRzdTWTBaOHpQRk5NT2xVeE1DekhVS2cyZDRiQjN5b3FNNzdMREd1S0NiSldfdS1ZbFhTY1JYSmR2eVdWUmE5TmpleUZycjFIS1d2SGVtMzRzZ1ZXWW5qWEhaTjhsM0lSMkV4a2pzZGYzeTUwdGpibmZCdjhfY0pUdDgyVW95dXhj?oc=5",
+          "origin": ""
         }
       ],
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVGVVSUNyeU5nbTZVb3l1dkFfdHhOUHpxXy1lS0ZxTnFNOW5Qd2NxOU5QVS1Yd1ItR3dFTm42Q0h3U2pmWnluTkx1SzRXTlgwVG9YaGgzVGxhZlktZVd0M09nOHREUlk3c2cwT253LTVfdVE2Rkkxc3dQTEduOWRMaGM5WmlFeElyOFVQUmlJSUhibThPSnRaUHFHb3Q4WnRnT0l3N3FIRnY5STYteTlUZk4tNDNOMklWQ2otdmZ0MGRkWHZ4Y0JhVA?oc=5",
@@ -251,13 +202,13 @@
       "operationalZones": [],
       "publishedAt": "2026-12-27T02:35:09.000Z",
       "lastUpdated": "2026-12-27T02:35:09.000Z",
-      "sourceCheckedAt": "2026-12-27T16:36:47.743Z",
-      "lastVerifiedAt": "2026-12-27T16:36:47.743Z",
-      "intelligenceGeneratedAt": "2026-12-27T16:37:25.265Z",
+      "sourceCheckedAt": "2026-12-27T21:01:36.452Z",
+      "lastVerifiedAt": "2026-12-27T21:01:36.452Z",
+      "intelligenceGeneratedAt": "2026-12-27T21:02:18.243Z",
       "expiresAt": "2026-12-28T14:35:09.000Z",
       "lifecycle": "developing",
       "confidence": "High",
-      "confidenceScore": 91,
+      "confidenceScore": 95,
       "impact": "The incident may create an immediate safety risk in the affected area.",
       "recommendedAction": "Avoid the area and follow police or emergency-service instructions.",
       "affectedArea": "Kalyani Nagar",
@@ -266,7 +217,7 @@
       "discoveryOnly": true,
       "reportedAuthority": "",
       "alertBasis": "media_corroborated",
-      "discoveredAt": "2026-12-27T16:36:47.743Z",
+      "discoveredAt": "2026-12-27T21:01:36.452Z",
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
@@ -274,66 +225,74 @@
       "geographicScope": "local",
       "relatedEventIds": [
         "public-safety-developing-pune-pub-firing-man-shot-outside-ballr-in-kalyani-nagar-days-afte",
-        "public-safety-developing-one-injured-in-firing-outside-pune-pub-police-deploy-teams-to-ide"
+        "public-safety-developing-one-injured-in-firing-outside-pune-pub-police-deploy-teams-to-ide",
+        "public-safety-developing-pune-pub-firing-police-suspect-organised-crime-syndicate-behind-s"
       ],
-      "independentSourceCount": 3,
+      "independentSourceCount": 4,
       "corroboratedByIndependentSources": true
     },
     {
-      "id": "public-safety-developing-pune-pub-firing-suspect-linked-to-organised-crime-syndicate-held-",
+      "id": "public-safety-developing-pune-pub-firing-suspect-injured-in-exchange-of-fire-held-after-4-",
       "eventKind": "alert",
-      "sourceId": "mid_day",
-      "title": "Developing: Pune pub firing: Suspect linked to organised crime syndicate held after exchange of fire",
+      "sourceId": "indian_express_pune",
+      "title": "Developing: Pune pub-firing suspect injured in exchange of fire, held after 4-hour drone search",
       "summary": "A current trusted-media report relevant to Pune District. Multiple independent trusted media sources report this. Official confirmation is not yet available.",
       "category": "public_safety",
       "severity": "warning",
-      "source": "Mid-day",
+      "source": "Indian Express Pune",
       "sourceTrust": "B",
       "sources": [
+        {
+          "name": "Indian Express Pune",
+          "trust": "B",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQV8xeUVfS3JZZTUtSkFQamE4Um52ZUZxTnNlMi1vd0Y5Q2UxdzBXRTgwa3hiSlp3NVJtVmpWMHlZRUFZdXQ1al9QY2J1UG9qcGk3TzkxZ3RRbDhndEN1dTc2am94ZjFQZUVGM0g1d183ZHdyenJhVlhmcWRVRDdaTTJYSmQ4LV9NYVJrNWNSMS03OTh3eUh0WVA5T3ZDRU9tWWfSAagBQVVfeXFMTW1NLTFJUUMtNTNzb2duczNUbVdrZlRLeFdCNzZobFFaSWkyRGFySVhCdHBUSnZKalhJMVlBdXIxQjlyTFdFRWNqNDhUVUVwY0JzSzVPeXplenhjdkF0Tl9tRXh4aVRxVndJUU42UjQzZURrSS01WkNnQ051NXRDcHpwNk4xSklNMldyYmo0ZWUyS2d4eGZodFJXT3ZYVkRFdFhwTWdLa1hL?oc=5",
+          "origin": ""
+        },
+        {
+          "name": "Hindustan Times Pune",
+          "trust": "B",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaUJMODVxQm54ZzczbG5MRGtwWU95OGpObWlNUTlMbTdCamdUQWoyMUxOS1lKRkxBMzd3b0g2WlJSOGZyR2ZhMlotZURTNVcxSk1CTUsxbmdSbjFrUHRmQU9lcVpzUmoxVnNwd2xBTzJsbGlGQmdFTl9QUjFfcVQ3SUhGVlFDSkdDYk9qUjRnSjh5dlBtVGFSTjdvbDRYdm5ka1BHcjkxWVlJQXFORFNlSE5JQTBFOEpuWjZxMlhqdXdVeWpXLUNfcE0xcjVPX0ktSTd1dl9nS0JMYWtubG00VdIB5gFBVV95cUxPTjdPaDNmc19UMDB3OWhuSV9KeDQ0RmZZREtINWlZNUo5ei1HLXNORTFUUEYyNTNENVg3aGZJcGN5bTZUdEtBQllSbDl5Q3E3TFY5czNpZ2dFVWpKbXR2cWIzd1AtOEhVYlI4dWNOWWVUNnBnR3U4czROcUoyMFNWODFIWFRmcmJxMUlqMkFTay1NT0xlX1pTaElRRXBRQ1BfaDMzcjd3dno0TlMtRC1VTkYtVkZqOVF3ZGJYZG9QcTVsRzRSQ1RhakJOc1V6V3VNRmkxM3M4WkpfWVJ4M1hfbjdxYjloQQ?oc=5",
+          "origin": ""
+        },
         {
           "name": "Mid-day",
           "trust": "B",
           "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbWM3NWJkSUstajV0WWMxejdFSkZOQ25XM2wyUmwySFpBZ1lBb2lGcVJtNlAxRDR6SXdqOWdfZ2VKY2tjSEdXdXAzX1pLNjltSmFxeEUwR0NlMU9nNnBlQ19sWUNzVm94NHlPN052MVJncnI5U0tpeXlpNHNlZ1NSNkh6OWhxdUdKejlWdkVtU3JxNEhZckFvbDVSTVBpMXY0Szc1Ti1STDAtYWtBVXpsWXlRNEp2ZWhxVTdHMDd1ekI5d2JQY0tpWG1ydmNjVzFnTF93?oc=5",
           "origin": ""
-        },
-        {
-          "name": "ThePrint",
-          "trust": "B",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSVJqSmF4NzBCaE9xNGs0Q1ZYLVdEel9VSlNJdk80amFXYjFHbnB3QzhEQk50TEpzeFpKb25sTkJKaFBEaHVUcVc4NHJFa3JGZjFmRHl1MmZwOERodmYyV19SbGlHX2RzYjNoTG5XTGs1QXZ2bnZDQ05FQUhVLTlIbldUN3l3cmNsOEdhSzk5SG4zUmxBbUVMZDdJczVoRzJ6bjlXZ05OcEpnT2Vta1kyTWJnY9IBuAFBVV95cUxPdG9uU0dhZVJKWTlYeTl3QklVcmRsYU5Qdmo5UTY5V3NjbXdpVjJsclJyOTMtMHRoVWhwU25YMmVYS283ZVBhVDd0cHdTdDJJMVlqaXFQNTlocjRfb3lwZnNTZ1B0Z1BtRDBGUE95X3VMem9jZDlCdllNREw5aHlkTkpiZGpzUnMwSWVaaE9oblZ5cFpzTlU0WHFuaTROTVdWRDhJYkUxUUtGR0I1QjZLSmZ6VHJPNGhX?oc=5",
-          "origin": ""
         }
       ],
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbWM3NWJkSUstajV0WWMxejdFSkZOQ25XM2wyUmwySFpBZ1lBb2lGcVJtNlAxRDR6SXdqOWdfZ2VKY2tjSEdXdXAzX1pLNjltSmFxeEUwR0NlMU9nNnBlQ19sWUNzVm94NHlPN052MVJncnI5U0tpeXlpNHNlZ1NSNkh6OWhxdUdKejlWdkVtU3JxNEhZckFvbDVSTVBpMXY0Szc1Ti1STDAtYWtBVXpsWXlRNEp2ZWhxVTdHMDd1ekI5d2JQY0tpWG1ydmNjVzFnTF93?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQV8xeUVfS3JZZTUtSkFQamE4Um52ZUZxTnNlMi1vd0Y5Q2UxdzBXRTgwa3hiSlp3NVJtVmpWMHlZRUFZdXQ1al9QY2J1UG9qcGk3TzkxZ3RRbDhndEN1dTc2am94ZjFQZUVGM0g1d183ZHdyenJhVlhmcWRVRDdaTTJYSmQ4LV9NYVJrNWNSMS03OTh3eUh0WVA5T3ZDRU9tWWfSAagBQVVfeXFMTW1NLTFJUUMtNTNzb2duczNUbVdrZlRLeFdCNzZobFFaSWkyRGFySVhCdHBUSnZKalhJMVlBdXIxQjlyTFdFRWNqNDhUVUVwY0JzSzVPeXplenhjdkF0Tl9tRXh4aVRxVndJUU42UjQzZURrSS01WkNnQ051NXRDcHpwNk4xSklNMldyYmo0ZWUyS2d4eGZodFJXT3ZYVkRFdFhwTWdLa1hL?oc=5",
       "talukas": [],
       "localities": [],
       "operationalZones": [],
-      "publishedAt": "2026-12-27T05:00:00.000Z",
-      "lastUpdated": "2026-12-27T05:00:00.000Z",
-      "sourceCheckedAt": "2026-12-27T16:36:47.743Z",
-      "lastVerifiedAt": "2026-12-27T16:36:47.743Z",
-      "intelligenceGeneratedAt": "2026-12-27T16:37:25.265Z",
-      "expiresAt": "2026-12-28T17:00:00.000Z",
+      "publishedAt": "2026-12-27T04:57:58.000Z",
+      "lastUpdated": "2026-12-27T04:57:58.000Z",
+      "sourceCheckedAt": "2026-12-27T21:01:36.452Z",
+      "lastVerifiedAt": "2026-12-27T21:01:36.452Z",
+      "intelligenceGeneratedAt": "2026-12-27T21:02:18.243Z",
+      "expiresAt": "2026-12-28T16:57:58.000Z",
       "lifecycle": "developing",
       "confidence": "Medium",
-      "confidenceScore": 63,
+      "confidenceScore": 71,
       "impact": "The incident may create an immediate safety risk in the affected area.",
       "recommendedAction": "Avoid the area and follow police or emergency-service instructions.",
       "affectedArea": "Pune District",
-      "upstreamId": "google-news-914013a7",
+      "upstreamId": "google-news-aab30a2d",
       "collectionProvider": "Google News RSS",
       "discoveryOnly": true,
       "reportedAuthority": "",
       "alertBasis": "media_corroborated",
-      "discoveredAt": "2026-12-27T16:36:47.743Z",
+      "discoveredAt": "2026-12-27T21:01:36.452Z",
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
       "roadNumbers": [],
       "geographicScope": "pune_district",
       "relatedEventIds": [
-        "public-safety-developing-pune-pub-firing-suspect-held-within-4-hours-after-exchange-of-fir"
+        "public-safety-developing-pune-pub-firing-suspect-held-within-4-hours-after-exchange-of-fir",
+        "public-safety-developing-pune-pub-firing-suspect-linked-to-organised-crime-syndicate-held-"
       ],
-      "independentSourceCount": 2,
+      "independentSourceCount": 3,
       "corroboratedByIndependentSources": true
     },
     {
@@ -360,9 +319,9 @@
       "operationalZones": [],
       "publishedAt": "2026-12-27T03:30:00.000Z",
       "lastUpdated": "2026-12-27T03:30:00.000Z",
-      "sourceCheckedAt": "2026-12-27T16:36:47.743Z",
-      "lastVerifiedAt": "2026-12-27T16:36:47.743Z",
-      "intelligenceGeneratedAt": "2026-12-27T16:37:25.265Z",
+      "sourceCheckedAt": "2026-12-27T21:01:36.452Z",
+      "lastVerifiedAt": "2026-12-27T21:01:36.452Z",
+      "intelligenceGeneratedAt": "2026-12-27T21:02:18.243Z",
       "expiresAt": "2026-12-28T15:30:00.000Z",
       "lifecycle": "developing",
       "confidence": "Low",
@@ -375,7 +334,7 @@
       "discoveryOnly": true,
       "reportedAuthority": "Pune Police",
       "alertBasis": "trusted_media_attributed_official",
-      "discoveredAt": "2026-12-27T16:36:47.743Z",
+      "discoveredAt": "2026-12-27T21:01:36.452Z",
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
@@ -409,9 +368,9 @@
       "operationalZones": [],
       "publishedAt": "2026-12-27T04:27:55.000Z",
       "lastUpdated": "2026-12-27T04:27:55.000Z",
-      "sourceCheckedAt": "2026-12-27T16:36:47.743Z",
-      "lastVerifiedAt": "2026-12-27T16:36:47.743Z",
-      "intelligenceGeneratedAt": "2026-12-27T16:37:25.265Z",
+      "sourceCheckedAt": "2026-12-27T21:01:36.452Z",
+      "lastVerifiedAt": "2026-12-27T21:01:36.452Z",
+      "intelligenceGeneratedAt": "2026-12-27T21:02:18.243Z",
       "expiresAt": "2026-12-28T16:27:55.000Z",
       "lifecycle": "developing",
       "confidence": "Low",
@@ -424,7 +383,7 @@
       "discoveryOnly": true,
       "reportedAuthority": "Pune Police",
       "alertBasis": "trusted_media_attributed_official",
-      "discoveredAt": "2026-12-27T16:36:47.743Z",
+      "discoveredAt": "2026-12-27T21:01:36.452Z",
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
@@ -458,9 +417,9 @@
       "operationalZones": [],
       "publishedAt": "2026-12-26T02:07:30.000Z",
       "lastUpdated": "2026-12-26T02:07:30.000Z",
-      "sourceCheckedAt": "2026-12-27T16:36:47.743Z",
-      "lastVerifiedAt": "2026-12-27T16:36:47.743Z",
-      "intelligenceGeneratedAt": "2026-12-27T16:37:25.265Z",
+      "sourceCheckedAt": "2026-12-27T21:01:36.452Z",
+      "lastVerifiedAt": "2026-12-27T21:01:36.452Z",
+      "intelligenceGeneratedAt": "2026-12-27T21:02:18.243Z",
       "expiresAt": "2026-12-28T02:07:30.000Z",
       "lifecycle": "developing",
       "confidence": "Low",
@@ -473,7 +432,7 @@
       "discoveryOnly": true,
       "reportedAuthority": "Pune Municipal Corporation",
       "alertBasis": "trusted_media_attributed_official",
-      "discoveredAt": "2026-12-27T16:36:47.743Z",
+      "discoveredAt": "2026-12-27T21:01:36.452Z",
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
@@ -485,110 +444,6 @@
     }
   ],
   "incidents": [
-    {
-      "id": "accident-developing-after-fatal-delhi-bus-crash-pmpml-to-introduce-driver-monitoring-syste",
-      "eventKind": "incident",
-      "sourceId": "indian_express_pune",
-      "title": "Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express",
-      "summary": "After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses &nbsp;&nbsp; The Indian Express",
-      "category": "accident",
-      "severity": "watch",
-      "source": "Indian Express Pune (via Google News index)",
-      "sourceTrust": "B",
-      "sources": [
-        {
-          "name": "Indian Express Pune (via Google News index)",
-          "trust": "B",
-          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTnZlVzJhcFhKMWw5VE9KZ1ZSay1zYU9xMS1OYjVNbkRLX3B4OTJ2V1lILWg3cHQtV1hfcHVRUk5FTHgzaG9vNE1leWxZVW9FMm9WQy12ejUtMjRxQW0zczc1N2xhSGM5RkJYbzRPZ0FBTkdjbkdSM1g4OTNwbC01ZEtSajl4TFZEckV0OWxLXzkweWJqV0YyRXhLVDRQUTBFZ1hlVFBrZ1VUZ1NKaURYb3hPNk5xNXg1bkVVaEFIZTc4MzlkOHFXU1Fya0hWYnJOR3hIZzN4ZmUwUDVCdE1aeUg0ZS1ma2hjOWJ0SWYtUW1aSVRiS2hTTmZR0gGAAkFVX3lxTE9nNWU1cXhhUld2bWdPdlZWdWtOX1FfXzRlbTZwMmVqa2FGTGlKbEdMM3VlUE1KeDd4VkdXUThHRVRIZzJrcGY0NTJmVmsyM1EzWnQtbXhwSnloX3k3MS12TmJuWkU4UUFUVUQ4bWxfUHM5VnVUYm9jSDVGb2kzanJLeUs0NExIU1AyNWVDR0Nxc3o2eTc0M3hQVUFhUGdST3BVMERjMUZwTThJajRFMHF2SVlQY056TURRT0VKczZFa1lTTi1rMFg4bTR3ckFvaTBkbjZISjVoTUdFR3ZHU1lNbG9HX0MwRTRBZ3llQjhZaWlzNVIzRkQxYm1QazlHMlM?oc=5",
-          "origin": ""
-        }
-      ],
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTnZlVzJhcFhKMWw5VE9KZ1ZSay1zYU9xMS1OYjVNbkRLX3B4OTJ2V1lILWg3cHQtV1hfcHVRUk5FTHgzaG9vNE1leWxZVW9FMm9WQy12ejUtMjRxQW0zczc1N2xhSGM5RkJYbzRPZ0FBTkdjbkdSM1g4OTNwbC01ZEtSajl4TFZEckV0OWxLXzkweWJqV0YyRXhLVDRQUTBFZ1hlVFBrZ1VUZ1NKaURYb3hPNk5xNXg1bkVVaEFIZTc4MzlkOHFXU1Fya0hWYnJOR3hIZzN4ZmUwUDVCdE1aeUg0ZS1ma2hjOWJ0SWYtUW1aSVRiS2hTTmZR0gGAAkFVX3lxTE9nNWU1cXhhUld2bWdPdlZWdWtOX1FfXzRlbTZwMmVqa2FGTGlKbEdMM3VlUE1KeDd4VkdXUThHRVRIZzJrcGY0NTJmVmsyM1EzWnQtbXhwSnloX3k3MS12TmJuWkU4UUFUVUQ4bWxfUHM5VnVUYm9jSDVGb2kzanJLeUs0NExIU1AyNWVDR0Nxc3o2eTc0M3hQVUFhUGdST3BVMERjMUZwTThJajRFMHF2SVlQY056TURRT0VKczZFa1lTTi1rMFg4bTR3ckFvaTBkbjZISjVoTUdFR3ZHU1lNbG9HX0MwRTRBZ3llQjhZaWlzNVIzRkQxYm1QazlHMlM?oc=5",
-      "talukas": [],
-      "localities": [],
-      "operationalZones": [],
-      "publishedAt": "2026-12-26T16:54:23.000Z",
-      "lastUpdated": "2026-12-26T16:54:23.000Z",
-      "sourceCheckedAt": "2026-12-27T16:36:47.743Z",
-      "lastVerifiedAt": "2026-12-27T16:36:47.743Z",
-      "intelligenceGeneratedAt": "2026-12-27T16:37:25.265Z",
-      "expiresAt": "2026-12-27T16:54:23.000Z",
-      "lifecycle": "developing",
-      "confidence": "Low",
-      "confidenceScore": 43,
-      "impact": "Traffic delays are likely near the incident location.",
-      "recommendedAction": "Avoid the affected stretch if possible.",
-      "affectedArea": "",
-      "upstreamId": "",
-      "collectionProvider": "Google News RSS publisher index",
-      "discoveryOnly": false,
-      "reportedAuthority": "",
-      "alertBasis": "",
-      "discoveredAt": null,
-      "capMessageType": "",
-      "capReferences": "",
-      "coordinates": [],
-      "roadNumbers": [],
-      "geographicScope": "broader_area",
-      "relatedEventIds": [],
-      "independentSourceCount": 1,
-      "corroboratedByIndependentSources": false
-    },
-    {
-      "id": "public-safety-developing-pune-baller-pub-firing-suspect-shot-on-leg-in-police-encounter-he",
-      "eventKind": "incident",
-      "sourceId": "hindustan_times_pune",
-      "title": "Developing: Pune Baller pub firing suspect shot on leg in police encounter; held",
-      "summary": "The accused is undergoing treatment at Sassoon General Hospital after being taken into custody by the police",
-      "category": "public_safety",
-      "severity": "warning",
-      "source": "Hindustan Times Pune",
-      "sourceTrust": "B",
-      "sources": [
-        {
-          "name": "Hindustan Times Pune",
-          "trust": "B",
-          "link": "https://www.hindustantimes.com/cities/pune-news/pune-baller-pub-firing-suspect-shot-on-leg-in-police-encounter-held-101798360150106.html",
-          "origin": ""
-        },
-        {
-          "name": "Hindustan Times Pune",
-          "trust": "B",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNC1JdnVodnV4THBHZmQ4bzFrbEdjLXFveTdyY21PamVzeTRldEx1SzhrbHZNVS00ZGJOSC1Sb19oUkw5TUVkYmI1cWFKczIxUVBwOGhUTW0tSXV4ZzlDTVZRZTEyU0cyUlhBYVJEbXpJNzRNN3hPVHZLNWVaY0N1MER0Z3QzSzVjdk0zTEJ5N3V6VzFQdExIRzBXNEJRX3hnVW1SVVhvY18xbkhfcTJCcnhmVDlIdjN5anJsTUQ5el95b3FKQ1dqUFBXcW03c1ZiR2fSAdcBQVVfeXFMUGJCQnZkaVItdExXNFlvOHktS3ZZcjlpRlYycnU3TXB3MFRBdFl3bU95SDdKX0o4VGxLZGFaX0p5UEhJdEViSWlfU0pxTUY5Y0pwQ3ZJUWg4WWV3enF4blpjQ05FZkpGMEdVcTd0dFZLekpaOFlHd05sVFluMWtLZFA5eFNrMFUybFRkT1U5UXBILWJHVTZWNnhYazhaMGU2ejl3UU9CRkhDRThJTFk2UW94UnFmeWVRVllESXVOWFVDT1VDcWZHNzdub3ZGWWJXWV9mZDZSX1E?oc=5",
-          "origin": ""
-        }
-      ],
-      "link": "https://www.hindustantimes.com/cities/pune-news/pune-baller-pub-firing-suspect-shot-on-leg-in-police-encounter-held-101798360150106.html",
-      "talukas": [],
-      "localities": [],
-      "operationalZones": [],
-      "publishedAt": "2026-12-27T08:29:09.000Z",
-      "lastUpdated": "2026-12-27T08:29:09.000Z",
-      "sourceCheckedAt": "2026-12-27T16:36:47.743Z",
-      "lastVerifiedAt": "2026-12-27T16:36:47.743Z",
-      "intelligenceGeneratedAt": "2026-12-27T16:37:25.265Z",
-      "expiresAt": "2026-12-27T20:29:09.000Z",
-      "lifecycle": "developing",
-      "confidence": "Low",
-      "confidenceScore": 43,
-      "impact": "The incident may create an immediate safety risk in the affected area.",
-      "recommendedAction": "Avoid the area and follow police or emergency-service instructions.",
-      "affectedArea": "",
-      "upstreamId": "",
-      "collectionProvider": "",
-      "discoveryOnly": false,
-      "reportedAuthority": "",
-      "alertBasis": "",
-      "discoveredAt": null,
-      "capMessageType": "",
-      "capReferences": "",
-      "coordinates": [],
-      "roadNumbers": [],
-      "geographicScope": "broader_area",
-      "relatedEventIds": [],
-      "independentSourceCount": 1,
-      "corroboratedByIndependentSources": false
-    },
     {
       "id": "accident-developing-woman-killed-bus-driver-injured-in-accident-at-missing-link-tunnel-202",
       "eventKind": "incident",
@@ -613,9 +468,9 @@
       "operationalZones": [],
       "publishedAt": "2026-12-27T02:11:40.000Z",
       "lastUpdated": "2026-12-27T02:11:40.000Z",
-      "sourceCheckedAt": "2026-12-27T16:36:47.743Z",
-      "lastVerifiedAt": "2026-12-27T16:36:47.743Z",
-      "intelligenceGeneratedAt": "2026-12-27T16:37:25.265Z",
+      "sourceCheckedAt": "2026-12-27T21:01:36.452Z",
+      "lastVerifiedAt": "2026-12-27T21:01:36.452Z",
+      "intelligenceGeneratedAt": "2026-12-27T21:02:18.243Z",
       "expiresAt": "2026-12-28T02:11:40.000Z",
       "lifecycle": "developing",
       "confidence": "Low",
@@ -672,9 +527,9 @@
       "operationalZones": [],
       "publishedAt": "2026-12-27T02:11:20.000Z",
       "lastUpdated": "2026-12-27T02:11:20.000Z",
-      "sourceCheckedAt": "2026-12-27T16:36:47.743Z",
-      "lastVerifiedAt": "2026-12-27T16:36:47.743Z",
-      "intelligenceGeneratedAt": "2026-12-27T16:37:25.265Z",
+      "sourceCheckedAt": "2026-12-27T21:01:36.452Z",
+      "lastVerifiedAt": "2026-12-27T21:01:36.452Z",
+      "intelligenceGeneratedAt": "2026-12-27T21:02:18.243Z",
       "expiresAt": "2026-12-28T02:11:20.000Z",
       "lifecycle": "developing",
       "confidence": "Medium",
@@ -693,9 +548,56 @@
       "coordinates": [],
       "roadNumbers": [],
       "geographicScope": "local",
-      "relatedEventIds": [
-        "accident-developing-२५-दिवसांत-९८-अपघात-३६-जणांचा-गेला-जीव-पिंपरी-चिंचवड-शहरात-रस्ते-आहेत-"
+      "relatedEventIds": [],
+      "independentSourceCount": 1,
+      "corroboratedByIndependentSources": false
+    },
+    {
+      "id": "accident-developing-bus-accident-खासगी-बसच्या-अपघातात-एकाचा-मृत्यू-मुंबई-पुणे-द्रुतगती-मार",
+      "eventKind": "incident",
+      "sourceId": "esakal",
+      "title": "Developing: Bus Accident : खासगी बसच्या अपघातात एकाचा मृत्यू ,मुंबई-पुणे द्रुतगती मार्गावरील दुर्घटनेत २५ जखमी",
+      "summary": "A private bus travelling from Pune to Mumbai crashed in Khopoli after hitting a tempo and another bus. One woman died and 25 passengers were injured, including 10 in critical condition. | पुण्याहून मुंबईकडे जाणाऱ्या खासगी बसचा खोपोलीत अपघात झाला. टेम्पो आणि दुसऱ्या बसला धडक दिल्याने २४ वर्षीय सोनल वाघेला यांचा मृत्यू झाला, तर २५ प्रवासी जखमी झाले. दहा जणांची प्रकृती चिंताजनक आहे.",
+      "category": "accident",
+      "severity": "watch",
+      "source": "eSakal Pune",
+      "sourceTrust": "B",
+      "sources": [
+        {
+          "name": "eSakal Pune",
+          "trust": "B",
+          "link": "https://www.esakal.com/kokan/khopoli-bus-accident-pune-mumbai-travellers-tempo-collision-passengers-injured-vss03",
+          "origin": ""
+        }
       ],
+      "link": "https://www.esakal.com/kokan/khopoli-bus-accident-pune-mumbai-travellers-tempo-collision-passengers-injured-vss03",
+      "talukas": [],
+      "localities": [],
+      "operationalZones": [],
+      "publishedAt": "2026-12-27T08:41:02.000Z",
+      "lastUpdated": "2026-12-27T08:41:02.000Z",
+      "sourceCheckedAt": "2026-12-27T21:01:36.452Z",
+      "lastVerifiedAt": "2026-12-27T21:01:36.452Z",
+      "intelligenceGeneratedAt": "2026-12-27T21:02:18.243Z",
+      "expiresAt": "2026-12-30T08:41:02.000Z",
+      "lifecycle": "developing",
+      "confidence": "Low",
+      "confidenceScore": 43,
+      "impact": "Traffic delays are likely near the incident location.",
+      "recommendedAction": "Avoid the affected stretch if possible.",
+      "affectedArea": "",
+      "upstreamId": "6508ff85f06bace58682c11c6ad15e2e",
+      "collectionProvider": "NewsData.io",
+      "discoveryOnly": false,
+      "reportedAuthority": "",
+      "alertBasis": "",
+      "discoveredAt": null,
+      "capMessageType": "",
+      "capReferences": "",
+      "coordinates": [],
+      "roadNumbers": [],
+      "geographicScope": "broader_area",
+      "relatedEventIds": [],
       "independentSourceCount": 1,
       "corroboratedByIndependentSources": false
     },
@@ -723,9 +625,9 @@
       "operationalZones": [],
       "publishedAt": "2026-12-27T07:01:38.000Z",
       "lastUpdated": "2026-12-27T07:01:38.000Z",
-      "sourceCheckedAt": "2026-12-27T16:36:47.743Z",
-      "lastVerifiedAt": "2026-12-27T16:36:47.743Z",
-      "intelligenceGeneratedAt": "2026-12-27T16:37:25.265Z",
+      "sourceCheckedAt": "2026-12-27T21:01:36.452Z",
+      "lastVerifiedAt": "2026-12-27T21:01:36.452Z",
+      "intelligenceGeneratedAt": "2026-12-27T21:02:18.243Z",
       "expiresAt": "2026-12-28T19:01:38.000Z",
       "lifecycle": "developing",
       "confidence": "Low",
@@ -738,7 +640,7 @@
       "discoveryOnly": true,
       "reportedAuthority": "",
       "alertBasis": "",
-      "discoveredAt": "2026-12-27T16:36:47.743Z",
+      "discoveredAt": "2026-12-27T21:01:36.452Z",
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
@@ -766,15 +668,15 @@
           "origin": ""
         },
         {
-          "name": "NDTV",
-          "trust": "B",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRV9SLUFhM1JTVDJpVXlvSGxiYk1xRTQ5a1hlS1JEY2laTko1V1ppUFhuR29abGY2d0hRNjlVYjNWOUNBNTM4ZEZQZGRXcTg2NkxPSFRFTWdpQnlJQVdoMkljUGdVOVRiNDVMcHBWR1hMaXFTNExDYWNuVHR3RzJDQWVSSHBndC1BN2ZsSDZWTnF5RVg0THYwMXZQSmpRZmF1UmJHTEx4UVVyWEdra2JZajZpdVNDaHVvV0RMMmFBd1NITDdlRlh0RF9kaEdSY1Q1WmRqRHlB?oc=5",
-          "origin": ""
-        },
-        {
           "name": "Mid-day",
           "trust": "B",
           "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQR3JPZ1lCZmQ0RFFzM1hVZF82LWJUSzQzbUdNV1pfNzYxRTRNNUVkakJlR3l0ajlET2Ric0lsLVVCamVoZjJmSlM5djduOVpkUjB2R00wTUZwdWE4c1JISHZ0emhlODhSYml6UHBEU0x2N0dMMmlQQVBTODR3eFd4QXR0ZFp6aENLTVRMNDM5RlRjV181bHhUd21XQUVSRWFjWGhJSTFBWGo3ejc1MHJQbGlEc29OWUg1cE5SamVyUE13Ml8yNm1EV3AteFRPU1NrSjhDckhrYVliTjFub1V3MGpvMGV0SmZhNjlxLVloc0RKVmVwOUpQeQ?oc=5",
+          "origin": ""
+        },
+        {
+          "name": "NDTV",
+          "trust": "B",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRV9SLUFhM1JTVDJpVXlvSGxiYk1xRTQ5a1hlS1JEY2laTko1V1ppUFhuR29abGY2d0hRNjlVYjNWOUNBNTM4ZEZQZGRXcTg2NkxPSFRFTWdpQnlJQVdoMkljUGdVOVRiNDVMcHBWR1hMaXFTNExDYWNuVHR3RzJDQWVSSHBndC1BN2ZsSDZWTnF5RVg0THYwMXZQSmpRZmF1UmJHTEx4UVVyWEdra2JZajZpdVNDaHVvV0RMMmFBd1NITDdlRlh0RF9kaEdSY1Q1WmRqRHlB?oc=5",
           "origin": ""
         },
         {
@@ -818,9 +720,9 @@
       ],
       "publishedAt": "2026-12-26T07:41:28.000Z",
       "lastUpdated": "2026-12-26T07:41:28.000Z",
-      "sourceCheckedAt": "2026-12-27T16:36:47.743Z",
-      "lastVerifiedAt": "2026-12-27T16:36:47.743Z",
-      "intelligenceGeneratedAt": "2026-12-27T16:37:25.265Z",
+      "sourceCheckedAt": "2026-12-27T21:01:36.452Z",
+      "lastVerifiedAt": "2026-12-27T21:01:36.452Z",
+      "intelligenceGeneratedAt": "2026-12-27T21:02:18.243Z",
       "expiresAt": "2026-12-29T07:41:28.000Z",
       "lifecycle": "developing",
       "confidence": "Medium",
@@ -833,15 +735,15 @@
       "discoveryOnly": true,
       "reportedAuthority": "",
       "alertBasis": "",
-      "discoveredAt": "2026-12-27T16:36:47.743Z",
+      "discoveredAt": "2026-12-27T21:01:36.452Z",
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
       "roadNumbers": [],
       "geographicScope": "local",
       "relatedEventIds": [
-        "accident-developing-mumbai-pune-expressway-accident-multi-vehicle-collision-woman-killed-s",
         "accident-developing-mumbai-pune-expressway-woman-killed-as-car-crashes-inside-missing-link",
+        "accident-developing-mumbai-pune-expressway-accident-multi-vehicle-collision-woman-killed-s",
         "accident-developing-24-yr-old-killed-14-injured-in-mum-pune-expressway-crash-mumbai-news-2",
         "accident-developing-mumbai-pune-expressway-83-year-old-woman-killed-after-bus-crashes-into",
         "accident-developing-woman-killed-bus-driver-seriously-injured-in-accident-at-missing-link-",
@@ -870,19 +772,7 @@
         {
           "name": "NDTV",
           "trust": "B",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSkJxX1l0YmFjTm55SS1LRFNQWXlZRlo1WW9Wek55RzZOTmNaQ3BXRWJIQzFERWJMMUtqU0lGUEV0VWxiUkZZMzRvekZIVG1BQkljLU1KLWZQbEhJVjFxSmxMYi0zeGZOY01QaUpVTE9IcjRmRm5LTjVEQllIbDctSEJMckFKSmQ2aHRhN0xScmVkWE9SRlBCemFOamNUd2NFenZZM25WMDNKd0JWaWtQVFlSRFBlN1B6RnNxMW9ZV3YxRmh2cEpSMnBlLVdMR3ZZTnBJZVQwZw?oc=5",
-          "origin": ""
-        },
-        {
-          "name": "NDTV",
-          "trust": "B",
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPa3VjcEl5OE1DWnhmV3owS2xkTVRhX0FQZDdnTHZMYjFKZENmTGEzRXFVcmhpVS1pX2ZZVGluOWxqekhaNlZ2NjBjRl9LYXVFZElZMENwckdzci16cWg5elpZUVl1emNJTVR4M1ViSW9ndjI1T1k4Z3ctVEVwUnlvV3dDZzVHY0ZlVlZhSUw1Z1JoSUN0d1F2aTBMQnY3Z3JWR1BqMUM2dVpCMGRaQjNQbFBfY1h0M19ISnFWSF96R0JuSHo0V0p1SEVFdWh0NkJhTVFsc1Zrdw?oc=5",
-          "origin": ""
-        },
-        {
-          "name": "NDTV",
-          "trust": "B",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbmEzWTA4RWx3bWk4dk50Q3FaN3A2V3VuSlAyUDRWZkt5SGFiT3ZCVEcxQkJxTW5ISExOM19ZajhEcUFiOFN4N1dQREpXWDRRTlF5cDVJNXM4S2NXSzgtQzRZS3I5U1dsR09CRkNYYmhTeEZ2aUtnVkRhVnZDYmJnRHRwQTB1LUtVa21UV1FXa01tM19SbzhoTDlhbVpyX19yZGZOVkI1SlRoVU9PZnFYQ1ZwOTdSb0NkTGwxQUNCaUdteDBXSk9QMnR6S3EtX1RsQlVLOFZrWQ?oc=5",
           "origin": ""
         }
       ],
@@ -892,9 +782,9 @@
       "operationalZones": [],
       "publishedAt": "2026-12-27T10:37:18.000Z",
       "lastUpdated": "2026-12-27T10:37:18.000Z",
-      "sourceCheckedAt": "2026-12-27T16:36:47.743Z",
-      "lastVerifiedAt": "2026-12-27T16:36:47.743Z",
-      "intelligenceGeneratedAt": "2026-12-27T16:37:25.265Z",
+      "sourceCheckedAt": "2026-12-27T21:01:36.452Z",
+      "lastVerifiedAt": "2026-12-27T21:01:36.452Z",
+      "intelligenceGeneratedAt": "2026-12-27T21:02:18.243Z",
       "expiresAt": "2026-12-28T22:37:18.000Z",
       "lifecycle": "developing",
       "confidence": "Low",
@@ -907,16 +797,14 @@
       "discoveryOnly": true,
       "reportedAuthority": "",
       "alertBasis": "",
-      "discoveredAt": "2026-12-27T16:36:47.743Z",
+      "discoveredAt": "2026-12-27T21:01:36.452Z",
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
       "roadNumbers": [],
       "geographicScope": "pune_district",
       "relatedEventIds": [
-        "public-safety-developing-video-ndtv-marathi-01-pm-headlines-manoj-jarange-protest-pune-fir",
-        "public-safety-developing-video-ndtv-marathi-03-pm-headlines-mpsc-paper-leak-manoj-jarange-",
-        "public-safety-developing-video-ndtv-marathi-9-pm-headlines-manoj-jarange-calls-off-hunger-"
+        "public-safety-developing-video-ndtv-marathi-03-pm-headlines-mpsc-paper-leak-manoj-jarange-"
       ],
       "independentSourceCount": 1,
       "corroboratedByIndependentSources": false
@@ -945,9 +833,9 @@
       "operationalZones": [],
       "publishedAt": "2026-12-27T03:35:25.000Z",
       "lastUpdated": "2026-12-27T03:35:25.000Z",
-      "sourceCheckedAt": "2026-12-27T16:36:47.743Z",
-      "lastVerifiedAt": "2026-12-27T16:36:47.743Z",
-      "intelligenceGeneratedAt": "2026-12-27T16:37:25.265Z",
+      "sourceCheckedAt": "2026-12-27T21:01:36.452Z",
+      "lastVerifiedAt": "2026-12-27T21:01:36.452Z",
+      "intelligenceGeneratedAt": "2026-12-27T21:02:18.243Z",
       "expiresAt": "2026-12-28T15:35:25.000Z",
       "lifecycle": "developing",
       "confidence": "Low",
@@ -960,7 +848,7 @@
       "discoveryOnly": true,
       "reportedAuthority": "",
       "alertBasis": "",
-      "discoveredAt": "2026-12-27T16:36:47.743Z",
+      "discoveredAt": "2026-12-27T21:01:36.452Z",
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
@@ -971,91 +859,57 @@
       "corroboratedByIndependentSources": false
     },
     {
-      "id": "accident-developing-२५-दिवसांत-९८-अपघात-३६-जणांचा-गेला-जीव-पिंपरी-चिंचवड-शहरात-रस्ते-आहेत-",
+      "id": "public-safety-developing-pune-pub-firing-two-minors-among-three-held-probe-indicates-rohit",
       "eventKind": "incident",
-      "sourceId": "lokmat",
-      "title": "Developing: २५ दिवसांत ९८ अपघात; ३६ जणांचा गेला जीव..! पिंपरी-चिंचवड शहरात रस्ते आहेत की मृत्यूमार्ग?",
+      "sourceId": "the_print",
+      "title": "Developing: Pune pub firing: Two minors among three held, probe indicates Rohit Godara gang connections",
       "summary": "A current trusted-media report relevant to Pune District.",
-      "category": "accident",
-      "severity": "watch",
-      "source": "Lokmat Pune",
+      "category": "public_safety",
+      "severity": "warning",
+      "source": "ThePrint",
       "sourceTrust": "B",
       "sources": [
         {
-          "name": "Lokmat Pune",
+          "name": "ThePrint",
           "trust": "B",
-          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQWU1nZ2R0WjFoUXA4OGM3dk1ES1hyUTdKVVV5R3BtUFExajdENTNCOVB4Q3VBckRIUy16eEt4VkdhRmV0VXhKRHY0ZThUa2dkdXU3SDNlVlVRUHh3WlJUUlhQSVVGU08yNnZOZEpCUkFUZ25oeDNhRnR0LXAwUnFPZUN5bFhwSnpBQ0VRNm5VUWhBV1ZHbnQ4aW91RmNlLVl4b2ljc2JrOGQtXzZEZ3NRSjBkRl9Sa2R3Z0FRakluRG83ajVFLUIzYlRWZkUyWGFtV1czR3VDMTBNakhEQkdHa1ZFWmdQbWhiQ3Z5bm1DS2tOOHNYY1czQ2ZramUzck5Bd3E1a2hxc9IBjAJBVV95cUxOSlB5WEEyUDFWNmM4OHRSU2tvaWVKX2JpZFhBWmRWY1VSNE9jcnVGMHY2M1FNLTNZNzBCdXphS1Y1Tk1lSlVrZ0FZNEtEZVVEdXphX2ZqVVlPTUJiUGxoTlZqRDc5X3AtU2MxMTFnckx5allFNmJ3azNFNENzYWZSRjk1WmYxT3VnbkNJT0NVQU5vLTNkeWptbk9CSjZFMDhHMFpYYXlFODZxLU4xeUc1YWVSR3h1VlJtMTRCa1FXb2xUTkR2UndqYUd4dW16aE9tOXlja2xzTlJTMmdxYWlXX2ZBQkZQOVBVUmd5dHJYcVhDZHpBUWNCSzJRSG1Rd0otd1B0VV96WHBvSGxo?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYWlPSW9YRDNjR0RfRkNBcEVKNUlVRUlHX25Va0s3NnQ2NmhSbUJaVDc1Slc0RW1WQUZuaE1ud1hKV1VqcmtBenBreEp0MDVickNrTHVEcHAtMGx2Q3pRRkp1d1NZdkpORURZSW43V0dBeDY4Z1NFbkFrbFlpSXUzU0ZaWHhkQTNLRmNRVDhSeXhETVZITFZobWZMbzRpa1k3WEJGSGN2ckl2cDIyQThpd3l5anVIUE12UGRQeWo1dFZkUdIBxwFBVV95cUxQcXhGT3JGeDM5eHFENkhVR1NkVE9XeE5aakY5V3FjVE00cFUwVU53Slc2R3hTMGtKdHo5WnNzem9pZ3NKWkU3WThrbGVLTDZ2ZzlmWVVjdC1VYk4xVFNNMDdvbXA3bGhZWkJmblRhZ0YwSjgtZUo5Q1hhTG9WenZobUtwQnNITGcwN3JEcjNadEVMNjVoTDZ6bVBsRk1SOE5WT3FWTE85UWR0NmlVYnpza2FsMUwzaDdoYVlYR3oyeTVQRC1nZWxN?oc=5",
           "origin": ""
         }
       ],
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQWU1nZ2R0WjFoUXA4OGM3dk1ES1hyUTdKVVV5R3BtUFExajdENTNCOVB4Q3VBckRIUy16eEt4VkdhRmV0VXhKRHY0ZThUa2dkdXU3SDNlVlVRUHh3WlJUUlhQSVVGU08yNnZOZEpCUkFUZ25oeDNhRnR0LXAwUnFPZUN5bFhwSnpBQ0VRNm5VUWhBV1ZHbnQ4aW91RmNlLVl4b2ljc2JrOGQtXzZEZ3NRSjBkRl9Sa2R3Z0FRakluRG83ajVFLUIzYlRWZkUyWGFtV1czR3VDMTBNakhEQkdHa1ZFWmdQbWhiQ3Z5bm1DS2tOOHNYY1czQ2ZramUzck5Bd3E1a2hxc9IBjAJBVV95cUxOSlB5WEEyUDFWNmM4OHRSU2tvaWVKX2JpZFhBWmRWY1VSNE9jcnVGMHY2M1FNLTNZNzBCdXphS1Y1Tk1lSlVrZ0FZNEtEZVVEdXphX2ZqVVlPTUJiUGxoTlZqRDc5X3AtU2MxMTFnckx5allFNmJ3azNFNENzYWZSRjk1WmYxT3VnbkNJT0NVQU5vLTNkeWptbk9CSjZFMDhHMFpYYXlFODZxLU4xeUc1YWVSR3h1VlJtMTRCa1FXb2xUTkR2UndqYUd4dW16aE9tOXlja2xzTlJTMmdxYWlXX2ZBQkZQOVBVUmd5dHJYcVhDZHpBUWNCSzJRSG1Rd0otd1B0VV96WHBvSGxo?oc=5",
-      "talukas": [
-        "pcmc"
-      ],
-      "localities": [
-        "Pimpri",
-        "Chinchwad"
-      ],
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYWlPSW9YRDNjR0RfRkNBcEVKNUlVRUlHX25Va0s3NnQ2NmhSbUJaVDc1Slc0RW1WQUZuaE1ud1hKV1VqcmtBenBreEp0MDVickNrTHVEcHAtMGx2Q3pRRkp1d1NZdkpORURZSW43V0dBeDY4Z1NFbkFrbFlpSXUzU0ZaWHhkQTNLRmNRVDhSeXhETVZITFZobWZMbzRpa1k3WEJGSGN2ckl2cDIyQThpd3l5anVIUE12UGRQeWo1dFZkUdIBxwFBVV95cUxQcXhGT3JGeDM5eHFENkhVR1NkVE9XeE5aakY5V3FjVE00cFUwVU53Slc2R3hTMGtKdHo5WnNzem9pZ3NKWkU3WThrbGVLTDZ2ZzlmWVVjdC1VYk4xVFNNMDdvbXA3bGhZWkJmblRhZ0YwSjgtZUo5Q1hhTG9WenZobUtwQnNITGcwN3JEcjNadEVMNjVoTDZ6bVBsRk1SOE5WT3FWTE85UWR0NmlVYnpza2FsMUwzaDdoYVlYR3oyeTVQRC1nZWxN?oc=5",
+      "talukas": [],
+      "localities": [],
       "operationalZones": [],
-      "publishedAt": "2026-12-27T06:32:00.000Z",
-      "lastUpdated": "2026-12-27T06:32:00.000Z",
-      "sourceCheckedAt": "2026-12-27T16:36:47.743Z",
-      "lastVerifiedAt": "2026-12-27T16:36:47.743Z",
-      "intelligenceGeneratedAt": "2026-12-27T16:37:25.265Z",
-      "expiresAt": "2026-12-30T06:32:00.000Z",
+      "publishedAt": "2026-12-27T16:45:36.000Z",
+      "lastUpdated": "2026-12-27T16:45:36.000Z",
+      "sourceCheckedAt": "2026-12-27T21:01:36.452Z",
+      "lastVerifiedAt": "2026-12-27T21:01:36.452Z",
+      "intelligenceGeneratedAt": "2026-12-27T21:02:18.243Z",
+      "expiresAt": "2026-12-29T04:45:36.000Z",
       "lifecycle": "developing",
-      "confidence": "Medium",
-      "confidenceScore": 63,
-      "impact": "Traffic delays are likely near the incident location.",
-      "recommendedAction": "Avoid the affected stretch if possible.",
-      "affectedArea": "Pimpri, Chinchwad",
-      "upstreamId": "google-news-3a7db06b",
+      "confidence": "Low",
+      "confidenceScore": 50,
+      "impact": "The incident may create an immediate safety risk in the affected area.",
+      "recommendedAction": "Avoid the area and follow police or emergency-service instructions.",
+      "affectedArea": "Pune District",
+      "upstreamId": "google-news-367b5c12",
       "collectionProvider": "Google News RSS",
       "discoveryOnly": true,
       "reportedAuthority": "",
       "alertBasis": "",
-      "discoveredAt": "2026-12-27T16:36:47.743Z",
+      "discoveredAt": "2026-12-27T21:01:36.452Z",
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
       "roadNumbers": [],
-      "geographicScope": "local",
-      "relatedEventIds": [
-        "accident-developing-20-year-old-engineering-student-killed-as-fuel-tanker-hits-scooter-in-"
-      ],
+      "geographicScope": "pune_district",
+      "relatedEventIds": [],
       "independentSourceCount": 1,
       "corroboratedByIndependentSources": false
     }
   ],
   "journeyContext": {
     "activeRiskEvents": [
-      {
-        "id": "public-safety-developing-pune-pub-firing-suspect-injured-in-exchange-of-fire-held-after-4-",
-        "category": "public_safety",
-        "severity": "warning",
-        "localities": [],
-        "talukas": [],
-        "operationalZones": [],
-        "impact": "The incident may create an immediate safety risk in the affected area."
-      },
-      {
-        "id": "accident-developing-after-fatal-delhi-bus-crash-pmpml-to-introduce-driver-monitoring-syste",
-        "category": "accident",
-        "severity": "watch",
-        "localities": [],
-        "talukas": [],
-        "operationalZones": [],
-        "impact": "Traffic delays are likely near the incident location."
-      },
-      {
-        "id": "public-safety-developing-pune-baller-pub-firing-suspect-shot-on-leg-in-police-encounter-he",
-        "category": "public_safety",
-        "severity": "warning",
-        "localities": [],
-        "talukas": [],
-        "operationalZones": [],
-        "impact": "The incident may create an immediate safety risk in the affected area."
-      },
       {
         "id": "accident-developing-woman-killed-bus-driver-injured-in-accident-at-missing-link-tunnel-202",
         "category": "accident",
@@ -1075,6 +929,15 @@
         "talukas": [
           "pcmc"
         ],
+        "operationalZones": [],
+        "impact": "Traffic delays are likely near the incident location."
+      },
+      {
+        "id": "accident-developing-bus-accident-खासगी-बसच्या-अपघातात-एकाचा-मृत्यू-मुंबई-पुणे-द्रुतगती-मार",
+        "category": "accident",
+        "severity": "watch",
+        "localities": [],
+        "talukas": [],
         "operationalZones": [],
         "impact": "Traffic delays are likely near the incident location."
       },
@@ -1132,7 +995,16 @@
         "impact": "The incident may create an immediate safety risk in the affected area."
       },
       {
-        "id": "public-safety-developing-pune-pub-firing-suspect-linked-to-organised-crime-syndicate-held-",
+        "id": "public-safety-developing-pune-pub-firing-two-minors-among-three-held-probe-indicates-rohit",
+        "category": "public_safety",
+        "severity": "warning",
+        "localities": [],
+        "talukas": [],
+        "operationalZones": [],
+        "impact": "The incident may create an immediate safety risk in the affected area."
+      },
+      {
+        "id": "public-safety-developing-pune-pub-firing-suspect-injured-in-exchange-of-fire-held-after-4-",
         "category": "public_safety",
         "severity": "warning",
         "localities": [],
@@ -1166,30 +1038,16 @@
         "talukas": [],
         "operationalZones": [],
         "impact": "This event may affect local awareness or movement."
-      },
-      {
-        "id": "accident-developing-२५-दिवसांत-९८-अपघात-३६-जणांचा-गेला-जीव-पिंपरी-चिंचवड-शहरात-रस्ते-आहेत-",
-        "category": "accident",
-        "severity": "watch",
-        "localities": [
-          "Pimpri",
-          "Chinchwad"
-        ],
-        "talukas": [
-          "pcmc"
-        ],
-        "operationalZones": [],
-        "impact": "Traffic delays are likely near the incident location."
       }
     ]
   },
   "expiredEvents": [
     {
-      "id": "public-safety-developing-pune-pub-firing-suspect-held-within-4-hours-after-exchange-of-fir",
+      "id": "public-safety-developing-pune-baller-pub-firing-suspect-shot-on-leg-in-police-encounter-he",
       "eventKind": "incident",
       "sourceId": "hindustan_times_pune",
-      "title": "Developing: Pune pub firing: Suspect held within 4 hours after exchange of fire with police",
-      "summary": "Pune pub firing: Suspect held within 4 hours after exchange of fire with police",
+      "title": "Developing: Pune Baller pub firing suspect shot on leg in police encounter; held",
+      "summary": "The accused is undergoing treatment at Sassoon General Hospital after being taken into custody by the police",
       "category": "public_safety",
       "severity": "warning",
       "source": "Hindustan Times Pune",
@@ -1198,26 +1056,26 @@
         {
           "name": "Hindustan Times Pune",
           "trust": "B",
-          "link": "https://www.hindustantimes.com/cities/pune-news/pune-pub-firing-suspect-held-within-4-hours-after-exchange-of-fire-with-police-101798342165167.html",
+          "link": "https://www.hindustantimes.com/cities/pune-news/pune-baller-pub-firing-suspect-shot-on-leg-in-police-encounter-held-101798360150106.html",
           "origin": ""
         },
         {
           "name": "Hindustan Times Pune",
           "trust": "B",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaUJMODVxQm54ZzczbG5MRGtwWU95OGpObWlNUTlMbTdCamdUQWoyMUxOS1lKRkxBMzd3b0g2WlJSOGZyR2ZhMlotZURTNVcxSk1CTUsxbmdSbjFrUHRmQU9lcVpzUmoxVnNwd2xBTzJsbGlGQmdFTl9QUjFfcVQ3SUhGVlFDSkdDYk9qUjRnSjh5dlBtVGFSTjdvbDRYdm5ka1BHcjkxWVlJQXFORFNlSE5JQTBFOEpuWjZxMlhqdXdVeWpXLUNfcE0xcjVPX0ktSTd1dl9nS0JMYWtubG00VdIB5gFBVV95cUxPTjdPaDNmc19UMDB3OWhuSV9KeDQ0RmZZREtINWlZNUo5ei1HLXNORTFUUEYyNTNENVg3aGZJcGN5bTZUdEtBQllSbDl5Q3E3TFY5czNpZ2dFVWpKbXR2cWIzd1AtOEhVYlI4dWNOWWVUNnBnR3U4czROcUoyMFNWODFIWFRmcmJxMUlqMkFTay1NT0xlX1pTaElRRXBRQ1BfaDMzcjd3dno0TlMtRC1VTkYtVkZqOVF3ZGJYZG9QcTVsRzRSQ1RhakJOc1V6V3VNRmkxM3M4WkpfWVJ4M1hfbjdxYjloQQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNC1JdnVodnV4THBHZmQ4bzFrbEdjLXFveTdyY21PamVzeTRldEx1SzhrbHZNVS00ZGJOSC1Sb19oUkw5TUVkYmI1cWFKczIxUVBwOGhUTW0tSXV4ZzlDTVZRZTEyU0cyUlhBYVJEbXpJNzRNN3hPVHZLNWVaY0N1MER0Z3QzSzVjdk0zTEJ5N3V6VzFQdExIRzBXNEJRX3hnVW1SVVhvY18xbkhfcTJCcnhmVDlIdjN5anJsTUQ5el95b3FKQ1dqUFBXcW03c1ZiR2fSAdcBQVVfeXFMUGJCQnZkaVItdExXNFlvOHktS3ZZcjlpRlYycnU3TXB3MFRBdFl3bU95SDdKX0o4VGxLZGFaX0p5UEhJdEViSWlfU0pxTUY5Y0pwQ3ZJUWg4WWV3enF4blpjQ05FZkpGMEdVcTd0dFZLekpaOFlHd05sVFluMWtLZFA5eFNrMFUybFRkT1U5UXBILWJHVTZWNnhYazhaMGU2ejl3UU9CRkhDRThJTFk2UW94UnFmeWVRVllESXVOWFVDT1VDcWZHNzdub3ZGWWJXWV9mZDZSX1E?oc=5",
           "origin": ""
         }
       ],
-      "link": "https://www.hindustantimes.com/cities/pune-news/pune-pub-firing-suspect-held-within-4-hours-after-exchange-of-fire-with-police-101798342165167.html",
+      "link": "https://www.hindustantimes.com/cities/pune-news/pune-baller-pub-firing-suspect-shot-on-leg-in-police-encounter-held-101798360150106.html",
       "talukas": [],
       "localities": [],
       "operationalZones": [],
-      "publishedAt": "2026-12-27T03:29:24.000Z",
-      "lastUpdated": "2026-12-27T03:29:24.000Z",
-      "sourceCheckedAt": "2026-12-27T16:36:47.743Z",
-      "lastVerifiedAt": "2026-12-27T16:36:47.743Z",
-      "intelligenceGeneratedAt": "2026-12-27T16:37:25.265Z",
-      "expiresAt": "2026-12-27T15:29:24.000Z",
+      "publishedAt": "2026-12-27T08:29:09.000Z",
+      "lastUpdated": "2026-12-27T08:29:09.000Z",
+      "sourceCheckedAt": "2026-12-27T21:01:36.452Z",
+      "lastVerifiedAt": "2026-12-27T21:01:36.452Z",
+      "intelligenceGeneratedAt": "2026-12-27T21:02:18.243Z",
+      "expiresAt": "2026-12-27T20:29:09.000Z",
       "lifecycle": "expired",
       "confidence": "Low",
       "confidenceScore": 43,
@@ -1238,6 +1096,61 @@
       "relatedEventIds": [],
       "independentSourceCount": 1,
       "corroboratedByIndependentSources": false
+    },
+    {
+      "id": "public-safety-developing-pune-pub-firing-suspect-held-within-4-hours-after-exchange-of-fir",
+      "eventKind": "alert",
+      "sourceId": "hindustan_times_pune",
+      "title": "Developing: Pune pub firing: Suspect held within 4 hours after exchange of fire with police",
+      "summary": "Pune pub firing: Suspect held within 4 hours after exchange of fire with police Multiple independent trusted media sources report this. Official confirmation is not yet available.",
+      "category": "public_safety",
+      "severity": "warning",
+      "source": "Hindustan Times Pune",
+      "sourceTrust": "B",
+      "sources": [
+        {
+          "name": "Hindustan Times Pune",
+          "trust": "B",
+          "link": "https://www.hindustantimes.com/cities/pune-news/pune-pub-firing-suspect-held-within-4-hours-after-exchange-of-fire-with-police-101798342165167.html",
+          "origin": ""
+        },
+        {
+          "name": "ThePrint",
+          "trust": "B",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSVJqSmF4NzBCaE9xNGs0Q1ZYLVdEel9VSlNJdk80amFXYjFHbnB3QzhEQk50TEpzeFpKb25sTkJKaFBEaHVUcVc4NHJFa3JGZjFmRHl1MmZwOERodmYyV19SbGlHX2RzYjNoTG5XTGs1QXZ2bnZDQ05FQUhVLTlIbldUN3l3cmNsOEdhSzk5SG4zUmxBbUVMZDdJczVoRzJ6bjlXZ05OcEpnT2Vta1kyTWJnY9IBuAFBVV95cUxPdG9uU0dhZVJKWTlYeTl3QklVcmRsYU5Qdmo5UTY5V3NjbXdpVjJsclJyOTMtMHRoVWhwU25YMmVYS283ZVBhVDd0cHdTdDJJMVlqaXFQNTlocjRfb3lwZnNTZ1B0Z1BtRDBGUE95X3VMem9jZDlCdllNREw5aHlkTkpiZGpzUnMwSWVaaE9oblZ5cFpzTlU0WHFuaTROTVdWRDhJYkUxUUtGR0I1QjZLSmZ6VHJPNGhX?oc=5",
+          "origin": ""
+        }
+      ],
+      "link": "https://www.hindustantimes.com/cities/pune-news/pune-pub-firing-suspect-held-within-4-hours-after-exchange-of-fire-with-police-101798342165167.html",
+      "talukas": [],
+      "localities": [],
+      "operationalZones": [],
+      "publishedAt": "2026-12-27T03:29:24.000Z",
+      "lastUpdated": "2026-12-27T03:29:24.000Z",
+      "sourceCheckedAt": "2026-12-27T21:01:36.452Z",
+      "lastVerifiedAt": "2026-12-27T21:01:36.452Z",
+      "intelligenceGeneratedAt": "2026-12-27T21:02:18.243Z",
+      "expiresAt": "2026-12-27T15:29:24.000Z",
+      "lifecycle": "expired",
+      "confidence": "Medium",
+      "confidenceScore": 63,
+      "impact": "The incident may create an immediate safety risk in the affected area.",
+      "recommendedAction": "Avoid the area and follow police or emergency-service instructions.",
+      "affectedArea": "",
+      "upstreamId": "",
+      "collectionProvider": "",
+      "discoveryOnly": false,
+      "reportedAuthority": "",
+      "alertBasis": "media_corroborated",
+      "discoveredAt": null,
+      "capMessageType": "",
+      "capReferences": "",
+      "coordinates": [],
+      "roadNumbers": [],
+      "geographicScope": "broader_area",
+      "relatedEventIds": [],
+      "independentSourceCount": 2,
+      "corroboratedByIndependentSources": true
     },
     {
       "id": "public-safety-developing-firing-at-kalyaninagar-pub-man-injured-extortion-angle-probed-202",
@@ -1263,9 +1176,9 @@
       "operationalZones": [],
       "publishedAt": "2026-12-27T02:20:40.000Z",
       "lastUpdated": "2026-12-27T02:20:40.000Z",
-      "sourceCheckedAt": "2026-12-27T16:36:47.743Z",
-      "lastVerifiedAt": "2026-12-27T16:36:47.743Z",
-      "intelligenceGeneratedAt": "2026-12-27T16:37:25.265Z",
+      "sourceCheckedAt": "2026-12-27T21:01:36.452Z",
+      "lastVerifiedAt": "2026-12-27T21:01:36.452Z",
+      "intelligenceGeneratedAt": "2026-12-27T21:02:18.243Z",
       "expiresAt": "2026-12-27T14:20:40.000Z",
       "lifecycle": "expired",
       "confidence": "Low",
@@ -1328,9 +1241,9 @@
       "operationalZones": [],
       "publishedAt": "2026-12-27T02:10:30.000Z",
       "lastUpdated": "2026-12-27T02:10:30.000Z",
-      "sourceCheckedAt": "2026-12-27T16:36:47.743Z",
-      "lastVerifiedAt": "2026-12-27T16:36:47.743Z",
-      "intelligenceGeneratedAt": "2026-12-27T16:37:25.265Z",
+      "sourceCheckedAt": "2026-12-27T21:01:36.452Z",
+      "lastVerifiedAt": "2026-12-27T21:01:36.452Z",
+      "intelligenceGeneratedAt": "2026-12-27T21:02:18.243Z",
       "expiresAt": "2026-12-27T14:10:30.000Z",
       "lifecycle": "expired",
       "confidence": "High",
@@ -1363,15 +1276,15 @@
       "name": "Alert and incident sources",
       "type": "events",
       "status": "stale",
-      "sourceCheckedAt": "2026-12-27T16:36:47.743Z",
-      "lastSuccessfulAt": "2026-12-27T16:36:47.743Z",
-      "error": "imd_nowcast: fetch failed; ndma_sachet: NDMA SACHET returned an invalid RSS document"
+      "sourceCheckedAt": "2026-12-27T21:01:36.452Z",
+      "lastSuccessfulAt": "2026-12-27T21:01:36.452Z",
+      "error": "imd_nowcast: fetch failed; ndma_sachet: NDMA SACHET returned an invalid RSS document; indian_express_pune: Indian Express indexed RSS request failed with HTTP 429"
     }
   },
   "environmentalContext": {
     "riverIntelligence": [],
     "seasonalIntelligence": {
-      "generatedAt": "2026-12-27T16:37:25.312Z",
+      "generatedAt": "2026-12-27T21:02:18.287Z",
       "activeSeason": "winter",
       "priorityHazards": [
         "fog",
@@ -1382,7 +1295,7 @@
       "advice": "Monitor fog, low visibility, cold wave and air quality."
     },
     "geographicIntelligence": {
-      "generatedAt": "2026-12-27T16:37:25.312Z",
+      "generatedAt": "2026-12-27T21:02:18.287Z",
       "model": "administrative-ui-operational-backend",
       "operationalZones": {
         "river_corridors": [
@@ -1463,7 +1376,7 @@
       "note": "UI remains Region → Taluka → Locality. Operational geography is used only by intelligence engines."
     },
     "criticalInfrastructure": {
-      "generatedAt": "2026-12-27T16:37:25.312Z",
+      "generatedAt": "2026-12-27T21:02:18.287Z",
       "mode": "on-demand",
       "relevantDomains": [
         "bridges",
@@ -1509,7 +1422,7 @@
         "start": "Kharadi",
         "destination": "Hinjawadi",
         "departure": "now",
-        "generatedAt": "2026-12-27T16:37:25.358Z",
+        "generatedAt": "2026-12-27T21:02:18.325Z",
         "bestRoute": {
           "id": "kharadi-hinjawadi-pashan",
           "label": "Kharadi to Hinjawadi via Pashan",
@@ -1653,7 +1566,7 @@
         "start": "Pune",
         "destination": "Lonavala",
         "departure": "now",
-        "generatedAt": "2026-12-27T16:37:25.358Z",
+        "generatedAt": "2026-12-27T21:02:18.325Z",
         "bestRoute": {
           "id": "pune-lonavala-expressway",
           "label": "Pune to Lonavala via Mumbai-Pune Expressway",
@@ -1683,27 +1596,13 @@
           "mapsQuery": "Pune to Lonavala via Mumbai Pune Expressway",
           "routeType": "known-corridor",
           "journeySuitability": {
-            "score": 40,
-            "label": "Consider Delaying",
-            "recommendation": "Consider delaying or checking alternate routes.",
+            "score": 80,
+            "label": "Good to Go",
+            "recommendation": "Travel is generally suitable. Allow minor buffer time.",
             "reasons": [
-              "Developing: Pune pub-firing suspect injured in exchange of fire, held after 4-hour drone search - The Indian Express may cause delays or safety concerns.",
-              "Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express may cause delays or safety concerns.",
               "Developing: Woman killed, 15 injured in bus accident on Mumbai-Pune Expressway may cause delays or safety concerns."
             ],
             "penalties": [
-              {
-                "eventId": "public-safety-developing-pune-pub-firing-suspect-injured-in-exchange-of-fire-held-after-4-",
-                "category": "public_safety",
-                "penalty": 20,
-                "title": "Developing: Pune pub-firing suspect injured in exchange of fire, held after 4-hour drone search - The Indian Express"
-              },
-              {
-                "eventId": "accident-developing-after-fatal-delhi-bus-crash-pmpml-to-introduce-driver-monitoring-syste",
-                "category": "accident",
-                "penalty": 20,
-                "title": "Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express"
-              },
               {
                 "eventId": "accident-developing-woman-killed-15-injured-in-bus-accident-on-mumbai-pune-expressway-2026",
                 "category": "accident",
@@ -1712,12 +1611,12 @@
               }
             ]
           },
-          "estimatedTimeMin": 120,
-          "estimatedDelayMin": 25,
+          "estimatedTimeMin": 103,
+          "estimatedDelayMin": 8,
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pune%20to%20Lonavala%20via%20Mumbai%20Pune%20Expressway",
           "rank": 1,
           "recommended": true,
-          "explanation": "Best route: Pune to Lonavala via Mumbai-Pune Expressway. Journey suitability is Consider Delaying (40/100). Estimated travel time is about 120 minutes including around 25 minutes delay. Main reason: Developing: Pune pub-firing suspect injured in exchange of fire, held after 4-hour drone search - The Indian Express may cause delays or safety concerns."
+          "explanation": "Best route: Pune to Lonavala via Mumbai-Pune Expressway. Journey suitability is Good to Go (80/100). Estimated travel time is about 103 minutes including around 8 minutes delay. Main reason: Developing: Woman killed, 15 injured in bus accident on Mumbai-Pune Expressway may cause delays or safety concerns."
         },
         "routes": [
           {
@@ -1749,27 +1648,13 @@
             "mapsQuery": "Pune to Lonavala via Mumbai Pune Expressway",
             "routeType": "known-corridor",
             "journeySuitability": {
-              "score": 40,
-              "label": "Consider Delaying",
-              "recommendation": "Consider delaying or checking alternate routes.",
+              "score": 80,
+              "label": "Good to Go",
+              "recommendation": "Travel is generally suitable. Allow minor buffer time.",
               "reasons": [
-                "Developing: Pune pub-firing suspect injured in exchange of fire, held after 4-hour drone search - The Indian Express may cause delays or safety concerns.",
-                "Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express may cause delays or safety concerns.",
                 "Developing: Woman killed, 15 injured in bus accident on Mumbai-Pune Expressway may cause delays or safety concerns."
               ],
               "penalties": [
-                {
-                  "eventId": "public-safety-developing-pune-pub-firing-suspect-injured-in-exchange-of-fire-held-after-4-",
-                  "category": "public_safety",
-                  "penalty": 20,
-                  "title": "Developing: Pune pub-firing suspect injured in exchange of fire, held after 4-hour drone search - The Indian Express"
-                },
-                {
-                  "eventId": "accident-developing-after-fatal-delhi-bus-crash-pmpml-to-introduce-driver-monitoring-syste",
-                  "category": "accident",
-                  "penalty": 20,
-                  "title": "Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express"
-                },
                 {
                   "eventId": "accident-developing-woman-killed-15-injured-in-bus-accident-on-mumbai-pune-expressway-2026",
                   "category": "accident",
@@ -1778,12 +1663,12 @@
                 }
               ]
             },
-            "estimatedTimeMin": 120,
-            "estimatedDelayMin": 25,
+            "estimatedTimeMin": 103,
+            "estimatedDelayMin": 8,
             "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pune%20to%20Lonavala%20via%20Mumbai%20Pune%20Expressway",
             "rank": 1,
             "recommended": true,
-            "explanation": "Best route: Pune to Lonavala via Mumbai-Pune Expressway. Journey suitability is Consider Delaying (40/100). Estimated travel time is about 120 minutes including around 25 minutes delay. Main reason: Developing: Pune pub-firing suspect injured in exchange of fire, held after 4-hour drone search - The Indian Express may cause delays or safety concerns."
+            "explanation": "Best route: Pune to Lonavala via Mumbai-Pune Expressway. Journey suitability is Good to Go (80/100). Estimated travel time is about 103 minutes including around 8 minutes delay. Main reason: Developing: Woman killed, 15 injured in bus accident on Mumbai-Pune Expressway may cause delays or safety concerns."
           }
         ]
       },
@@ -1792,7 +1677,7 @@
         "start": "Swargate",
         "destination": "Sinhagad Road",
         "departure": "now",
-        "generatedAt": "2026-12-27T16:37:25.358Z",
+        "generatedAt": "2026-12-27T21:02:18.325Z",
         "bestRoute": {
           "id": "swargate-sinhagad-road",
           "label": "Swargate to Sinhagad Road",
@@ -1821,12 +1706,11 @@
           "mapsQuery": "Swargate to Sinhagad Road Dhayari",
           "routeType": "known-corridor",
           "journeySuitability": {
-            "score": 35,
-            "label": "Avoid if Possible",
-            "recommendation": "Avoid this route if possible unless travel is essential.",
+            "score": 55,
+            "label": "Consider Delaying",
+            "recommendation": "Consider delaying or checking alternate routes.",
             "reasons": [
               "Developing: PMC plans ₹285 crore riverfront development project to protect flood-prone areas | Hindustan Times may cause delays or safety concerns.",
-              "Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express may cause delays or safety concerns.",
               "Developing: Woman killed, bus driver injured in accident at Missing Link tunnel may cause delays or safety concerns."
             ],
             "penalties": [
@@ -1837,12 +1721,6 @@
                 "title": "Developing: PMC plans ₹285 crore riverfront development project to protect flood-prone areas | Hindustan Times"
               },
               {
-                "eventId": "accident-developing-after-fatal-delhi-bus-crash-pmpml-to-introduce-driver-monitoring-syste",
-                "category": "accident",
-                "penalty": 20,
-                "title": "Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express"
-              },
-              {
                 "eventId": "accident-developing-woman-killed-bus-driver-injured-in-accident-at-missing-link-tunnel-202",
                 "category": "accident",
                 "penalty": 20,
@@ -1850,12 +1728,12 @@
               }
             ]
           },
-          "estimatedTimeMin": 80,
-          "estimatedDelayMin": 45,
+          "estimatedTimeMin": 60,
+          "estimatedDelayMin": 25,
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Swargate%20to%20Sinhagad%20Road%20Dhayari",
           "rank": 1,
           "recommended": true,
-          "explanation": "Best route: Swargate to Sinhagad Road. Journey suitability is Avoid if Possible (35/100). Estimated travel time is about 80 minutes including around 45 minutes delay. Main reason: Developing: PMC plans ₹285 crore riverfront development project to protect flood-prone areas | Hindustan Times may cause delays or safety concerns."
+          "explanation": "Best route: Swargate to Sinhagad Road. Journey suitability is Consider Delaying (55/100). Estimated travel time is about 60 minutes including around 25 minutes delay. Main reason: Developing: PMC plans ₹285 crore riverfront development project to protect flood-prone areas | Hindustan Times may cause delays or safety concerns."
         },
         "routes": [
           {
@@ -1886,12 +1764,11 @@
             "mapsQuery": "Swargate to Sinhagad Road Dhayari",
             "routeType": "known-corridor",
             "journeySuitability": {
-              "score": 35,
-              "label": "Avoid if Possible",
-              "recommendation": "Avoid this route if possible unless travel is essential.",
+              "score": 55,
+              "label": "Consider Delaying",
+              "recommendation": "Consider delaying or checking alternate routes.",
               "reasons": [
                 "Developing: PMC plans ₹285 crore riverfront development project to protect flood-prone areas | Hindustan Times may cause delays or safety concerns.",
-                "Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express may cause delays or safety concerns.",
                 "Developing: Woman killed, bus driver injured in accident at Missing Link tunnel may cause delays or safety concerns."
               ],
               "penalties": [
@@ -1902,12 +1779,6 @@
                   "title": "Developing: PMC plans ₹285 crore riverfront development project to protect flood-prone areas | Hindustan Times"
                 },
                 {
-                  "eventId": "accident-developing-after-fatal-delhi-bus-crash-pmpml-to-introduce-driver-monitoring-syste",
-                  "category": "accident",
-                  "penalty": 20,
-                  "title": "Developing: After fatal Delhi bus crash, PMPML to introduce driver monitoring system in 1,000 new buses - The Indian Express"
-                },
-                {
                   "eventId": "accident-developing-woman-killed-bus-driver-injured-in-accident-at-missing-link-tunnel-202",
                   "category": "accident",
                   "penalty": 20,
@@ -1915,12 +1786,12 @@
                 }
               ]
             },
-            "estimatedTimeMin": 80,
-            "estimatedDelayMin": 45,
+            "estimatedTimeMin": 60,
+            "estimatedDelayMin": 25,
             "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Swargate%20to%20Sinhagad%20Road%20Dhayari",
             "rank": 1,
             "recommended": true,
-            "explanation": "Best route: Swargate to Sinhagad Road. Journey suitability is Avoid if Possible (35/100). Estimated travel time is about 80 minutes including around 45 minutes delay. Main reason: Developing: PMC plans ₹285 crore riverfront development project to protect flood-prone areas | Hindustan Times may cause delays or safety concerns."
+            "explanation": "Best route: Swargate to Sinhagad Road. Journey suitability is Consider Delaying (55/100). Estimated travel time is about 60 minutes including around 25 minutes delay. Main reason: Developing: PMC plans ₹285 crore riverfront development project to protect flood-prone areas | Hindustan Times may cause delays or safety concerns."
           }
         ]
       }
