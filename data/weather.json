@@ -1,9 +1,9 @@
 {
   "schemaVersion": "6.1.0",
-  "generatedAt": "2026-12-29T02:20:36.970Z",
-  "sourceCheckedAt": "2026-12-29T02:20:36.970Z",
+  "generatedAt": "2026-12-29T09:49:48.182Z",
+  "sourceCheckedAt": "2026-12-29T09:49:48.182Z",
   "lastSuccessfulAt": "2026-12-29T02:20:36.970Z",
-  "status": "current",
+  "status": "stale",
   "staleAfterMinutes": 60,
   "attribution": {
     "name": "Open-Meteo",
@@ -110,5 +110,6 @@
       "source": "Open-Meteo",
       "sourceUrl": "https://open-meteo.com/"
     }
-  }
+  },
+  "error": "Weather provider could not be reached during the latest check."
 }
