@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.1.0",
-  "generatedAt": "2026-12-28T18:56:22.931Z",
+  "generatedAt": "2026-12-29T02:21:15.863Z",
   "status": "partial",
   "releaseMode": "production-user-testing",
   "policy": {
@@ -16,8 +16,8 @@
         "name": "Open-Meteo",
         "type": "weather",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-28T18:55:31.808Z",
-        "lastSuccessfulAt": "2026-12-28T18:55:31.808Z",
+        "sourceCheckedAt": "2026-12-29T02:20:36.970Z",
+        "lastSuccessfulAt": "2026-12-29T02:20:36.970Z",
         "error": null
       },
       {
@@ -25,8 +25,8 @@
         "name": "Maharashtra WRD River & Dam RTDAS",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-28T18:55:52.559Z",
-        "lastSuccessfulAt": "2026-12-28T18:55:52.559Z",
+        "sourceCheckedAt": "2026-12-29T02:20:48.553Z",
+        "lastSuccessfulAt": "2026-12-29T02:20:48.553Z",
         "error": "RTDAS responded, but all configured readings are older than the freshness limit."
       },
       {
@@ -34,8 +34,8 @@
         "name": "Maharashtra WRD Pravah Daily Storage",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-28T18:55:52.559Z",
-        "lastSuccessfulAt": "2026-12-28T07:59:17.147Z",
+        "sourceCheckedAt": "2026-12-29T02:20:48.553Z",
+        "lastSuccessfulAt": "2026-12-28T18:55:52.559Z",
         "error": "Pravah daily report request timed out."
       },
       {
@@ -43,15 +43,15 @@
         "name": "Alert and incident sources",
         "type": "events",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-28T18:55:41.033Z",
-        "lastSuccessfulAt": "2026-12-28T18:55:41.033Z",
+        "sourceCheckedAt": "2026-12-29T02:20:37.194Z",
+        "lastSuccessfulAt": "2026-12-29T02:20:37.194Z",
         "error": "imd_nowcast: fetch failed; ndma_sachet: NDMA SACHET returned an invalid RSS document"
       },
       {
         "id": "imd_nowcast",
         "name": "IMD Pune Nowcast",
         "status": "unavailable",
-        "sourceCheckedAt": "2026-12-28T18:55:41.033Z",
+        "sourceCheckedAt": "2026-12-29T02:20:37.194Z",
         "lastSuccessfulAt": "2026-12-20T20:43:15.024Z",
         "error": "fetch failed",
         "type": "alerts"
@@ -60,7 +60,7 @@
         "id": "ndma_sachet",
         "name": "NDMA SACHET Maharashtra CAP",
         "status": "unavailable",
-        "sourceCheckedAt": "2026-12-28T18:55:41.033Z",
+        "sourceCheckedAt": "2026-12-29T02:20:37.194Z",
         "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
         "error": "NDMA SACHET returned an invalid RSS document",
         "type": "alerts"
@@ -69,8 +69,8 @@
         "id": "indian_express_pune",
         "name": "Indian Express Pune",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-28T18:55:41.033Z",
-        "lastSuccessfulAt": "2026-12-28T18:55:41.033Z",
+        "sourceCheckedAt": "2026-12-29T02:20:37.194Z",
+        "lastSuccessfulAt": "2026-12-29T02:20:37.194Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -80,19 +80,19 @@
         "id": "hindustan_times_pune",
         "name": "Hindustan Times Pune",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-28T18:55:41.033Z",
-        "lastSuccessfulAt": "2026-12-28T18:55:41.033Z",
+        "sourceCheckedAt": "2026-12-29T02:20:37.194Z",
+        "lastSuccessfulAt": "2026-12-29T02:20:37.194Z",
         "error": null,
         "etag": null,
-        "itemsCollected": 1,
+        "itemsCollected": 0,
         "type": "incidents"
       },
       {
         "id": "pune_metro",
         "name": "Pune Metro Official Updates",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-28T18:55:41.033Z",
-        "lastSuccessfulAt": "2026-12-28T18:55:41.033Z",
+        "sourceCheckedAt": "2026-12-29T02:20:37.194Z",
+        "lastSuccessfulAt": "2026-12-29T02:20:37.194Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -102,8 +102,8 @@
         "id": "free_news_api",
         "name": "FreeNewsAPI trusted-media discovery",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-28T18:55:41.033Z",
-        "lastSuccessfulAt": "2026-12-28T18:55:41.033Z",
+        "sourceCheckedAt": "2026-12-29T02:20:37.194Z",
+        "lastSuccessfulAt": "2026-12-29T02:20:37.194Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -113,8 +113,8 @@
         "id": "newsdata_io",
         "name": "NewsData.io trusted-media backup",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-28T18:55:41.033Z",
-        "lastSuccessfulAt": "2026-12-28T18:55:41.033Z",
+        "sourceCheckedAt": "2026-12-29T02:20:37.194Z",
+        "lastSuccessfulAt": "2026-12-29T02:20:37.194Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -124,12 +124,12 @@
         "id": "google_news_discovery",
         "name": "Google News trusted-media discovery",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-28T18:55:41.033Z",
-        "lastSuccessfulAt": "2026-12-28T18:55:41.033Z",
+        "sourceCheckedAt": "2026-12-29T02:20:37.194Z",
+        "lastSuccessfulAt": "2026-12-29T02:20:37.194Z",
         "error": null,
-        "itemsCollected": 33,
-        "itemsQualified": 33,
-        "itemsMaterialized": 24,
+        "itemsCollected": 32,
+        "itemsQualified": 32,
+        "itemsMaterialized": 19,
         "type": "incidents"
       },
       {
@@ -137,8 +137,8 @@
         "name": "Official River & Dam Intelligence",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-28T18:55:52.559Z",
-        "lastSuccessfulAt": "2026-12-28T18:55:52.559Z",
+        "sourceCheckedAt": "2026-12-29T02:20:48.553Z",
+        "lastSuccessfulAt": "2026-12-29T02:20:48.553Z",
         "error": "Pravah: Pravah daily report request timed out."
       }
     ],
@@ -500,29 +500,29 @@
   "liveReadiness": {
     "officialSourcesConfigured": 7,
     "trustedMediaSourcesConfigured": 28,
-    "alertsAvailable": 1,
-    "incidentsAvailable": 13,
+    "alertsAvailable": 2,
+    "incidentsAvailable": 9,
     "weatherRegionsAvailable": 5,
     "journeyAssessmentsAvailable": 3
   },
   "developingSituations": [
     {
-      "id": "animal-hazard-developing-pune-seven-year-old-girl-killed-in-leopard-attack-while-playing-o",
-      "title": "Developing: Pune: Seven-year-old girl killed in leopard attack while playing outside house in Junnar",
+      "id": "public-safety-developing-ravindra-dhangekar-alleges-pune-police-withdrew-his-security-cove",
+      "title": "Developing: Ravindra Dhangekar alleges Pune police withdrew his security cover after criticism over Ballr Pub firing | Hindustan Times",
       "status": "developing",
       "confirmation": "Awaiting official confirmation",
-      "source": "Mid-day",
+      "source": "Hindustan Times Pune",
       "trust": "B",
-      "updatedAt": "2026-12-27T02:04:00.000Z"
+      "updatedAt": "2026-12-29T02:13:30.000Z"
     },
     {
-      "id": "public-safety-developing-pune-pub-firing-minor-held-after-shootout-may-have-links-to-a-gan",
-      "title": "Developing: Pune pub firing: Minor held after shootout; may have links to a gang, say cops",
+      "id": "flood-developing-pcmc-flood-lines-नद्यांच्या-पूररेषा-नव्याने-ठरणार-राज्य-सरकारकडून-समिती-न",
+      "title": "Developing: PCMC Flood Lines : नद्यांच्या पूररेषा नव्याने ठरणार; राज्य सरकारकडून समिती नियुक्त, मुळा, पवना, इंद्रायणीला मिळणार नवी दिशा",
       "status": "developing",
       "confirmation": "Awaiting official confirmation",
-      "source": "The Hindu",
+      "source": "eSakal Pune",
       "trust": "B",
-      "updatedAt": "2026-12-27T07:01:38.000Z"
+      "updatedAt": "2026-12-27T16:01:12.000Z"
     },
     {
       "id": "public-safety-developing-pune-pub-firing-man-held-for-coordinating-with-other-accused-four",
@@ -534,33 +534,6 @@
       "updatedAt": "2026-12-28T16:46:53.000Z"
     },
     {
-      "id": "accident-developing-woman-killed-15-injured-in-bus-accident-on-mumbai-pune-expressway-2026",
-      "title": "Developing: Woman killed, 15 injured in bus accident on Mumbai-Pune Expressway",
-      "status": "developing",
-      "confirmation": "Awaiting official confirmation",
-      "source": "Deccan Herald",
-      "trust": "B",
-      "updatedAt": "2026-12-26T07:41:28.000Z"
-    },
-    {
-      "id": "public-safety-developing-video-ndtv-marathi-04-pm-headlines-sanjay-raut-vs-ban-pune-firing",
-      "title": "Developing: Video | NDTV Marathi 04 PM Headlines| Sanjay Raut Vs Ban | Pune Firing | Sheikh Hasina | Manoj Jarange",
-      "status": "developing",
-      "confirmation": "Awaiting official confirmation",
-      "source": "NDTV",
-      "trust": "B",
-      "updatedAt": "2026-12-28T10:40:29.000Z"
-    },
-    {
-      "id": "public-safety-developing-pune-pub-firing-suspect-held-within-4-hours-after-exchange-of-fir",
-      "title": "Developing: Pune pub firing: Suspect held within 4 hours after exchange of fire with police",
-      "status": "developing",
-      "confirmation": "Awaiting official confirmation",
-      "source": "ThePrint",
-      "trust": "B",
-      "updatedAt": "2026-12-27T10:46:23.000Z"
-    },
-    {
       "id": "public-safety-developing-pune-pub-firing-two-minors-among-three-held-probe-indicates-rohit",
       "title": "Developing: Pune pub firing: Two minors among three held, probe indicates Rohit Godara gang connections",
       "status": "developing",
@@ -570,13 +543,31 @@
       "updatedAt": "2026-12-27T16:45:36.000Z"
     },
     {
-      "id": "public-safety-developing-juvenile-held-for-firing-outside-sanjay-dutt-co-owned-ballr-pub-i",
-      "title": "Developing: Juvenile held for firing outside Sanjay Dutt co-owned Ballr pub in Pune",
+      "id": "public-safety-developing-pune-kalyaninagar-pub-got-rs-5cr-extortion-call-within-30-minutes",
+      "title": "Developing: Pune: Kalyaninagar pub got Rs 5cr extortion call within 30 minutes of parking lot shooting, police say",
       "status": "developing",
       "confirmation": "Awaiting official confirmation",
-      "source": "Mid-day",
+      "source": "Times of India",
       "trust": "B",
-      "updatedAt": "2026-12-28T02:14:00.000Z"
+      "updatedAt": "2026-12-29T00:21:00.000Z"
+    },
+    {
+      "id": "accident-developing-mumbai-pune-expressway-accident-multi-vehicle-collision-woman-killed-s",
+      "title": "Developing: Mumbai-Pune Expressway Accident: Multi-Vehicle Collision; Woman Killed, Several Injured. What We Know",
+      "status": "developing",
+      "confirmation": "Awaiting official confirmation",
+      "source": "NDTV",
+      "trust": "B",
+      "updatedAt": "2026-12-26T06:56:41.000Z"
+    },
+    {
+      "id": "accident-developing-24-yr-old-killed-14-injured-in-mum-pune-expressway-crash-mumbai-news-2",
+      "title": "Developing: 24-yr-old killed, 14 injured in Mum-Pune expressway crash | Mumbai news",
+      "status": "developing",
+      "confirmation": "Awaiting official confirmation",
+      "source": "Hindustan Times Pune",
+      "trust": "B",
+      "updatedAt": "2026-12-27T02:09:00.000Z"
     },
     {
       "id": "accident-developing-20-year-old-engineering-student-killed-as-fuel-tanker-hits-scooter-in-",
@@ -588,15 +579,6 @@
       "updatedAt": "2026-12-27T02:11:20.000Z"
     },
     {
-      "id": "public-safety-developing-pune-baller-pub-firing-suspect-shot-on-leg-in-police-encounter-he",
-      "title": "Developing: Pune Baller pub firing suspect shot on leg in police encounter; held | Hindustan Times",
-      "status": "developing",
-      "confirmation": "Awaiting official confirmation",
-      "source": "Hindustan Times Pune",
-      "trust": "B",
-      "updatedAt": "2026-12-27T08:29:09.000Z"
-    },
-    {
       "id": "fire-developing-अक्षया-देवधरच्या-पुण्यातील-साड्यांच्या-दुकानाला-आग-पुन्हा-सुरू-केला-बिजनेस",
       "title": "Developing: अक्षया देवधरच्या पुण्यातील साड्यांच्या दुकानाला आग, पुन्हा सुरू केला बिजनेस, व्हिडीओ शेअर करत म्हणाली...",
       "status": "developing",
@@ -604,15 +586,6 @@
       "source": "Lokmat Pune",
       "trust": "B",
       "updatedAt": "2026-12-28T08:01:00.000Z"
-    },
-    {
-      "id": "accident-developing-मुंबई-पुणे-एक्सप्रेस-वेवर-दोन-अपघातात-तिघांचा-मृत्यू-पुणे-लेनवर-३-वाहन",
-      "title": "Developing: मुंबई-पुणे एक्सप्रेस वेवर दोन अपघातात तिघांचा मृत्यू; पुणे लेनवर ३ वाहनांची धडक, मुंबई लेनवर टेंपो-बस रस्त्याकडेला उलटली",
-      "status": "developing",
-      "confirmation": "Awaiting official confirmation",
-      "source": "eSakal Pune",
-      "trust": "B",
-      "updatedAt": "2026-12-26T02:36:06.000Z"
     },
     {
       "id": "accident-developing-दाम्पत्याच्या-दुचाकीला-ट्रकची-धडक-पत्नीचा-मृत्यू-पती-गंभीर-जखमी-कात्रज",
@@ -624,13 +597,13 @@
       "updatedAt": "2026-12-28T09:43:00.000Z"
     },
     {
-      "id": "public-safety-developing-pune-bowler-pub-firing-पुण्यातील-बॉलर-पब-गोळीबार-प्रकरणात-मोठी-का",
-      "title": "Developing: Pune Bowler Pub Firing : पुण्यातील बॉलर पब गोळीबार प्रकरणात मोठी कारवाई; सज्ञान आरोपीला तीन दिवसांची पोलीस कोठडी",
+      "id": "flood-developing-पूर्व-हवेलीत-फॅन्सी-नंबर-प्लेटचा-सुळसुळाट-पोलिसांचा-धाक-उरला-नाही-fancy-n",
+      "title": "Developing: पूर्व हवेलीत फॅन्सी नंबर प्लेटचा सुळसुळाट, पोलिसांचा धाक उरला नाही | Fancy Number Plates Surge in Purva Haveli Pune",
       "status": "developing",
       "confirmation": "Awaiting official confirmation",
       "source": "eSakal Pune",
       "trust": "B",
-      "updatedAt": "2026-12-27T13:39:05.000Z"
+      "updatedAt": "2026-12-28T11:36:23.000Z"
     }
   ],
   "citizenNote": "Production user testing release uses configured official/trusted source registry and generated intelligence. Some external feeds may require server-side collectors or API access."
