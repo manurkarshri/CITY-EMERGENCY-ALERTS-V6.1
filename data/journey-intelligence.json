@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-29T22:53:30.834Z",
+  "generatedAt": "2026-12-30T03:28:59.383Z",
   "status": "healthy",
   "journeys": [
     {
@@ -8,7 +8,7 @@
       "start": "Kharadi",
       "destination": "Hinjawadi",
       "departure": "now",
-      "generatedAt": "2026-12-29T22:53:30.833Z",
+      "generatedAt": "2026-12-30T03:28:59.383Z",
       "bestRoute": {
         "id": "kharadi-hinjawadi-pashan",
         "label": "Kharadi to Hinjawadi via Pashan",
@@ -123,13 +123,20 @@
           "mapsQuery": "Kharadi to Hinjawadi via Baner Wakad",
           "routeType": "known-corridor",
           "journeySuitability": {
-            "score": 80,
-            "label": "Good to Go",
-            "recommendation": "Travel is generally suitable. Allow minor buffer time.",
+            "score": 60,
+            "label": "Proceed with Caution",
+            "recommendation": "Proceed with caution and allow extra travel time.",
             "reasons": [
+              "Developing: Kalyani Nagar pub firing: Gangster Rohit Godara named in FIR may cause delays or safety concerns.",
               "Developing: Pune: Kalyaninagar pub got Rs 5cr extortion call within 30 minutes of parking lot shooting, police say may cause delays or safety concerns."
             ],
             "penalties": [
+              {
+                "eventId": "public-safety-developing-kalyani-nagar-pub-firing-gangster-rohit-godara-named-in-fir-2026-",
+                "category": "public_safety",
+                "penalty": 20,
+                "title": "Developing: Kalyani Nagar pub firing: Gangster Rohit Godara named in FIR"
+              },
               {
                 "eventId": "public-safety-developing-pune-kalyaninagar-pub-got-rs-5cr-extortion-call-within-30-minutes",
                 "category": "public_safety",
@@ -138,12 +145,12 @@
               }
             ]
           },
-          "estimatedTimeMin": 73,
-          "estimatedDelayMin": 8,
+          "estimatedTimeMin": 80,
+          "estimatedDelayMin": 15,
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Baner%20Wakad",
           "rank": 2,
           "recommended": false,
-          "explanation": "Kharadi to Hinjawadi via NH48: Journey suitability is Good to Go (80/100). Estimated travel time is about 73 minutes including around 8 minutes delay. Main reason: Developing: Pune: Kalyaninagar pub got Rs 5cr extortion call within 30 minutes of parking lot shooting, police say may cause delays or safety concerns."
+          "explanation": "Kharadi to Hinjawadi via NH48: Journey suitability is Proceed with Caution (60/100). Estimated travel time is about 80 minutes including around 15 minutes delay. Main reason: Developing: Kalyani Nagar pub firing: Gangster Rohit Godara named in FIR may cause delays or safety concerns."
         }
       ]
     },
@@ -152,7 +159,7 @@
       "start": "Pune",
       "destination": "Lonavala",
       "departure": "now",
-      "generatedAt": "2026-12-29T22:53:30.833Z",
+      "generatedAt": "2026-12-30T03:28:59.383Z",
       "bestRoute": {
         "id": "pune-lonavala-expressway",
         "label": "Pune to Lonavala via Mumbai-Pune Expressway",
@@ -182,34 +189,18 @@
         "mapsQuery": "Pune to Lonavala via Mumbai Pune Expressway",
         "routeType": "known-corridor",
         "journeySuitability": {
-          "score": 60,
-          "label": "Proceed with Caution",
-          "recommendation": "Proceed with caution and allow extra travel time.",
-          "reasons": [
-            "Developing: 24-yr-old killed, 14 injured in Mum-Pune expressway crash | Mumbai news may cause delays or safety concerns.",
-            "Developing: Mumbai-Pune Expressway: 83-year-old woman killed after bus crashes into divider in T2 tunnel may cause delays or safety concerns."
-          ],
-          "penalties": [
-            {
-              "eventId": "accident-developing-24-yr-old-killed-14-injured-in-mum-pune-expressway-crash-mumbai-news-2",
-              "category": "accident",
-              "penalty": 20,
-              "title": "Developing: 24-yr-old killed, 14 injured in Mum-Pune expressway crash | Mumbai news"
-            },
-            {
-              "eventId": "accident-developing-mumbai-pune-expressway-83-year-old-woman-killed-after-bus-crashes-into",
-              "category": "accident",
-              "penalty": 20,
-              "title": "Developing: Mumbai-Pune Expressway: 83-year-old woman killed after bus crashes into divider in T2 tunnel"
-            }
-          ]
+          "score": 100,
+          "label": "Excellent",
+          "recommendation": "Travel conditions look suitable.",
+          "reasons": [],
+          "penalties": []
         },
-        "estimatedTimeMin": 110,
-        "estimatedDelayMin": 15,
+        "estimatedTimeMin": 95,
+        "estimatedDelayMin": 0,
         "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pune%20to%20Lonavala%20via%20Mumbai%20Pune%20Expressway",
         "rank": 1,
         "recommended": true,
-        "explanation": "Best route: Pune to Lonavala via Mumbai-Pune Expressway. Journey suitability is Proceed with Caution (60/100). Estimated travel time is about 110 minutes including around 15 minutes delay. Main reason: Developing: 24-yr-old killed, 14 injured in Mum-Pune expressway crash | Mumbai news may cause delays or safety concerns."
+        "explanation": "Best route: Pune to Lonavala via Mumbai-Pune Expressway. Journey suitability is Excellent (100/100). Estimated travel time is about 95 minutes. No major route-specific disruption detected."
       },
       "routes": [
         {
@@ -241,34 +232,18 @@
           "mapsQuery": "Pune to Lonavala via Mumbai Pune Expressway",
           "routeType": "known-corridor",
           "journeySuitability": {
-            "score": 60,
-            "label": "Proceed with Caution",
-            "recommendation": "Proceed with caution and allow extra travel time.",
-            "reasons": [
-              "Developing: 24-yr-old killed, 14 injured in Mum-Pune expressway crash | Mumbai news may cause delays or safety concerns.",
-              "Developing: Mumbai-Pune Expressway: 83-year-old woman killed after bus crashes into divider in T2 tunnel may cause delays or safety concerns."
-            ],
-            "penalties": [
-              {
-                "eventId": "accident-developing-24-yr-old-killed-14-injured-in-mum-pune-expressway-crash-mumbai-news-2",
-                "category": "accident",
-                "penalty": 20,
-                "title": "Developing: 24-yr-old killed, 14 injured in Mum-Pune expressway crash | Mumbai news"
-              },
-              {
-                "eventId": "accident-developing-mumbai-pune-expressway-83-year-old-woman-killed-after-bus-crashes-into",
-                "category": "accident",
-                "penalty": 20,
-                "title": "Developing: Mumbai-Pune Expressway: 83-year-old woman killed after bus crashes into divider in T2 tunnel"
-              }
-            ]
+            "score": 100,
+            "label": "Excellent",
+            "recommendation": "Travel conditions look suitable.",
+            "reasons": [],
+            "penalties": []
           },
-          "estimatedTimeMin": 110,
-          "estimatedDelayMin": 15,
+          "estimatedTimeMin": 95,
+          "estimatedDelayMin": 0,
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pune%20to%20Lonavala%20via%20Mumbai%20Pune%20Expressway",
           "rank": 1,
           "recommended": true,
-          "explanation": "Best route: Pune to Lonavala via Mumbai-Pune Expressway. Journey suitability is Proceed with Caution (60/100). Estimated travel time is about 110 minutes including around 15 minutes delay. Main reason: Developing: 24-yr-old killed, 14 injured in Mum-Pune expressway crash | Mumbai news may cause delays or safety concerns."
+          "explanation": "Best route: Pune to Lonavala via Mumbai-Pune Expressway. Journey suitability is Excellent (100/100). Estimated travel time is about 95 minutes. No major route-specific disruption detected."
         }
       ]
     },
@@ -277,7 +252,7 @@
       "start": "Swargate",
       "destination": "Sinhagad Road",
       "departure": "now",
-      "generatedAt": "2026-12-29T22:53:30.834Z",
+      "generatedAt": "2026-12-30T03:28:59.383Z",
       "bestRoute": {
         "id": "swargate-sinhagad-road",
         "label": "Swargate to Sinhagad Road",
