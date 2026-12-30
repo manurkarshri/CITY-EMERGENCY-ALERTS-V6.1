@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2026-12-30T03:28:59.309Z",
+  "generatedAt": "2026-12-30T11:14:26.899Z",
   "routes": [],
   "risks": [
     {
@@ -17,7 +17,25 @@
       "impact": "The incident may create an immediate safety risk in the affected area."
     },
     {
-      "id": "public-safety-developing-pune-pub-firing-man-held-for-coordinating-with-other-accused-four",
+      "id": "explosion-developing-bank-of-maharashtra-branch-in-pune-receives-bomb-threat-building-evac",
+      "category": "explosion",
+      "severity": "emergency",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "There may be an immediate risk to life and a wider safety perimeter may be required."
+    },
+    {
+      "id": "public-safety-developing-pune-pub-firing-fugitive-gangster-rohit-godara-booked-shooter-s-h",
+      "category": "public_safety",
+      "severity": "warning",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "The incident may create an immediate safety risk in the affected area."
+    },
+    {
+      "id": "public-safety-developing-pune-pub-firing-gangster-rohit-godara-named-in-fir-fathers-of-two",
       "category": "public_safety",
       "severity": "warning",
       "localities": [],
@@ -66,6 +84,15 @@
       "impact": "The incident may create an immediate safety risk in the affected area."
     },
     {
+      "id": "road-closure-developing-pune-traffic-पुणेकरांसाठी-महत्वाची-बातमी-२-दिवस-वाहतूक-मार्गात-मोठ",
+      "category": "road_closure",
+      "severity": "warning",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "Route may be blocked or diverted."
+    },
+    {
       "id": "accident-developing-पुणे-नाशिक-महामार्गावर-भीषण-अपघात-खासगी-बसच्या-धडकेत-२०-वर्षीय-नृत्यां",
       "category": "accident",
       "severity": "watch",
@@ -75,22 +102,13 @@
       "impact": "Traffic delays are likely near the incident location."
     },
     {
-      "id": "accident-developing-दाम्पत्याच्या-दुचाकीला-ट्रकची-धडक-पत्नीचा-मृत्यू-पती-गंभीर-जखमी-कात्रज",
-      "category": "accident",
-      "severity": "watch",
+      "id": "flood-developing-pcmc-standing-committee-स्थायी-समितीच्या-कारभाऱ्यांत-बदलाचे-वारे-एक-वर्षा",
+      "category": "flood",
+      "severity": "warning",
       "localities": [],
       "talukas": [],
       "operationalZones": [],
-      "impact": "Traffic delays are likely near the incident location."
-    },
-    {
-      "id": "accident-developing-bus-accident-खासगी-बसच्या-अपघातात-एकाचा-मृत्यू-मुंबई-पुणे-द्रुतगती-मार",
-      "category": "accident",
-      "severity": "watch",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "Traffic delays are likely near the incident location."
+      "impact": "This event may affect local awareness or movement."
     },
     {
       "id": "flood-developing-पुण्याचे-माजी-उपमहापौर-ॲड-एन-टी-निकम-यांचे-निधन-पानशेत-पूरग्रस्तांच्या-वि",
