@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.1.0",
-  "generatedAt": "2026-12-30T18:35:28.286Z",
+  "generatedAt": "2026-12-31T00:01:13.613Z",
   "status": "partial",
   "releaseMode": "production-user-testing",
   "policy": {
@@ -16,8 +16,8 @@
         "name": "Open-Meteo",
         "type": "weather",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-30T18:34:37.975Z",
-        "lastSuccessfulAt": "2026-12-30T18:34:37.975Z",
+        "sourceCheckedAt": "2026-12-31T00:00:25.685Z",
+        "lastSuccessfulAt": "2026-12-31T00:00:25.685Z",
         "error": null
       },
       {
@@ -25,8 +25,8 @@
         "name": "Maharashtra WRD River & Dam RTDAS",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-30T18:34:49.602Z",
-        "lastSuccessfulAt": "2026-12-30T18:34:49.602Z",
+        "sourceCheckedAt": "2026-12-31T00:00:46.837Z",
+        "lastSuccessfulAt": "2026-12-31T00:00:46.837Z",
         "error": "RTDAS responded, but all configured readings are older than the freshness limit."
       },
       {
@@ -34,8 +34,8 @@
         "name": "Maharashtra WRD Pravah Daily Storage",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-30T18:34:49.602Z",
-        "lastSuccessfulAt": "2026-12-30T11:14:00.038Z",
+        "sourceCheckedAt": "2026-12-31T00:00:46.837Z",
+        "lastSuccessfulAt": "2026-12-30T18:34:49.602Z",
         "error": "Pravah daily report request timed out."
       },
       {
@@ -43,15 +43,15 @@
         "name": "Alert and incident sources",
         "type": "events",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-30T18:34:38.210Z",
-        "lastSuccessfulAt": "2026-12-30T18:34:38.210Z",
+        "sourceCheckedAt": "2026-12-31T00:00:25.872Z",
+        "lastSuccessfulAt": "2026-12-31T00:00:25.872Z",
         "error": "imd_nowcast: fetch failed; ndma_sachet: NDMA SACHET returned an invalid RSS document"
       },
       {
         "id": "imd_nowcast",
         "name": "IMD Pune Nowcast",
         "status": "unavailable",
-        "sourceCheckedAt": "2026-12-30T18:34:38.210Z",
+        "sourceCheckedAt": "2026-12-31T00:00:25.872Z",
         "lastSuccessfulAt": "2026-12-20T20:43:15.024Z",
         "error": "fetch failed",
         "type": "alerts"
@@ -60,7 +60,7 @@
         "id": "ndma_sachet",
         "name": "NDMA SACHET Maharashtra CAP",
         "status": "unavailable",
-        "sourceCheckedAt": "2026-12-30T18:34:38.210Z",
+        "sourceCheckedAt": "2026-12-31T00:00:25.872Z",
         "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
         "error": "NDMA SACHET returned an invalid RSS document",
         "type": "alerts"
@@ -69,8 +69,8 @@
         "id": "indian_express_pune",
         "name": "Indian Express Pune",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-30T18:34:38.210Z",
-        "lastSuccessfulAt": "2026-12-30T18:34:38.210Z",
+        "sourceCheckedAt": "2026-12-31T00:00:25.872Z",
+        "lastSuccessfulAt": "2026-12-31T00:00:25.872Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -80,8 +80,8 @@
         "id": "hindustan_times_pune",
         "name": "Hindustan Times Pune",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-30T18:34:38.210Z",
-        "lastSuccessfulAt": "2026-12-30T18:34:38.210Z",
+        "sourceCheckedAt": "2026-12-31T00:00:25.872Z",
+        "lastSuccessfulAt": "2026-12-31T00:00:25.872Z",
         "error": null,
         "etag": null,
         "itemsCollected": 1,
@@ -91,8 +91,8 @@
         "id": "pune_metro",
         "name": "Pune Metro Official Updates",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-30T18:34:38.210Z",
-        "lastSuccessfulAt": "2026-12-30T18:34:38.210Z",
+        "sourceCheckedAt": "2026-12-31T00:00:25.872Z",
+        "lastSuccessfulAt": "2026-12-31T00:00:25.872Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -102,8 +102,8 @@
         "id": "free_news_api",
         "name": "FreeNewsAPI trusted-media discovery",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-30T18:34:38.210Z",
-        "lastSuccessfulAt": "2026-12-30T18:34:38.210Z",
+        "sourceCheckedAt": "2026-12-31T00:00:25.872Z",
+        "lastSuccessfulAt": "2026-12-31T00:00:25.872Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -112,24 +112,22 @@
       {
         "id": "newsdata_io",
         "name": "NewsData.io trusted-media backup",
-        "status": "healthy",
-        "sourceCheckedAt": "2026-12-30T18:34:38.210Z",
+        "status": "unavailable",
+        "sourceCheckedAt": "2026-12-31T00:00:25.872Z",
         "lastSuccessfulAt": "2026-12-30T18:34:38.210Z",
-        "error": null,
-        "etag": null,
-        "itemsCollected": 0,
+        "error": "This operation was aborted",
         "type": "incidents"
       },
       {
         "id": "google_news_discovery",
         "name": "Google News trusted-media discovery",
         "status": "healthy",
-        "sourceCheckedAt": "2026-12-30T18:34:38.210Z",
-        "lastSuccessfulAt": "2026-12-30T18:34:38.210Z",
+        "sourceCheckedAt": "2026-12-31T00:00:25.872Z",
+        "lastSuccessfulAt": "2026-12-31T00:00:25.872Z",
         "error": null,
         "itemsCollected": 17,
         "itemsQualified": 17,
-        "itemsMaterialized": 16,
+        "itemsMaterialized": 15,
         "type": "incidents"
       },
       {
@@ -137,8 +135,8 @@
         "name": "Official River & Dam Intelligence",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2026-12-30T18:34:49.602Z",
-        "lastSuccessfulAt": "2026-12-30T18:34:49.602Z",
+        "sourceCheckedAt": "2026-12-31T00:00:46.837Z",
+        "lastSuccessfulAt": "2026-12-31T00:00:46.837Z",
         "error": "Pravah: Pravah daily report request timed out."
       }
     ],
@@ -507,13 +505,13 @@
   },
   "developingSituations": [
     {
-      "id": "explosion-developing-khoon-ka-badla-pune-s-bank-of-maharashtra-branch-evacuated-after-bomb",
-      "title": "Developing: 'Khoon Ka Badla': Pune's Bank Of Maharashtra Branch Evacuated After Bomb Threat Email",
+      "id": "explosion-developing-bank-of-maharashtra-branch-in-pune-receives-bomb-threat-building-evac",
+      "title": "Developing: Bank of Maharashtra branch in Pune receives bomb threat; building evacuated",
       "status": "developing",
       "confirmation": "Awaiting official confirmation",
-      "source": "NDTV",
+      "source": "ThePrint",
       "trust": "B",
-      "updatedAt": "2026-12-30T10:33:43.000Z"
+      "updatedAt": "2026-12-30T09:46:31.000Z"
     },
     {
       "id": "flood-developing-pcmc-standing-committee-स्थायी-समितीच्या-कारभाऱ्यांत-बदलाचे-वारे-एक-वर्षा",
@@ -532,15 +530,6 @@
       "source": "ThePrint",
       "trust": "B",
       "updatedAt": "2026-12-30T02:45:03.000Z"
-    },
-    {
-      "id": "public-safety-developing-pune-pub-firing-fugitive-gangster-rohit-godara-booked-shooter-s-h",
-      "title": "Developing: Pune pub firing: Fugitive gangster Rohit Godara booked, shooter’s handler held",
-      "status": "developing",
-      "confirmation": "Awaiting official confirmation",
-      "source": "Indian Express Pune",
-      "trust": "B",
-      "updatedAt": "2026-12-29T07:48:07.000Z"
     },
     {
       "id": "public-safety-developing-pune-pub-shooting-planned-in-canada-by-rohit-godara-gang-say-poli",
@@ -579,6 +568,15 @@
       "updatedAt": "2026-12-30T14:24:00.000Z"
     },
     {
+      "id": "accident-developing-पुणे-नाशिक-महामार्गावर-भीषण-अपघात-खासगी-बसच्या-धडकेत-२०-वर्षीय-नृत्यां",
+      "title": "Developing: पुणे-नाशिक महामार्गावर भीषण अपघात! खासगी बसच्या धडकेत २० वर्षीय नृत्यांगना तरुणीचा मृत्यू, चालक फरार",
+      "status": "developing",
+      "confirmation": "Awaiting official confirmation",
+      "source": "eSakal Pune",
+      "trust": "B",
+      "updatedAt": "2026-12-29T10:36:01.000Z"
+    },
+    {
       "id": "road-closure-developing-pune-new-year-traffic-diversions-नववर्षाच्या-स्वागतासाठी-पुण्यातील",
       "title": "Developing: Pune New Year Traffic Diversions : नववर्षाच्या स्वागतासाठी पुण्यातील वाहतुकीत मोठे बदल; ३१ डिसेंबरला एफसी, जेएम आणि एमजी रोडवर सायंकाळी पाचपासून प्रवेशबंदी",
       "status": "developing",
@@ -588,13 +586,13 @@
       "updatedAt": "2026-12-30T14:50:08.000Z"
     },
     {
-      "id": "accident-developing-पुणे-नाशिक-महामार्गावर-भीषण-अपघात-खासगी-बसच्या-धडकेत-२०-वर्षीय-नृत्यां",
-      "title": "Developing: पुणे-नाशिक महामार्गावर भीषण अपघात! खासगी बसच्या धडकेत २० वर्षीय नृत्यांगना तरुणीचा मृत्यू, चालक फरार",
+      "id": "accident-developing-दाम्पत्याच्या-दुचाकीला-ट्रकची-धडक-पत्नीचा-मृत्यू-पती-गंभीर-जखमी-कात्रज",
+      "title": "Developing: दाम्पत्याच्या दुचाकीला ट्रकची धडक; पत्नीचा मृत्यू, पती गंभीर जखमी, कात्रज चौकातील घटना",
       "status": "developing",
       "confirmation": "Awaiting official confirmation",
-      "source": "eSakal Pune",
+      "source": "Lokmat Pune",
       "trust": "B",
-      "updatedAt": "2026-12-29T10:36:01.000Z"
+      "updatedAt": "2026-12-28T09:43:00.000Z"
     },
     {
       "id": "flood-developing-पुण्याचे-माजी-उपमहापौर-ॲड-एन-टी-निकम-यांचे-निधन-पानशेत-पूरग्रस्तांच्या-वि",
