@@ -4,10 +4,10 @@
     "version": "6.1.0-production-user-testing",
     "milestone": "Production User Testing Release",
     "status": "partial",
-    "buildTime": "2026-12-31T21:02:19.596Z",
+    "buildTime": "2027-01-01T01:53:21.111Z",
     "note": "The application built successfully, but one or more live data sources are stale, unavailable, or not connected.",
-    "alerts": 0,
-    "incidents": 3,
+    "alerts": 1,
+    "incidents": 8,
     "weatherRegions": 5,
     "riverEvents": 0,
     "journeys": 3,
@@ -15,9 +15,9 @@
     "trustedMediaSourcesConfigured": 28,
     "sourceSummary": {
       "total": 13,
-      "healthy": 6,
+      "healthy": 7,
       "stale": 4,
-      "unavailable": 3,
+      "unavailable": 2,
       "unverified": 0
     }
   }

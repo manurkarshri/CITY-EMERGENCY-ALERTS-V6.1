@@ -1,126 +1,10 @@
 {
   "schemaVersion": "6.1.0",
-  "windowStartedAt": "2026-12-24T21:41:55.136Z",
-  "generatedAt": "2026-12-31T21:02:19.639Z",
+  "windowStartedAt": "2026-12-25T01:57:00.400Z",
+  "generatedAt": "2027-01-01T01:53:21.155Z",
   "requiredWindowHours": 168,
-  "observedWindowHours": 167.3,
+  "observedWindowHours": 167.9,
   "observations": [
-    {
-      "observedAt": "2026-12-24T21:41:55.136Z",
-      "sources": [
-        {
-          "id": "open_meteo",
-          "status": "healthy",
-          "sourceCheckedAt": "2026-12-24T21:41:16.150Z",
-          "lastSuccessfulAt": "2026-12-24T21:41:16.150Z",
-          "ageMinutes": 1,
-          "error": null
-        },
-        {
-          "id": "maharashtra_rtdas",
-          "status": "stale",
-          "sourceCheckedAt": "2026-12-24T21:41:27.864Z",
-          "lastSuccessfulAt": "2026-12-24T21:41:27.864Z",
-          "ageMinutes": 0,
-          "error": "RTDAS responded, but all configured readings are older than the freshness limit."
-        },
-        {
-          "id": "maharashtra_pravah",
-          "status": "stale",
-          "sourceCheckedAt": "2026-12-24T21:41:27.864Z",
-          "lastSuccessfulAt": "2026-12-24T16:40:08.919Z",
-          "ageMinutes": 302,
-          "error": "Pravah daily report request timed out."
-        },
-        {
-          "id": "event_feeds",
-          "status": "stale",
-          "sourceCheckedAt": "2026-12-24T21:41:16.325Z",
-          "lastSuccessfulAt": "2026-12-24T21:41:16.325Z",
-          "ageMinutes": 1,
-          "error": "imd_nowcast: fetch failed; ndma_sachet: NDMA SACHET returned an invalid RSS document; indian_express_pune: Indian Express indexed RSS request failed with HTTP 429"
-        },
-        {
-          "id": "imd_nowcast",
-          "status": "unavailable",
-          "sourceCheckedAt": "2026-12-24T21:41:16.325Z",
-          "lastSuccessfulAt": "2026-12-20T20:43:15.024Z",
-          "ageMinutes": 5819,
-          "error": "fetch failed"
-        },
-        {
-          "id": "ndma_sachet",
-          "status": "unavailable",
-          "sourceCheckedAt": "2026-12-24T21:41:16.325Z",
-          "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
-          "ageMinutes": 32410,
-          "error": "NDMA SACHET returned an invalid RSS document"
-        },
-        {
-          "id": "indian_express_pune",
-          "status": "stale",
-          "sourceCheckedAt": "2026-12-24T21:41:16.325Z",
-          "lastSuccessfulAt": "2026-12-24T16:39:57.528Z",
-          "ageMinutes": 302,
-          "error": "Indian Express indexed RSS request failed with HTTP 429"
-        },
-        {
-          "id": "hindustan_times_pune",
-          "status": "healthy",
-          "sourceCheckedAt": "2026-12-24T21:41:16.325Z",
-          "lastSuccessfulAt": "2026-12-24T21:41:16.325Z",
-          "ageMinutes": 1,
-          "error": null
-        },
-        {
-          "id": "pune_metro",
-          "status": "healthy",
-          "sourceCheckedAt": "2026-12-24T21:41:16.325Z",
-          "lastSuccessfulAt": "2026-12-24T21:41:16.325Z",
-          "ageMinutes": 1,
-          "error": null
-        },
-        {
-          "id": "free_news_api",
-          "status": "healthy",
-          "sourceCheckedAt": "2026-12-24T21:41:16.325Z",
-          "lastSuccessfulAt": "2026-12-24T21:41:16.325Z",
-          "ageMinutes": 1,
-          "error": null
-        },
-        {
-          "id": "newsdata_io",
-          "status": "healthy",
-          "sourceCheckedAt": "2026-12-24T21:41:16.325Z",
-          "lastSuccessfulAt": "2026-12-24T21:41:16.325Z",
-          "ageMinutes": 1,
-          "error": null
-        },
-        {
-          "id": "google_news_discovery",
-          "status": "healthy",
-          "sourceCheckedAt": "2026-12-24T21:41:16.325Z",
-          "lastSuccessfulAt": "2026-12-24T21:41:16.325Z",
-          "ageMinutes": 1,
-          "error": null
-        },
-        {
-          "id": "river_dam_feeds",
-          "status": "stale",
-          "sourceCheckedAt": "2026-12-24T21:41:27.864Z",
-          "lastSuccessfulAt": "2026-12-24T21:41:27.864Z",
-          "ageMinutes": 0,
-          "error": "Pravah: Pravah daily report request timed out."
-        }
-      ],
-      "counts": {
-        "alerts": 0,
-        "incidents": 3,
-        "googleDiscoveries": 3,
-        "googleMaterialized": 3,
-        "googleRejected": 0
-      }
-    },
     {
       "observedAt": "2026-12-25T01:57:00.400Z",
       "sources": [
@@ -3251,6 +3135,122 @@
         "googleDiscoveries": 3,
         "googleMaterialized": 2,
         "googleRejected": 1
+      }
+    },
+    {
+      "observedAt": "2027-01-01T01:53:21.155Z",
+      "sources": [
+        {
+          "id": "open_meteo",
+          "status": "healthy",
+          "sourceCheckedAt": "2027-01-01T01:52:43.261Z",
+          "lastSuccessfulAt": "2027-01-01T01:52:43.261Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "maharashtra_rtdas",
+          "status": "stale",
+          "sourceCheckedAt": "2027-01-01T01:52:54.778Z",
+          "lastSuccessfulAt": "2027-01-01T01:52:54.778Z",
+          "ageMinutes": 0,
+          "error": "RTDAS responded, but all configured readings are older than the freshness limit."
+        },
+        {
+          "id": "maharashtra_pravah",
+          "status": "stale",
+          "sourceCheckedAt": "2027-01-01T01:52:54.778Z",
+          "lastSuccessfulAt": "2026-12-31T21:01:53.269Z",
+          "ageMinutes": 291,
+          "error": "Pravah daily report request timed out."
+        },
+        {
+          "id": "event_feeds",
+          "status": "stale",
+          "sourceCheckedAt": "2027-01-01T01:52:43.464Z",
+          "lastSuccessfulAt": "2027-01-01T01:52:43.464Z",
+          "ageMinutes": 1,
+          "error": "imd_nowcast: fetch failed; ndma_sachet: NDMA SACHET returned an invalid RSS document"
+        },
+        {
+          "id": "imd_nowcast",
+          "status": "unavailable",
+          "sourceCheckedAt": "2027-01-01T01:52:43.464Z",
+          "lastSuccessfulAt": "2026-12-20T20:43:15.024Z",
+          "ageMinutes": 16150,
+          "error": "fetch failed"
+        },
+        {
+          "id": "ndma_sachet",
+          "status": "unavailable",
+          "sourceCheckedAt": "2027-01-01T01:52:43.464Z",
+          "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
+          "ageMinutes": 42741,
+          "error": "NDMA SACHET returned an invalid RSS document"
+        },
+        {
+          "id": "indian_express_pune",
+          "status": "healthy",
+          "sourceCheckedAt": "2027-01-01T01:52:43.464Z",
+          "lastSuccessfulAt": "2027-01-01T01:52:43.464Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "hindustan_times_pune",
+          "status": "healthy",
+          "sourceCheckedAt": "2027-01-01T01:52:43.464Z",
+          "lastSuccessfulAt": "2027-01-01T01:52:43.464Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "pune_metro",
+          "status": "healthy",
+          "sourceCheckedAt": "2027-01-01T01:52:43.464Z",
+          "lastSuccessfulAt": "2027-01-01T01:52:43.464Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "free_news_api",
+          "status": "healthy",
+          "sourceCheckedAt": "2027-01-01T01:52:43.464Z",
+          "lastSuccessfulAt": "2027-01-01T01:52:43.464Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "newsdata_io",
+          "status": "healthy",
+          "sourceCheckedAt": "2027-01-01T01:52:43.464Z",
+          "lastSuccessfulAt": "2027-01-01T01:52:43.464Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "google_news_discovery",
+          "status": "healthy",
+          "sourceCheckedAt": "2027-01-01T01:52:43.464Z",
+          "lastSuccessfulAt": "2027-01-01T01:52:43.464Z",
+          "ageMinutes": 1,
+          "error": null
+        },
+        {
+          "id": "river_dam_feeds",
+          "status": "stale",
+          "sourceCheckedAt": "2027-01-01T01:52:54.778Z",
+          "lastSuccessfulAt": "2027-01-01T01:52:54.778Z",
+          "ageMinutes": 0,
+          "error": "Pravah: Pravah daily report request timed out."
+        }
+      ],
+      "counts": {
+        "alerts": 1,
+        "incidents": 8,
+        "googleDiscoveries": 14,
+        "googleMaterialized": 9,
+        "googleRejected": 5
       }
     }
   ]
