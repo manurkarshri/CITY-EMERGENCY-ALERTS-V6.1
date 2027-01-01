@@ -1,25 +1,25 @@
 {
   "schemaVersion": "6.1.0",
-  "generatedAt": "2027-01-01T01:53:20.967Z",
+  "generatedAt": "2027-01-01T09:40:32.791Z",
   "weatherSource": {
-    "status": "current",
-    "sourceCheckedAt": "2027-01-01T01:52:43.261Z",
+    "status": "stale",
+    "sourceCheckedAt": "2027-01-01T09:39:52.338Z",
     "lastSuccessfulAt": "2027-01-01T01:52:43.261Z",
     "staleAfterMinutes": 60,
     "attribution": {
       "name": "Open-Meteo",
       "url": "https://open-meteo.com/"
     },
-    "error": null
+    "error": "Weather provider could not be reached during the latest check."
   },
   "riverSource": {
     "status": "stale",
-    "sourceCheckedAt": "2027-01-01T01:52:54.778Z",
-    "lastSuccessfulAt": "2027-01-01T01:52:54.778Z",
+    "sourceCheckedAt": "2027-01-01T09:40:06.028Z",
+    "lastSuccessfulAt": "2027-01-01T09:40:06.028Z",
     "error": "Pravah: Pravah daily report request timed out."
   },
   "weatherIntelligence": {
-    "generatedAt": "2027-01-01T01:53:20.965Z",
+    "generatedAt": "2027-01-01T09:40:32.790Z",
     "regions": {
       "pune_city": {
         "label": "Pune City",
@@ -160,7 +160,7 @@
   },
   "riverIntelligence": [],
   "seasonalIntelligence": {
-    "generatedAt": "2027-01-01T01:53:20.966Z",
+    "generatedAt": "2027-01-01T09:40:32.791Z",
     "activeSeason": "winter",
     "priorityHazards": [
       "fog",
@@ -171,7 +171,7 @@
     "advice": "Monitor fog, low visibility, cold wave and air quality."
   },
   "geographicIntelligence": {
-    "generatedAt": "2027-01-01T01:53:20.966Z",
+    "generatedAt": "2027-01-01T09:40:32.791Z",
     "model": "administrative-ui-operational-backend",
     "operationalZones": {
       "river_corridors": [
@@ -252,7 +252,7 @@
     "note": "UI remains Region → Taluka → Locality. Operational geography is used only by intelligence engines."
   },
   "criticalInfrastructure": {
-    "generatedAt": "2027-01-01T01:53:20.966Z",
+    "generatedAt": "2027-01-01T09:40:32.791Z",
     "mode": "on-demand",
     "relevantDomains": [
       "highways"
@@ -290,13 +290,13 @@
     }
   },
   "environmentalImpact": {
-    "generatedAt": "2027-01-01T01:53:20.967Z",
+    "generatedAt": "2027-01-01T09:40:32.791Z",
     "riskLevel": "Normal",
     "impacts": [
-      "7 active transport-related event(s) may affect travel."
+      "5 active transport-related event(s) may affect travel."
     ],
-    "citizenSummary": "7 active transport-related event(s) may affect travel.",
+    "citizenSummary": "5 active transport-related event(s) may affect travel.",
     "seasonalContext": "winter"
   },
-  "story": "6 important alerts require attention."
+  "story": "5 important alerts require attention."
 }
