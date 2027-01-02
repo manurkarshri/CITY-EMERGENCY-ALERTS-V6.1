@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.1.0",
-  "generatedAt": "2027-01-01T22:57:03.049Z",
+  "generatedAt": "2027-01-02T03:23:47.121Z",
   "status": "partial",
   "releaseMode": "production-user-testing",
   "policy": {
@@ -16,8 +16,8 @@
         "name": "Open-Meteo",
         "type": "weather",
         "status": "healthy",
-        "sourceCheckedAt": "2027-01-01T22:56:20.031Z",
-        "lastSuccessfulAt": "2027-01-01T22:56:20.031Z",
+        "sourceCheckedAt": "2027-01-02T03:23:00.222Z",
+        "lastSuccessfulAt": "2027-01-02T03:23:00.222Z",
         "error": null
       },
       {
@@ -25,8 +25,8 @@
         "name": "Maharashtra WRD River & Dam RTDAS",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2027-01-01T22:56:31.628Z",
-        "lastSuccessfulAt": "2027-01-01T22:56:31.628Z",
+        "sourceCheckedAt": "2027-01-02T03:23:11.848Z",
+        "lastSuccessfulAt": "2027-01-02T03:23:11.848Z",
         "error": "RTDAS responded, but all configured readings are older than the freshness limit."
       },
       {
@@ -34,8 +34,8 @@
         "name": "Maharashtra WRD Pravah Daily Storage",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2027-01-01T22:56:31.628Z",
-        "lastSuccessfulAt": "2027-01-01T17:47:19.157Z",
+        "sourceCheckedAt": "2027-01-02T03:23:11.848Z",
+        "lastSuccessfulAt": "2027-01-01T22:56:31.628Z",
         "error": "Pravah daily report request timed out."
       },
       {
@@ -43,15 +43,15 @@
         "name": "Alert and incident sources",
         "type": "events",
         "status": "stale",
-        "sourceCheckedAt": "2027-01-01T22:56:20.227Z",
-        "lastSuccessfulAt": "2027-01-01T22:56:20.227Z",
+        "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
+        "lastSuccessfulAt": "2027-01-02T03:23:00.413Z",
         "error": "imd_nowcast: fetch failed; ndma_sachet: NDMA SACHET returned an invalid RSS document"
       },
       {
         "id": "imd_nowcast",
         "name": "IMD Pune Nowcast",
         "status": "unavailable",
-        "sourceCheckedAt": "2027-01-01T22:56:20.227Z",
+        "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
         "lastSuccessfulAt": "2026-12-20T20:43:15.024Z",
         "error": "fetch failed",
         "type": "alerts"
@@ -60,7 +60,7 @@
         "id": "ndma_sachet",
         "name": "NDMA SACHET Maharashtra CAP",
         "status": "unavailable",
-        "sourceCheckedAt": "2027-01-01T22:56:20.227Z",
+        "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
         "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
         "error": "NDMA SACHET returned an invalid RSS document",
         "type": "alerts"
@@ -69,8 +69,8 @@
         "id": "indian_express_pune",
         "name": "Indian Express Pune",
         "status": "healthy",
-        "sourceCheckedAt": "2027-01-01T22:56:20.227Z",
-        "lastSuccessfulAt": "2027-01-01T22:56:20.227Z",
+        "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
+        "lastSuccessfulAt": "2027-01-02T03:23:00.413Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -80,19 +80,19 @@
         "id": "hindustan_times_pune",
         "name": "Hindustan Times Pune",
         "status": "healthy",
-        "sourceCheckedAt": "2027-01-01T22:56:20.227Z",
-        "lastSuccessfulAt": "2027-01-01T22:56:20.227Z",
+        "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
+        "lastSuccessfulAt": "2027-01-02T03:23:00.413Z",
         "error": null,
         "etag": null,
-        "itemsCollected": 2,
+        "itemsCollected": 1,
         "type": "incidents"
       },
       {
         "id": "pune_metro",
         "name": "Pune Metro Official Updates",
         "status": "healthy",
-        "sourceCheckedAt": "2027-01-01T22:56:20.227Z",
-        "lastSuccessfulAt": "2027-01-01T22:56:20.227Z",
+        "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
+        "lastSuccessfulAt": "2027-01-02T03:23:00.413Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -102,8 +102,8 @@
         "id": "free_news_api",
         "name": "FreeNewsAPI trusted-media discovery",
         "status": "healthy",
-        "sourceCheckedAt": "2027-01-01T22:56:20.227Z",
-        "lastSuccessfulAt": "2027-01-01T22:56:20.227Z",
+        "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
+        "lastSuccessfulAt": "2027-01-02T03:23:00.413Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -113,8 +113,8 @@
         "id": "newsdata_io",
         "name": "NewsData.io trusted-media backup",
         "status": "healthy",
-        "sourceCheckedAt": "2027-01-01T22:56:20.227Z",
-        "lastSuccessfulAt": "2027-01-01T22:56:20.227Z",
+        "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
+        "lastSuccessfulAt": "2027-01-02T03:23:00.413Z",
         "error": null,
         "etag": null,
         "itemsCollected": 0,
@@ -124,11 +124,11 @@
         "id": "google_news_discovery",
         "name": "Google News trusted-media discovery",
         "status": "healthy",
-        "sourceCheckedAt": "2027-01-01T22:56:20.227Z",
-        "lastSuccessfulAt": "2027-01-01T22:56:20.227Z",
+        "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
+        "lastSuccessfulAt": "2027-01-02T03:23:00.413Z",
         "error": null,
-        "itemsCollected": 13,
-        "itemsQualified": 13,
+        "itemsCollected": 10,
+        "itemsQualified": 10,
         "itemsMaterialized": 7,
         "type": "incidents"
       },
@@ -137,8 +137,8 @@
         "name": "Official River & Dam Intelligence",
         "type": "river",
         "status": "stale",
-        "sourceCheckedAt": "2027-01-01T22:56:31.628Z",
-        "lastSuccessfulAt": "2027-01-01T22:56:31.628Z",
+        "sourceCheckedAt": "2027-01-02T03:23:11.848Z",
+        "lastSuccessfulAt": "2027-01-02T03:23:11.848Z",
         "error": "Pravah: Pravah daily report request timed out."
       }
     ],
@@ -501,28 +501,28 @@
     "officialSourcesConfigured": 7,
     "trustedMediaSourcesConfigured": 28,
     "alertsAvailable": 1,
-    "incidentsAvailable": 4,
+    "incidentsAvailable": 5,
     "weatherRegionsAvailable": 5,
     "journeyAssessmentsAvailable": 3
   },
   "developingSituations": [
     {
-      "id": "public-safety-developing-pune-pub-firing-rajasthan-couple-arrested-for-providing-weapons-f",
-      "title": "Developing: Pune pub firing: Rajasthan couple arrested for providing weapons, funds to accused",
+      "id": "public-safety-developing-pune-pub-firing-man-wife-from-rajasthan-among-three-held-couple-p",
+      "title": "Developing: Pune pub firing: Man, wife from Rajasthan among three held; couple provided logistical support",
       "status": "developing",
       "confirmation": "Awaiting official confirmation",
-      "source": "India Today",
+      "source": "ThePrint",
       "trust": "B",
-      "updatedAt": "2027-01-01T05:23:48.000Z"
+      "updatedAt": "2027-01-01T02:46:04.000Z"
     },
     {
-      "id": "accident-developing-tribunal-awards-14-85-lakh-to-parents-of-mechanic-killed-in-2018-accid",
-      "title": "Developing: Tribunal awards ₹14.85 lakh to parents of mechanic killed in 2018 accident",
+      "id": "public-safety-developing-ballr-pub-firing-couple-arrested-from-rajasthan-for-allegedly-arr",
+      "title": "Developing: Ballr pub firing: Couple arrested from Rajasthan for allegedly arranging weapons and shelter for shooters.",
       "status": "developing",
       "confirmation": "Awaiting official confirmation",
       "source": "Hindustan Times Pune",
       "trust": "B",
-      "updatedAt": "2027-01-01T02:04:30.000Z"
+      "updatedAt": "2027-01-02T02:09:40.000Z"
     },
     {
       "id": "road-closure-developing-flyover-work-prompts-traffic-diversion-on-pune-alandi-road-from-to",
@@ -541,6 +541,15 @@
       "source": "Times of India",
       "trust": "B",
       "updatedAt": "2026-12-30T12:02:00.000Z"
+    },
+    {
+      "id": "flood-developing-pune-nashik-highway-वाहतूक-कोंडीच्या-बोजवाऱ्यामुळे-प्रवासी-हैराण-पुणे-नाश",
+      "title": "Developing: Pune Nashik Highway: वाहतूक कोंडीच्या बोजवाऱ्यामुळे प्रवासी हैराण; पुणे-नाशिक महामार्ग, तळेगाव-चाकण-शिक्रापूर मार्गावर वाहनांच्या रांगा",
+      "status": "developing",
+      "confirmation": "Awaiting official confirmation",
+      "source": "eSakal Pune",
+      "trust": "B",
+      "updatedAt": "2027-01-01T04:25:54.000Z"
     },
     {
       "id": "flood-developing-बीडमध्ये-कार-अन्-ट्रेलरची-भीषण-धडक-कारचा-पूर्ण-चक्काचूर-पुण्याहून-परतणारे",

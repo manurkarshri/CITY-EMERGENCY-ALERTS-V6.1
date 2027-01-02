@@ -1,11 +1,11 @@
 {
   "schemaVersion": "6.1.0",
-  "generatedAt": "2027-01-01T22:57:02.876Z",
+  "generatedAt": "2027-01-02T03:23:46.953Z",
   "status": "stale",
   "situation": {
-    "snapshot": "3 important alerts require attention.",
+    "snapshot": "5 important alerts require attention.",
     "weather": {
-      "generatedAt": "2027-01-01T22:57:02.937Z",
+      "generatedAt": "2027-01-02T03:23:47.012Z",
       "regions": {
         "pune_city": {
           "label": "Pune City",
@@ -13,17 +13,17 @@
           "longitude": 73.86876,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2027-01-01T22:56:20.031Z",
-          "observedAt": "2027-01-02T04:15:00+05:30",
-          "temp": 21.3,
+          "sourceCheckedAt": "2027-01-02T03:23:00.222Z",
+          "observedAt": "2027-01-02T08:45:00+05:30",
+          "temp": 21.9,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 9.7,
-          "gust": 9.7,
-          "humidity": 65,
-          "visibility": 11.4,
+          "wind": 13,
+          "gust": 13,
+          "humidity": 60,
+          "visibility": 12.5,
           "weatherCode": 0,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
@@ -40,17 +40,17 @@
           "longitude": 73.76471,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2027-01-01T22:56:20.031Z",
-          "observedAt": "2027-01-02T04:15:00+05:30",
-          "temp": 20.1,
+          "sourceCheckedAt": "2027-01-02T03:23:00.222Z",
+          "observedAt": "2027-01-02T08:45:00+05:30",
+          "temp": 21.8,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 6.1,
-          "gust": 6.1,
-          "humidity": 73,
-          "visibility": 11.4,
+          "wind": 15.1,
+          "gust": 15.1,
+          "humidity": 61,
+          "visibility": 12.5,
           "weatherCode": 0,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
@@ -67,17 +67,17 @@
           "longitude": 73.86876,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2027-01-01T22:56:20.031Z",
-          "observedAt": "2027-01-02T04:15:00+05:30",
-          "temp": 21.3,
+          "sourceCheckedAt": "2027-01-02T03:23:00.222Z",
+          "observedAt": "2027-01-02T08:45:00+05:30",
+          "temp": 21.9,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 9.7,
-          "gust": 9.7,
-          "humidity": 65,
-          "visibility": 11.4,
+          "wind": 13,
+          "gust": 13,
+          "humidity": 60,
+          "visibility": 12.5,
           "weatherCode": 0,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
@@ -94,17 +94,17 @@
           "longitude": 73.51617,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2027-01-01T22:56:20.031Z",
-          "observedAt": "2027-01-02T04:15:00+05:30",
-          "temp": 19,
+          "sourceCheckedAt": "2027-01-02T03:23:00.222Z",
+          "observedAt": "2027-01-02T08:45:00+05:30",
+          "temp": 21,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 9.7,
-          "gust": 9.7,
-          "humidity": 84,
-          "visibility": 8.4,
+          "wind": 15.8,
+          "gust": 15.8,
+          "humidity": 74,
+          "visibility": 12.5,
           "weatherCode": 0,
           "rainRisk": "Minimal",
           "windRisk": "Minimal",
@@ -121,20 +121,20 @@
           "longitude": 73.451324,
           "source": "Open-Meteo",
           "sourceUrl": "https://open-meteo.com/",
-          "sourceCheckedAt": "2027-01-01T22:56:20.031Z",
-          "observedAt": "2027-01-02T04:15:00+05:30",
-          "temp": 19,
+          "sourceCheckedAt": "2027-01-02T03:23:00.222Z",
+          "observedAt": "2027-01-02T08:45:00+05:30",
+          "temp": 22.4,
           "currentRain": 0,
           "rain6h": 0,
           "rain24h": 0,
           "precipitationProbability": 0,
-          "wind": 19.8,
-          "gust": 19.8,
-          "humidity": 83,
-          "visibility": 9.2,
+          "wind": 34.6,
+          "gust": 34.6,
+          "humidity": 59,
+          "visibility": 12.9,
           "weatherCode": 0,
           "rainRisk": "Minimal",
-          "windRisk": "Minimal",
+          "windRisk": "Low",
           "visibilityRisk": "Minimal",
           "heatRisk": "Normal",
           "travelImpact": "Low",
@@ -146,31 +146,37 @@
     },
     "changes": [],
     "environmentalImpact": {
-      "generatedAt": "2027-01-01T22:57:02.939Z",
+      "generatedAt": "2027-01-02T03:23:47.014Z",
       "riskLevel": "Normal",
       "impacts": [
-        "3 active transport-related event(s) may affect travel."
+        "2 active transport-related event(s) may affect travel."
       ],
-      "citizenSummary": "3 active transport-related event(s) may affect travel.",
+      "citizenSummary": "2 active transport-related event(s) may affect travel.",
       "seasonalContext": "winter"
     }
   },
   "alerts": [
     {
-      "id": "public-safety-developing-pune-pub-firing-rajasthan-couple-arrested-for-providing-weapons-f",
+      "id": "public-safety-developing-pune-pub-firing-man-wife-from-rajasthan-among-three-held-couple-p",
       "eventKind": "alert",
-      "sourceId": "india_today",
-      "title": "Developing: Pune pub firing: Rajasthan couple arrested for providing weapons, funds to accused",
+      "sourceId": "the_print",
+      "title": "Developing: Pune pub firing: Man, wife from Rajasthan among three held; couple provided logistical support",
       "summary": "A current trusted-media report relevant to Pune District. Multiple independent trusted media sources report this. Official confirmation is not yet available.",
       "category": "public_safety",
       "severity": "warning",
-      "source": "India Today",
+      "source": "ThePrint",
       "sourceTrust": "B",
       "sources": [
         {
-          "name": "India Today",
+          "name": "ThePrint",
           "trust": "B",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTWh6aXVKMkpycUtOX18wczJjTDFfVEd4M295b0tQOTllX0t2NnZBTTQ1RC1XM3JaTEwwM3EzTGY1OHFiZGRCUnh5bDZ4LWU5VEV1cUs1MkR4UjJuaGRXU3JZSkdvUlJZMU1GeHRrdW5NX21PdnV4SmFCZG5DSnJERUtycGlKLXBLeDJ6NEpYdHFNcldTZUR2YWNSUVRWYXpGRDhqVEtqREJuUmFtVWotemV0SEVKWmNQQmtfVkswT0F2cWlCQ1FUYXlKTkvSAdIBQVVfeXFMUDg5a0J4Ukw1NXQ0UnQzbDlreHV3RV9nMWhOR1Y0VzRRV3pJUU5mbUVkTnZQcVdnWHo5VDJMY1ZScl8xY0d5dFlEN2tKT1k4Mm8tUzV5eTl4MUd1enNKVGxvS0pPeURiSGx1ZWFsTlUtVW9mVDVTUnVCNGFteGdQMVdYV1NUb3ZNdTRmYmpNOVFIdmFnTmxLVXpNNlVKRzhVVjhTTlhodWZGMmhZTmVTSmtEeVU2SWNNV3hSNFhlbEJCV1JxaGtzcnRaRGtPcXpNX3ln?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdkpNQmNjcVc2dUQwNkQ1OUNHdU9zTXV5TFVpXzZzR2hheWFCdFU1YTZxdE9zODVJaU5hSDdoQ3hGaEw5NjJncDlLcjVfS2JRNHRzR2lJcGFFYzgyRm1yOVZSZ1BMX1REUnRwWWV3a2dvRjJwcFZjaW5MWGpDSkk1VWFxaG9TLTZqbUVqT0hqTzgtWjQ4d2piZ09BbUlpUloxaWZRNGVhQVV3ajFKSlgzdExzUlowbGtTcW92d002cW82QURO0gHKAUFVX3lxTE1fRFpsVGdaMGVRRUoxbFNnLXdfMlpROHp2RUxRamQ3VnJtUnBGa0FscUpxTkg5ei1CdFlmanFCYjE3Rkt3M3NGeVoyNFVrWVlQaklQRmZjSzl6VGxEZFFVcWpKTzZjamE5QUdEVWdoRU4zMFBESW9GdldkM0RKY3dIazdTUEZBT25GMFdqVXB0eUhUMTBCMnVnaWpwNm4zdTlnMTJhMDBnSkxNeE10VFdSYTNnSjBmV2xFZTdMTXRiMFcwNXRSTWJJb1E?oc=5",
+          "origin": ""
+        },
+        {
+          "name": "Hindustan Times Pune",
+          "trust": "B",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQ1p3RjFLM0tYUzN0OHA1TDNjd1ZxOG52NDllaHNCMmFkR2FhTFNxbWhoaDVIQUxJUzJ0ZFFBYzZ0bHQ5ZUZJSHNaRTU5QlVRdlRtREFDMXg3NExQYUZUMW1SQzl0OHJIT2dCY3VCeHhoZjRRcm93Q3lzSC1EOHVoYnczMVcxYWl3Q3BqclBXeFNaeGJmZTE1MWVCdGx2RzlDejNSTE5VWWs2MzV6VXphQTl0VERjd19GNno0SmVBZFZXYVVkYW9SeW5SRmxoeVgtLXZGdnRNMG1SdzZBWGZxNEcxZzBuVjAwckhZRm9VemNod9IB9wFBVV95cUxNZUxLLXNHNklnSEVIU3N5a1NWWTZEdnoxamxiUmJpRFZVTVdGb0FSdDlkOG5BSE5Sc3JDVEZCcXJPeG80MVhIeGhNR0RPRkJlN0RZeExiam9qdFRhYV9xVEt0akNfSGZocnBNalhjS056cHZ3RVVuSG0tYlM4dXhBSEVCR0R5QXZQQTJ4MlNrTmc2UzVGcWQ2UXJ4ZC1KNmpmZnFiWnJIeVhTVVIxTzZaZlBTUklhY2pvd19hcjFvOEs0VDBMSTJaN0YxLVJsNURxa2xUaGFtd3dybGFlQVR5VmNRbldzNUlQNzhtR2tkOXZKZEk2WHZj?oc=5",
           "origin": ""
         },
         {
@@ -180,28 +186,28 @@
           "origin": ""
         }
       ],
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTWh6aXVKMkpycUtOX18wczJjTDFfVEd4M295b0tQOTllX0t2NnZBTTQ1RC1XM3JaTEwwM3EzTGY1OHFiZGRCUnh5bDZ4LWU5VEV1cUs1MkR4UjJuaGRXU3JZSkdvUlJZMU1GeHRrdW5NX21PdnV4SmFCZG5DSnJERUtycGlKLXBLeDJ6NEpYdHFNcldTZUR2YWNSUVRWYXpGRDhqVEtqREJuUmFtVWotemV0SEVKWmNQQmtfVkswT0F2cWlCQ1FUYXlKTkvSAdIBQVVfeXFMUDg5a0J4Ukw1NXQ0UnQzbDlreHV3RV9nMWhOR1Y0VzRRV3pJUU5mbUVkTnZQcVdnWHo5VDJMY1ZScl8xY0d5dFlEN2tKT1k4Mm8tUzV5eTl4MUd1enNKVGxvS0pPeURiSGx1ZWFsTlUtVW9mVDVTUnVCNGFteGdQMVdYV1NUb3ZNdTRmYmpNOVFIdmFnTmxLVXpNNlVKRzhVVjhTTlhodWZGMmhZTmVTSmtEeVU2SWNNV3hSNFhlbEJCV1JxaGtzcnRaRGtPcXpNX3ln?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdkpNQmNjcVc2dUQwNkQ1OUNHdU9zTXV5TFVpXzZzR2hheWFCdFU1YTZxdE9zODVJaU5hSDdoQ3hGaEw5NjJncDlLcjVfS2JRNHRzR2lJcGFFYzgyRm1yOVZSZ1BMX1REUnRwWWV3a2dvRjJwcFZjaW5MWGpDSkk1VWFxaG9TLTZqbUVqT0hqTzgtWjQ4d2piZ09BbUlpUloxaWZRNGVhQVV3ajFKSlgzdExzUlowbGtTcW92d002cW82QURO0gHKAUFVX3lxTE1fRFpsVGdaMGVRRUoxbFNnLXdfMlpROHp2RUxRamQ3VnJtUnBGa0FscUpxTkg5ei1CdFlmanFCYjE3Rkt3M3NGeVoyNFVrWVlQaklQRmZjSzl6VGxEZFFVcWpKTzZjamE5QUdEVWdoRU4zMFBESW9GdldkM0RKY3dIazdTUEZBT25GMFdqVXB0eUhUMTBCMnVnaWpwNm4zdTlnMTJhMDBnSkxNeE10VFdSYTNnSjBmV2xFZTdMTXRiMFcwNXRSTWJJb1E?oc=5",
       "talukas": [],
       "localities": [],
       "operationalZones": [],
-      "publishedAt": "2027-01-01T05:23:48.000Z",
-      "lastUpdated": "2027-01-01T05:23:48.000Z",
-      "sourceCheckedAt": "2027-01-01T22:56:20.227Z",
-      "lastVerifiedAt": "2027-01-01T22:56:20.227Z",
-      "intelligenceGeneratedAt": "2027-01-01T22:57:02.876Z",
-      "expiresAt": "2027-01-02T17:23:48.000Z",
+      "publishedAt": "2027-01-01T02:46:04.000Z",
+      "lastUpdated": "2027-01-01T02:46:04.000Z",
+      "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
+      "lastVerifiedAt": "2027-01-02T03:23:00.413Z",
+      "intelligenceGeneratedAt": "2027-01-02T03:23:46.953Z",
+      "expiresAt": "2027-01-02T14:46:04.000Z",
       "lifecycle": "developing",
       "confidence": "Medium",
       "confidenceScore": 63,
       "impact": "The incident may create an immediate safety risk in the affected area.",
       "recommendedAction": "Avoid the area and follow police or emergency-service instructions.",
       "affectedArea": "Pune District",
-      "upstreamId": "google-news-302b9dea",
+      "upstreamId": "google-news-71d39f0d",
       "collectionProvider": "Google News RSS",
       "discoveryOnly": true,
       "reportedAuthority": "",
       "alertBasis": "media_corroborated",
-      "discoveredAt": "2027-01-01T22:56:20.227Z",
+      "discoveredAt": "2027-01-02T03:23:00.413Z",
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
@@ -210,44 +216,44 @@
       "relatedEventIds": [
         "public-safety-developing-couple-arrested-from-rajasthan-in-pune-pub-firing-case-2027-01-01"
       ],
-      "independentSourceCount": 2,
+      "independentSourceCount": 3,
       "corroboratedByIndependentSources": true
     }
   ],
   "incidents": [
     {
-      "id": "accident-developing-tribunal-awards-14-85-lakh-to-parents-of-mechanic-killed-in-2018-accid",
+      "id": "public-safety-developing-ballr-pub-firing-couple-arrested-from-rajasthan-for-allegedly-arr",
       "eventKind": "incident",
       "sourceId": "hindustan_times_pune",
-      "title": "Developing: Tribunal awards ₹14.85 lakh to parents of mechanic killed in 2018 accident",
-      "summary": "The tribunal held the pickup driver responsible for the accident and directed the vehicle owner and insurance firm to jointly and severally pay ₹14,85,320, along with interest at 7.5% per annum for the applicable period",
-      "category": "accident",
-      "severity": "watch",
+      "title": "Developing: Ballr pub firing: Couple arrested from Rajasthan for allegedly arranging weapons and shelter for shooters.",
+      "summary": "The arrested couple have been identified as Shiv Gautam, 30; and his wife Kajal, 27; both residents of Jhunjhunu district in Rajasthan",
+      "category": "public_safety",
+      "severity": "warning",
       "source": "Hindustan Times Pune",
       "sourceTrust": "B",
       "sources": [
         {
           "name": "Hindustan Times Pune",
           "trust": "B",
-          "link": "https://www.hindustantimes.com/cities/pune-news/tribunal-awards-14-85-lakh-to-parents-of-mechanic-killed-in-2018-accident-101798741939014.html",
+          "link": "https://www.hindustantimes.com/cities/pune-news/ballr-pub-firing-couple-arrested-from-rajasthan-for-allegedly-arranging-weapons-and-shelter-for-shooters-101798828834571.html",
           "origin": ""
         }
       ],
-      "link": "https://www.hindustantimes.com/cities/pune-news/tribunal-awards-14-85-lakh-to-parents-of-mechanic-killed-in-2018-accident-101798741939014.html",
+      "link": "https://www.hindustantimes.com/cities/pune-news/ballr-pub-firing-couple-arrested-from-rajasthan-for-allegedly-arranging-weapons-and-shelter-for-shooters-101798828834571.html",
       "talukas": [],
       "localities": [],
       "operationalZones": [],
-      "publishedAt": "2027-01-01T02:04:30.000Z",
-      "lastUpdated": "2027-01-01T02:04:30.000Z",
-      "sourceCheckedAt": "2027-01-01T22:56:20.227Z",
-      "lastVerifiedAt": "2027-01-01T22:56:20.227Z",
-      "intelligenceGeneratedAt": "2027-01-01T22:57:02.876Z",
-      "expiresAt": "2027-01-02T02:04:30.000Z",
+      "publishedAt": "2027-01-02T02:09:40.000Z",
+      "lastUpdated": "2027-01-02T02:09:40.000Z",
+      "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
+      "lastVerifiedAt": "2027-01-02T03:23:00.413Z",
+      "intelligenceGeneratedAt": "2027-01-02T03:23:46.953Z",
+      "expiresAt": "2027-01-02T14:09:40.000Z",
       "lifecycle": "developing",
       "confidence": "Low",
-      "confidenceScore": 43,
-      "impact": "Traffic delays are likely near the incident location.",
-      "recommendedAction": "Avoid the affected stretch if possible.",
+      "confidenceScore": 50,
+      "impact": "The incident may create an immediate safety risk in the affected area.",
+      "recommendedAction": "Avoid the area and follow police or emergency-service instructions.",
       "affectedArea": "",
       "upstreamId": "",
       "collectionProvider": "",
@@ -292,13 +298,13 @@
       "operationalZones": [],
       "publishedAt": "2027-01-01T00:16:00.000Z",
       "lastUpdated": "2027-01-01T00:16:00.000Z",
-      "sourceCheckedAt": "2027-01-01T22:56:20.227Z",
-      "lastVerifiedAt": "2027-01-01T22:56:20.227Z",
-      "intelligenceGeneratedAt": "2027-01-01T22:57:02.876Z",
+      "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
+      "lastVerifiedAt": "2027-01-02T03:23:00.413Z",
+      "intelligenceGeneratedAt": "2027-01-02T03:23:46.953Z",
       "expiresAt": "2027-01-03T00:16:00.000Z",
       "lifecycle": "developing",
       "confidence": "Medium",
-      "confidenceScore": 63,
+      "confidenceScore": 55,
       "impact": "Route may be blocked or diverted.",
       "recommendedAction": "Use an alternate route and check official updates.",
       "affectedArea": "Alandi",
@@ -307,7 +313,7 @@
       "discoveryOnly": true,
       "reportedAuthority": "",
       "alertBasis": "",
-      "discoveredAt": "2027-01-01T22:56:20.227Z",
+      "discoveredAt": "2027-01-02T03:23:00.413Z",
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
@@ -341,9 +347,9 @@
       "operationalZones": [],
       "publishedAt": "2026-12-30T12:02:00.000Z",
       "lastUpdated": "2026-12-30T12:02:00.000Z",
-      "sourceCheckedAt": "2027-01-01T22:56:20.227Z",
-      "lastVerifiedAt": "2027-01-01T22:56:20.227Z",
-      "intelligenceGeneratedAt": "2027-01-01T22:57:02.876Z",
+      "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
+      "lastVerifiedAt": "2027-01-02T03:23:00.413Z",
+      "intelligenceGeneratedAt": "2027-01-02T03:23:46.953Z",
       "expiresAt": "2027-01-02T12:02:00.000Z",
       "lifecycle": "developing",
       "confidence": "Low",
@@ -356,7 +362,58 @@
       "discoveryOnly": true,
       "reportedAuthority": "",
       "alertBasis": "",
-      "discoveredAt": "2027-01-01T22:56:20.227Z",
+      "discoveredAt": "2027-01-02T03:23:00.413Z",
+      "capMessageType": "",
+      "capReferences": "",
+      "coordinates": [],
+      "roadNumbers": [],
+      "geographicScope": "pune_district",
+      "relatedEventIds": [],
+      "independentSourceCount": 1,
+      "corroboratedByIndependentSources": false
+    },
+    {
+      "id": "flood-developing-pune-nashik-highway-वाहतूक-कोंडीच्या-बोजवाऱ्यामुळे-प्रवासी-हैराण-पुणे-नाश",
+      "eventKind": "incident",
+      "sourceId": "sakal",
+      "title": "Developing: Pune Nashik Highway: वाहतूक कोंडीच्या बोजवाऱ्यामुळे प्रवासी हैराण; पुणे-नाशिक महामार्ग, तळेगाव-चाकण-शिक्रापूर मार्गावर वाहनांच्या रांगा",
+      "summary": "A current trusted-media report relevant to Pune District.",
+      "category": "flood",
+      "severity": "warning",
+      "source": "eSakal Pune",
+      "sourceTrust": "B",
+      "sources": [
+        {
+          "name": "eSakal Pune",
+          "trust": "B",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUC14akJuRWRjd1lpeEVncmkxbmtxUkxFWUlwYWEycTRhcEdjNHpMX2h1TndGTlNYS2JZX29MQVpReTZxcDBYLTU0czBQMDZhalE3a1VrYlduYkJ2YUIta1JpS2d1OHdkaTJ3QW9rVFpsdng3NGdMOEFibU90LTBsVjd4c2xOc2RxLVdJUmh3TXlOVV9sWGpXaGFlZmRTcWFzYmR3V015R2pVYUh6Um8zblpfNEcwN3VrVE9rRk5NUUlMZUluNGpMY2JiSldMZUxTd3BrNUY1MzFJNDZlS2tWeVBHbEd3U1BxUk1WMA?oc=5",
+          "origin": ""
+        }
+      ],
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUC14akJuRWRjd1lpeEVncmkxbmtxUkxFWUlwYWEycTRhcEdjNHpMX2h1TndGTlNYS2JZX29MQVpReTZxcDBYLTU0czBQMDZhalE3a1VrYlduYkJ2YUIta1JpS2d1OHdkaTJ3QW9rVFpsdng3NGdMOEFibU90LTBsVjd4c2xOc2RxLVdJUmh3TXlOVV9sWGpXaGFlZmRTcWFzYmR3V015R2pVYUh6Um8zblpfNEcwN3VrVE9rRk5NUUlMZUluNGpMY2JiSldMZUxTd3BrNUY1MzFJNDZlS2tWeVBHbEd3U1BxUk1WMA?oc=5",
+      "talukas": [],
+      "localities": [],
+      "operationalZones": [
+        "Pune-Nashik Highway"
+      ],
+      "publishedAt": "2027-01-01T04:25:54.000Z",
+      "lastUpdated": "2027-01-01T04:25:54.000Z",
+      "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
+      "lastVerifiedAt": "2027-01-02T03:23:00.413Z",
+      "intelligenceGeneratedAt": "2027-01-02T03:23:46.953Z",
+      "expiresAt": "2027-01-03T04:25:54.000Z",
+      "lifecycle": "developing",
+      "confidence": "Low",
+      "confidenceScore": 43,
+      "impact": "This event may affect local awareness or movement.",
+      "recommendedAction": "Monitor updates and verify through official sources where needed.",
+      "affectedArea": "Pune District",
+      "upstreamId": "google-news-ff718bf0",
+      "collectionProvider": "Google News RSS",
+      "discoveryOnly": true,
+      "reportedAuthority": "",
+      "alertBasis": "",
+      "discoveredAt": "2027-01-02T03:23:00.413Z",
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
@@ -390,9 +447,9 @@
       "operationalZones": [],
       "publishedAt": "2027-01-01T14:50:00.000Z",
       "lastUpdated": "2027-01-01T14:50:00.000Z",
-      "sourceCheckedAt": "2027-01-01T22:56:20.227Z",
-      "lastVerifiedAt": "2027-01-01T22:56:20.227Z",
-      "intelligenceGeneratedAt": "2027-01-01T22:57:02.876Z",
+      "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
+      "lastVerifiedAt": "2027-01-02T03:23:00.413Z",
+      "intelligenceGeneratedAt": "2027-01-02T03:23:46.953Z",
       "expiresAt": "2027-01-03T14:50:00.000Z",
       "lifecycle": "developing",
       "confidence": "Low",
@@ -405,7 +462,7 @@
       "discoveryOnly": true,
       "reportedAuthority": "",
       "alertBasis": "",
-      "discoveredAt": "2027-01-01T22:56:20.227Z",
+      "discoveredAt": "2027-01-02T03:23:00.413Z",
       "capMessageType": "",
       "capReferences": "",
       "coordinates": [],
@@ -419,16 +476,16 @@
   "journeyContext": {
     "activeRiskEvents": [
       {
-        "id": "accident-developing-tribunal-awards-14-85-lakh-to-parents-of-mechanic-killed-in-2018-accid",
-        "category": "accident",
-        "severity": "watch",
+        "id": "public-safety-developing-ballr-pub-firing-couple-arrested-from-rajasthan-for-allegedly-arr",
+        "category": "public_safety",
+        "severity": "warning",
         "localities": [],
         "talukas": [],
         "operationalZones": [],
-        "impact": "Traffic delays are likely near the incident location."
+        "impact": "The incident may create an immediate safety risk in the affected area."
       },
       {
-        "id": "public-safety-developing-pune-pub-firing-rajasthan-couple-arrested-for-providing-weapons-f",
+        "id": "public-safety-developing-pune-pub-firing-man-wife-from-rajasthan-among-three-held-couple-p",
         "category": "public_safety",
         "severity": "warning",
         "localities": [],
@@ -459,6 +516,17 @@
         "impact": "Traffic delays are likely near the incident location."
       },
       {
+        "id": "flood-developing-pune-nashik-highway-वाहतूक-कोंडीच्या-बोजवाऱ्यामुळे-प्रवासी-हैराण-पुणे-नाश",
+        "category": "flood",
+        "severity": "warning",
+        "localities": [],
+        "talukas": [],
+        "operationalZones": [
+          "Pune-Nashik Highway"
+        ],
+        "impact": "This event may affect local awareness or movement."
+      },
+      {
         "id": "flood-developing-बीडमध्ये-कार-अन्-ट्रेलरची-भीषण-धडक-कारचा-पूर्ण-चक्काचूर-पुण्याहून-परतणारे",
         "category": "flood",
         "severity": "warning",
@@ -469,84 +537,22 @@
       }
     ]
   },
-  "expiredEvents": [
-    {
-      "id": "public-safety-developing-pune-pub-firing-man-wife-from-rajasthan-among-three-held-couple-p",
-      "eventKind": "alert",
-      "sourceId": "hindustan_times_pune",
-      "title": "Developing: Pune pub firing: Man, wife from Rajasthan among three held; couple provided logistical support",
-      "summary": "Pune pub firing: Man, wife from Rajasthan among three held; couple provided logistical support Multiple independent trusted media sources report this. Official confirmation is not yet available.",
-      "category": "public_safety",
-      "severity": "warning",
-      "source": "Hindustan Times Pune",
-      "sourceTrust": "B",
-      "sources": [
-        {
-          "name": "Hindustan Times Pune",
-          "trust": "B",
-          "link": "https://www.hindustantimes.com/cities/pune-news/pune-pub-firing-man-wife-from-rajasthan-among-three-held-couple-provided-logistical-support-101798773187847.html",
-          "origin": ""
-        },
-        {
-          "name": "ThePrint",
-          "trust": "B",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdkpNQmNjcVc2dUQwNkQ1OUNHdU9zTXV5TFVpXzZzR2hheWFCdFU1YTZxdE9zODVJaU5hSDdoQ3hGaEw5NjJncDlLcjVfS2JRNHRzR2lJcGFFYzgyRm1yOVZSZ1BMX1REUnRwWWV3a2dvRjJwcFZjaW5MWGpDSkk1VWFxaG9TLTZqbUVqT0hqTzgtWjQ4d2piZ09BbUlpUloxaWZRNGVhQVV3ajFKSlgzdExzUlowbGtTcW92d002cW82QURO0gHKAUFVX3lxTE1fRFpsVGdaMGVRRUoxbFNnLXdfMlpROHp2RUxRamQ3VnJtUnBGa0FscUpxTkg5ei1CdFlmanFCYjE3Rkt3M3NGeVoyNFVrWVlQaklQRmZjSzl6VGxEZFFVcWpKTzZjamE5QUdEVWdoRU4zMFBESW9GdldkM0RKY3dIazdTUEZBT25GMFdqVXB0eUhUMTBCMnVnaWpwNm4zdTlnMTJhMDBnSkxNeE10VFdSYTNnSjBmV2xFZTdMTXRiMFcwNXRSTWJJb1E?oc=5",
-          "origin": ""
-        },
-        {
-          "name": "Hindustan Times Pune",
-          "trust": "B",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQ1p3RjFLM0tYUzN0OHA1TDNjd1ZxOG52NDllaHNCMmFkR2FhTFNxbWhoaDVIQUxJUzJ0ZFFBYzZ0bHQ5ZUZJSHNaRTU5QlVRdlRtREFDMXg3NExQYUZUMW1SQzl0OHJIT2dCY3VCeHhoZjRRcm93Q3lzSC1EOHVoYnczMVcxYWl3Q3BqclBXeFNaeGJmZTE1MWVCdGx2RzlDejNSTE5VWWs2MzV6VXphQTl0VERjd19GNno0SmVBZFZXYVVkYW9SeW5SRmxoeVgtLXZGdnRNMG1SdzZBWGZxNEcxZzBuVjAwckhZRm9VemNod9IB9wFBVV95cUxNZUxLLXNHNklnSEVIU3N5a1NWWTZEdnoxamxiUmJpRFZVTVdGb0FSdDlkOG5BSE5Sc3JDVEZCcXJPeG80MVhIeGhNR0RPRkJlN0RZeExiam9qdFRhYV9xVEt0akNfSGZocnBNalhjS056cHZ3RVVuSG0tYlM4dXhBSEVCR0R5QXZQQTJ4MlNrTmc2UzVGcWQ2UXJ4ZC1KNmpmZnFiWnJIeVhTVVIxTzZaZlBTUklhY2pvd19hcjFvOEs0VDBMSTJaN0YxLVJsNURxa2xUaGFtd3dybGFlQVR5VmNRbldzNUlQNzhtR2tkOXZKZEk2WHZj?oc=5",
-          "origin": ""
-        }
-      ],
-      "link": "https://www.hindustantimes.com/cities/pune-news/pune-pub-firing-man-wife-from-rajasthan-among-three-held-couple-provided-logistical-support-101798773187847.html",
-      "talukas": [],
-      "localities": [],
-      "operationalZones": [],
-      "publishedAt": "2027-01-01T03:13:07.000Z",
-      "lastUpdated": "2027-01-01T03:13:07.000Z",
-      "sourceCheckedAt": "2027-01-01T22:56:20.227Z",
-      "lastVerifiedAt": "2027-01-01T22:56:20.227Z",
-      "intelligenceGeneratedAt": "2027-01-01T22:57:02.876Z",
-      "expiresAt": "2027-01-01T15:13:07.000Z",
-      "lifecycle": "expired",
-      "confidence": "Medium",
-      "confidenceScore": 63,
-      "impact": "The incident may create an immediate safety risk in the affected area.",
-      "recommendedAction": "Avoid the area and follow police or emergency-service instructions.",
-      "affectedArea": "",
-      "upstreamId": "",
-      "collectionProvider": "",
-      "discoveryOnly": false,
-      "reportedAuthority": "",
-      "alertBasis": "media_corroborated",
-      "discoveredAt": null,
-      "capMessageType": "",
-      "capReferences": "",
-      "coordinates": [],
-      "roadNumbers": [],
-      "geographicScope": "broader_area",
-      "relatedEventIds": [],
-      "independentSourceCount": 2,
-      "corroboratedByIndependentSources": true
-    }
-  ],
+  "expiredEvents": [],
   "sourceHealth": {
     "events": {
       "id": "event_feeds",
       "name": "Alert and incident sources",
       "type": "events",
       "status": "stale",
-      "sourceCheckedAt": "2027-01-01T22:56:20.227Z",
-      "lastSuccessfulAt": "2027-01-01T22:56:20.227Z",
+      "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
+      "lastSuccessfulAt": "2027-01-02T03:23:00.413Z",
       "error": "imd_nowcast: fetch failed; ndma_sachet: NDMA SACHET returned an invalid RSS document"
     }
   },
   "environmentalContext": {
     "riverIntelligence": [],
     "seasonalIntelligence": {
-      "generatedAt": "2027-01-01T22:57:02.938Z",
+      "generatedAt": "2027-01-02T03:23:47.013Z",
       "activeSeason": "winter",
       "priorityHazards": [
         "fog",
@@ -557,7 +563,7 @@
       "advice": "Monitor fog, low visibility, cold wave and air quality."
     },
     "geographicIntelligence": {
-      "generatedAt": "2027-01-01T22:57:02.938Z",
+      "generatedAt": "2027-01-02T03:23:47.013Z",
       "model": "administrative-ui-operational-backend",
       "operationalZones": {
         "river_corridors": [
@@ -638,7 +644,7 @@
       "note": "UI remains Region → Taluka → Locality. Operational geography is used only by intelligence engines."
     },
     "criticalInfrastructure": {
-      "generatedAt": "2027-01-01T22:57:02.939Z",
+      "generatedAt": "2027-01-02T03:23:47.014Z",
       "mode": "on-demand",
       "relevantDomains": [
         "highways",
@@ -684,36 +690,33 @@
         "start": "Kharadi",
         "destination": "Hinjawadi",
         "departure": "now",
-        "generatedAt": "2027-01-01T22:57:03.000Z",
+        "generatedAt": "2027-01-02T03:23:47.072Z",
         "bestRoute": {
-          "id": "kharadi-hinjawadi-nh48",
-          "label": "Kharadi to Hinjawadi via NH48",
+          "id": "kharadi-hinjawadi-pashan",
+          "label": "Kharadi to Hinjawadi via Pashan",
           "fromAliases": [
             "Kharadi",
-            "EON",
-            "World Trade Center"
+            "EON"
           ],
           "toAliases": [
             "Hinjawadi",
-            "Hinjewadi",
-            "Rajiv Gandhi Infotech Park"
+            "Hinjewadi"
           ],
           "via": [
             "Kharadi",
-            "Viman Nagar",
-            "Shivajinagar",
-            "Baner",
-            "Wakad",
+            "Yerwada",
+            "Aundh",
+            "Pashan",
+            "Mahalunge",
             "Hinjawadi"
           ],
           "operationalZones": [
-            "Pune-Ahmednagar Highway",
-            "NH48",
+            "Pashan Road",
             "IT Corridor"
           ],
-          "distanceKm": 33,
-          "baseTimeMin": 65,
-          "mapsQuery": "Kharadi to Hinjawadi via Baner Wakad",
+          "distanceKm": 36,
+          "baseTimeMin": 72,
+          "mapsQuery": "Kharadi to Hinjawadi via Pashan Mahalunge",
           "routeType": "known-corridor",
           "journeySuitability": {
             "score": 100,
@@ -722,58 +725,14 @@
             "reasons": [],
             "penalties": []
           },
-          "estimatedTimeMin": 65,
+          "estimatedTimeMin": 72,
           "estimatedDelayMin": 0,
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Baner%20Wakad",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Pashan%20Mahalunge",
           "rank": 1,
           "recommended": true,
-          "explanation": "Best route: Kharadi to Hinjawadi via NH48. Journey suitability is Excellent (100/100). Estimated travel time is about 65 minutes. No major route-specific disruption detected."
+          "explanation": "Best route: Kharadi to Hinjawadi via Pashan. Journey suitability is Excellent (100/100). Estimated travel time is about 72 minutes. No major route-specific disruption detected."
         },
         "routes": [
-          {
-            "id": "kharadi-hinjawadi-nh48",
-            "label": "Kharadi to Hinjawadi via NH48",
-            "fromAliases": [
-              "Kharadi",
-              "EON",
-              "World Trade Center"
-            ],
-            "toAliases": [
-              "Hinjawadi",
-              "Hinjewadi",
-              "Rajiv Gandhi Infotech Park"
-            ],
-            "via": [
-              "Kharadi",
-              "Viman Nagar",
-              "Shivajinagar",
-              "Baner",
-              "Wakad",
-              "Hinjawadi"
-            ],
-            "operationalZones": [
-              "Pune-Ahmednagar Highway",
-              "NH48",
-              "IT Corridor"
-            ],
-            "distanceKm": 33,
-            "baseTimeMin": 65,
-            "mapsQuery": "Kharadi to Hinjawadi via Baner Wakad",
-            "routeType": "known-corridor",
-            "journeySuitability": {
-              "score": 100,
-              "label": "Excellent",
-              "recommendation": "Travel conditions look suitable.",
-              "reasons": [],
-              "penalties": []
-            },
-            "estimatedTimeMin": 65,
-            "estimatedDelayMin": 0,
-            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Baner%20Wakad",
-            "rank": 1,
-            "recommended": true,
-            "explanation": "Best route: Kharadi to Hinjawadi via NH48. Journey suitability is Excellent (100/100). Estimated travel time is about 65 minutes. No major route-specific disruption detected."
-          },
           {
             "id": "kharadi-hinjawadi-pashan",
             "label": "Kharadi to Hinjawadi via Pashan",
@@ -811,9 +770,62 @@
             "estimatedTimeMin": 72,
             "estimatedDelayMin": 0,
             "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Pashan%20Mahalunge",
+            "rank": 1,
+            "recommended": true,
+            "explanation": "Best route: Kharadi to Hinjawadi via Pashan. Journey suitability is Excellent (100/100). Estimated travel time is about 72 minutes. No major route-specific disruption detected."
+          },
+          {
+            "id": "kharadi-hinjawadi-nh48",
+            "label": "Kharadi to Hinjawadi via NH48",
+            "fromAliases": [
+              "Kharadi",
+              "EON",
+              "World Trade Center"
+            ],
+            "toAliases": [
+              "Hinjawadi",
+              "Hinjewadi",
+              "Rajiv Gandhi Infotech Park"
+            ],
+            "via": [
+              "Kharadi",
+              "Viman Nagar",
+              "Shivajinagar",
+              "Baner",
+              "Wakad",
+              "Hinjawadi"
+            ],
+            "operationalZones": [
+              "Pune-Ahmednagar Highway",
+              "NH48",
+              "IT Corridor"
+            ],
+            "distanceKm": 33,
+            "baseTimeMin": 65,
+            "mapsQuery": "Kharadi to Hinjawadi via Baner Wakad",
+            "routeType": "known-corridor",
+            "journeySuitability": {
+              "score": 75,
+              "label": "Good to Go",
+              "recommendation": "Travel is generally suitable. Allow minor buffer time.",
+              "reasons": [
+                "Developing: Pune Nashik Highway: वाहतूक कोंडीच्या बोजवाऱ्यामुळे प्रवासी हैराण; पुणे-नाशिक महामार्ग, तळेगाव-चाकण-शिक्रापूर मार्गावर वाहनांच्या रांगा may cause delays or safety concerns."
+              ],
+              "penalties": [
+                {
+                  "eventId": "flood-developing-pune-nashik-highway-वाहतूक-कोंडीच्या-बोजवाऱ्यामुळे-प्रवासी-हैराण-पुणे-नाश",
+                  "category": "flood",
+                  "penalty": 25,
+                  "title": "Developing: Pune Nashik Highway: वाहतूक कोंडीच्या बोजवाऱ्यामुळे प्रवासी हैराण; पुणे-नाशिक महामार्ग, तळेगाव-चाकण-शिक्रापूर मार्गावर वाहनांच्या रांगा"
+                }
+              ]
+            },
+            "estimatedTimeMin": 73,
+            "estimatedDelayMin": 8,
+            "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Baner%20Wakad",
             "rank": 2,
             "recommended": false,
-            "explanation": "Kharadi to Hinjawadi via Pashan: Journey suitability is Excellent (100/100). Estimated travel time is about 72 minutes. No major route-specific disruption detected."
+            "explanation": "Kharadi to Hinjawadi via NH48: Journey suitability is Good to Go (75/100). Estimated travel time is about 73 minutes including around 8 minutes delay. Main reason: Developing: Pune Nashik Highway: वाहतूक कोंडीच्या बोजवाऱ्यामुळे प्रवासी हैराण; पुणे-नाशिक महामार्ग, तळेगाव-चाकण-शिक्रापूर मार्गावर वाहनांच्या रांगा may cause delays or safety concerns."
           }
         ]
       },
@@ -822,7 +834,7 @@
         "start": "Pune",
         "destination": "Lonavala",
         "departure": "now",
-        "generatedAt": "2027-01-01T22:57:03.000Z",
+        "generatedAt": "2027-01-02T03:23:47.073Z",
         "bestRoute": {
           "id": "pune-lonavala-expressway",
           "label": "Pune to Lonavala via Mumbai-Pune Expressway",
@@ -915,7 +927,7 @@
         "start": "Swargate",
         "destination": "Sinhagad Road",
         "departure": "now",
-        "generatedAt": "2027-01-01T22:57:03.000Z",
+        "generatedAt": "2027-01-02T03:23:47.073Z",
         "bestRoute": {
           "id": "swargate-sinhagad-road",
           "label": "Swargate to Sinhagad Road",
