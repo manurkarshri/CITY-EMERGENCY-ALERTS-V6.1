@@ -1,10 +1,19 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2027-01-02T10:48:02.659Z",
+  "generatedAt": "2027-01-02T17:11:20.373Z",
   "routes": [],
   "risks": [
     {
       "id": "accident-developing-9-year-old-among-4-dead-as-overturned-diesel-tanker-sparks-fire-in-mah",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "Traffic delays are likely near the incident location."
+    },
+    {
+      "id": "accident-developing-3-killed-as-overturned-ethanol-tanker-triggers-fire-guts-roadside-hote",
       "category": "accident",
       "severity": "watch",
       "localities": [],
@@ -22,22 +31,17 @@
       "impact": "Traffic delays are likely near the incident location."
     },
     {
-      "id": "public-safety-developing-ballr-pub-firing-couple-arrested-from-rajasthan-for-allegedly-arr",
-      "category": "public_safety",
-      "severity": "warning",
-      "localities": [],
-      "talukas": [],
+      "id": "accident-developing-maharashtra-two-die-after-car-plunges-into-water-at-keshavnagar-mundhw",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [
+        "Mundhwa"
+      ],
+      "talukas": [
+        "pune_city"
+      ],
       "operationalZones": [],
-      "impact": "The incident may create an immediate safety risk in the affected area."
-    },
-    {
-      "id": "public-safety-developing-pune-pub-firing-man-wife-from-rajasthan-among-three-held-couple-p",
-      "category": "public_safety",
-      "severity": "warning",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "The incident may create an immediate safety risk in the affected area."
+      "impact": "Traffic delays are likely near the incident location."
     },
     {
       "id": "road-closure-developing-flyover-work-prompts-traffic-diversion-on-pune-alandi-road-from-to",
@@ -53,15 +57,6 @@
       "impact": "Route may be blocked or diverted."
     },
     {
-      "id": "accident-developing-mumbai-pune-mumbai-director-satish-rajwade-and-wife-pallavi-rajwade-in",
-      "category": "accident",
-      "severity": "watch",
-      "localities": [],
-      "talukas": [],
-      "operationalZones": [],
-      "impact": "Traffic delays are likely near the incident location."
-    },
-    {
       "id": "flood-developing-pune-nashik-highway-वाहतूक-कोंडीच्या-बोजवाऱ्यामुळे-प्रवासी-हैराण-पुणे-नाश",
       "category": "flood",
       "severity": "warning",
@@ -73,6 +68,15 @@
       "impact": "This event may affect local awareness or movement."
     },
     {
+      "id": "accident-developing-कार-बंधाऱ्यात-कोसळून-भीषण-दुर्घटना-पुण्यात-दोघांचा-बुडून-मृत्यू-अपघाता",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [],
+      "talukas": [],
+      "operationalZones": [],
+      "impact": "Traffic delays are likely near the incident location."
+    },
+    {
       "id": "flood-developing-बीडमध्ये-कार-अन्-ट्रेलरची-भीषण-धडक-कारचा-पूर्ण-चक्काचूर-पुण्याहून-परतणारे",
       "category": "flood",
       "severity": "warning",
@@ -80,6 +84,19 @@
       "talukas": [],
       "operationalZones": [],
       "impact": "This event may affect local awareness or movement."
+    },
+    {
+      "id": "accident-developing-narayangaon-accident-ॲड-शमीम-शेख-इनामदार-यांचे-अपघाती-निधन-संघर्षमय-जी",
+      "category": "accident",
+      "severity": "watch",
+      "localities": [
+        "Narayangaon"
+      ],
+      "talukas": [
+        "junnar"
+      ],
+      "operationalZones": [],
+      "impact": "Traffic delays are likely near the incident location."
     }
   ]
 }

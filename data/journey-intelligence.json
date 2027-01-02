@@ -1,6 +1,6 @@
 {
   "schemaVersion": "6.0.0",
-  "generatedAt": "2027-01-02T10:48:02.739Z",
+  "generatedAt": "2027-01-02T17:11:20.479Z",
   "status": "healthy",
   "journeys": [
     {
@@ -8,7 +8,7 @@
       "start": "Kharadi",
       "destination": "Hinjawadi",
       "departure": "now",
-      "generatedAt": "2027-01-02T10:48:02.738Z",
+      "generatedAt": "2027-01-02T17:11:20.479Z",
       "bestRoute": {
         "id": "kharadi-hinjawadi-pashan",
         "label": "Kharadi to Hinjawadi via Pashan",
@@ -123,13 +123,20 @@
           "mapsQuery": "Kharadi to Hinjawadi via Baner Wakad",
           "routeType": "known-corridor",
           "journeySuitability": {
-            "score": 75,
-            "label": "Good to Go",
-            "recommendation": "Travel is generally suitable. Allow minor buffer time.",
+            "score": 55,
+            "label": "Consider Delaying",
+            "recommendation": "Consider delaying or checking alternate routes.",
             "reasons": [
+              "Developing: Maharashtra: Two die after car plunges into water at Keshavnagar-Mundhwa bund in Pune may cause delays or safety concerns.",
               "Developing: Pune Nashik Highway: वाहतूक कोंडीच्या बोजवाऱ्यामुळे प्रवासी हैराण; पुणे-नाशिक महामार्ग, तळेगाव-चाकण-शिक्रापूर मार्गावर वाहनांच्या रांगा may cause delays or safety concerns."
             ],
             "penalties": [
+              {
+                "eventId": "accident-developing-maharashtra-two-die-after-car-plunges-into-water-at-keshavnagar-mundhw",
+                "category": "accident",
+                "penalty": 20,
+                "title": "Developing: Maharashtra: Two die after car plunges into water at Keshavnagar-Mundhwa bund in Pune"
+              },
               {
                 "eventId": "flood-developing-pune-nashik-highway-वाहतूक-कोंडीच्या-बोजवाऱ्यामुळे-प्रवासी-हैराण-पुणे-नाश",
                 "category": "flood",
@@ -138,12 +145,12 @@
               }
             ]
           },
-          "estimatedTimeMin": 73,
-          "estimatedDelayMin": 8,
+          "estimatedTimeMin": 90,
+          "estimatedDelayMin": 25,
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kharadi%20to%20Hinjawadi%20via%20Baner%20Wakad",
           "rank": 2,
           "recommended": false,
-          "explanation": "Kharadi to Hinjawadi via NH48: Journey suitability is Good to Go (75/100). Estimated travel time is about 73 minutes including around 8 minutes delay. Main reason: Developing: Pune Nashik Highway: वाहतूक कोंडीच्या बोजवाऱ्यामुळे प्रवासी हैराण; पुणे-नाशिक महामार्ग, तळेगाव-चाकण-शिक्रापूर मार्गावर वाहनांच्या रांगा may cause delays or safety concerns."
+          "explanation": "Kharadi to Hinjawadi via NH48: Journey suitability is Consider Delaying (55/100). Estimated travel time is about 90 minutes including around 25 minutes delay. Main reason: Developing: Maharashtra: Two die after car plunges into water at Keshavnagar-Mundhwa bund in Pune may cause delays or safety concerns."
         }
       ]
     },
@@ -152,7 +159,7 @@
       "start": "Pune",
       "destination": "Lonavala",
       "departure": "now",
-      "generatedAt": "2027-01-02T10:48:02.738Z",
+      "generatedAt": "2027-01-02T17:11:20.479Z",
       "bestRoute": {
         "id": "pune-lonavala-expressway",
         "label": "Pune to Lonavala via Mumbai-Pune Expressway",
@@ -182,11 +189,12 @@
         "mapsQuery": "Pune to Lonavala via Mumbai Pune Expressway",
         "routeType": "known-corridor",
         "journeySuitability": {
-          "score": 80,
-          "label": "Good to Go",
-          "recommendation": "Travel is generally suitable. Allow minor buffer time.",
+          "score": 60,
+          "label": "Proceed with Caution",
+          "recommendation": "Proceed with caution and allow extra travel time.",
           "reasons": [
-            "Developing: 9-year-old among 4 dead as overturned diesel tanker sparks fire in Maharashtra - The Indian Express may cause delays or safety concerns."
+            "Developing: 9-year-old among 4 dead as overturned diesel tanker sparks fire in Maharashtra - The Indian Express may cause delays or safety concerns.",
+            "Developing: 3 killed as overturned ethanol tanker triggers fire, guts roadside hotel in Kolhapur - The Indian Express may cause delays or safety concerns."
           ],
           "penalties": [
             {
@@ -194,15 +202,21 @@
               "category": "accident",
               "penalty": 20,
               "title": "Developing: 9-year-old among 4 dead as overturned diesel tanker sparks fire in Maharashtra - The Indian Express"
+            },
+            {
+              "eventId": "accident-developing-3-killed-as-overturned-ethanol-tanker-triggers-fire-guts-roadside-hote",
+              "category": "accident",
+              "penalty": 20,
+              "title": "Developing: 3 killed as overturned ethanol tanker triggers fire, guts roadside hotel in Kolhapur - The Indian Express"
             }
           ]
         },
-        "estimatedTimeMin": 103,
-        "estimatedDelayMin": 8,
+        "estimatedTimeMin": 110,
+        "estimatedDelayMin": 15,
         "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pune%20to%20Lonavala%20via%20Mumbai%20Pune%20Expressway",
         "rank": 1,
         "recommended": true,
-        "explanation": "Best route: Pune to Lonavala via Mumbai-Pune Expressway. Journey suitability is Good to Go (80/100). Estimated travel time is about 103 minutes including around 8 minutes delay. Main reason: Developing: 9-year-old among 4 dead as overturned diesel tanker sparks fire in Maharashtra - The Indian Express may cause delays or safety concerns."
+        "explanation": "Best route: Pune to Lonavala via Mumbai-Pune Expressway. Journey suitability is Proceed with Caution (60/100). Estimated travel time is about 110 minutes including around 15 minutes delay. Main reason: Developing: 9-year-old among 4 dead as overturned diesel tanker sparks fire in Maharashtra - The Indian Express may cause delays or safety concerns."
       },
       "routes": [
         {
@@ -234,11 +248,12 @@
           "mapsQuery": "Pune to Lonavala via Mumbai Pune Expressway",
           "routeType": "known-corridor",
           "journeySuitability": {
-            "score": 80,
-            "label": "Good to Go",
-            "recommendation": "Travel is generally suitable. Allow minor buffer time.",
+            "score": 60,
+            "label": "Proceed with Caution",
+            "recommendation": "Proceed with caution and allow extra travel time.",
             "reasons": [
-              "Developing: 9-year-old among 4 dead as overturned diesel tanker sparks fire in Maharashtra - The Indian Express may cause delays or safety concerns."
+              "Developing: 9-year-old among 4 dead as overturned diesel tanker sparks fire in Maharashtra - The Indian Express may cause delays or safety concerns.",
+              "Developing: 3 killed as overturned ethanol tanker triggers fire, guts roadside hotel in Kolhapur - The Indian Express may cause delays or safety concerns."
             ],
             "penalties": [
               {
@@ -246,15 +261,21 @@
                 "category": "accident",
                 "penalty": 20,
                 "title": "Developing: 9-year-old among 4 dead as overturned diesel tanker sparks fire in Maharashtra - The Indian Express"
+              },
+              {
+                "eventId": "accident-developing-3-killed-as-overturned-ethanol-tanker-triggers-fire-guts-roadside-hote",
+                "category": "accident",
+                "penalty": 20,
+                "title": "Developing: 3 killed as overturned ethanol tanker triggers fire, guts roadside hotel in Kolhapur - The Indian Express"
               }
             ]
           },
-          "estimatedTimeMin": 103,
-          "estimatedDelayMin": 8,
+          "estimatedTimeMin": 110,
+          "estimatedDelayMin": 15,
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Pune%20to%20Lonavala%20via%20Mumbai%20Pune%20Expressway",
           "rank": 1,
           "recommended": true,
-          "explanation": "Best route: Pune to Lonavala via Mumbai-Pune Expressway. Journey suitability is Good to Go (80/100). Estimated travel time is about 103 minutes including around 8 minutes delay. Main reason: Developing: 9-year-old among 4 dead as overturned diesel tanker sparks fire in Maharashtra - The Indian Express may cause delays or safety concerns."
+          "explanation": "Best route: Pune to Lonavala via Mumbai-Pune Expressway. Journey suitability is Proceed with Caution (60/100). Estimated travel time is about 110 minutes including around 15 minutes delay. Main reason: Developing: 9-year-old among 4 dead as overturned diesel tanker sparks fire in Maharashtra - The Indian Express may cause delays or safety concerns."
         }
       ]
     },
@@ -263,7 +284,7 @@
       "start": "Swargate",
       "destination": "Sinhagad Road",
       "departure": "now",
-      "generatedAt": "2027-01-02T10:48:02.739Z",
+      "generatedAt": "2027-01-02T17:11:20.479Z",
       "bestRoute": {
         "id": "swargate-sinhagad-road",
         "label": "Swargate to Sinhagad Road",
