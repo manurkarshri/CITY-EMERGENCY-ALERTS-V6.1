@@ -6,8 +6,8 @@
       "name": "Open-Meteo",
       "type": "weather",
       "status": "healthy",
-      "sourceCheckedAt": "2027-01-02T03:23:00.222Z",
-      "lastSuccessfulAt": "2027-01-02T03:23:00.222Z",
+      "sourceCheckedAt": "2027-01-02T10:47:24.103Z",
+      "lastSuccessfulAt": "2027-01-02T10:47:24.103Z",
       "error": null
     },
     {
@@ -15,8 +15,8 @@
       "name": "Maharashtra WRD River & Dam RTDAS",
       "type": "river",
       "status": "stale",
-      "sourceCheckedAt": "2027-01-02T03:23:11.848Z",
-      "lastSuccessfulAt": "2027-01-02T03:23:11.848Z",
+      "sourceCheckedAt": "2027-01-02T10:47:35.992Z",
+      "lastSuccessfulAt": "2027-01-02T10:47:35.992Z",
       "error": "RTDAS responded, but all configured readings are older than the freshness limit."
     },
     {
@@ -24,8 +24,8 @@
       "name": "Maharashtra WRD Pravah Daily Storage",
       "type": "river",
       "status": "stale",
-      "sourceCheckedAt": "2027-01-02T03:23:11.848Z",
-      "lastSuccessfulAt": "2027-01-01T22:56:31.628Z",
+      "sourceCheckedAt": "2027-01-02T10:47:35.992Z",
+      "lastSuccessfulAt": "2027-01-02T03:23:11.848Z",
       "error": "Pravah daily report request timed out."
     },
     {
@@ -33,15 +33,15 @@
       "name": "Alert and incident sources",
       "type": "events",
       "status": "stale",
-      "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
-      "lastSuccessfulAt": "2027-01-02T03:23:00.413Z",
+      "sourceCheckedAt": "2027-01-02T10:47:24.301Z",
+      "lastSuccessfulAt": "2027-01-02T10:47:24.301Z",
       "error": "imd_nowcast: fetch failed; ndma_sachet: NDMA SACHET returned an invalid RSS document"
     },
     {
       "id": "imd_nowcast",
       "name": "IMD Pune Nowcast",
       "status": "unavailable",
-      "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
+      "sourceCheckedAt": "2027-01-02T10:47:24.301Z",
       "lastSuccessfulAt": "2026-12-20T20:43:15.024Z",
       "error": "fetch failed",
       "type": "alerts"
@@ -50,7 +50,7 @@
       "id": "ndma_sachet",
       "name": "NDMA SACHET Maharashtra CAP",
       "status": "unavailable",
-      "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
+      "sourceCheckedAt": "2027-01-02T10:47:24.301Z",
       "lastSuccessfulAt": "2026-12-02T09:32:23.294Z",
       "error": "NDMA SACHET returned an invalid RSS document",
       "type": "alerts"
@@ -59,30 +59,30 @@
       "id": "indian_express_pune",
       "name": "Indian Express Pune",
       "status": "healthy",
-      "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
-      "lastSuccessfulAt": "2027-01-02T03:23:00.413Z",
-      "error": null,
-      "etag": null,
-      "itemsCollected": 0,
-      "type": "incidents"
-    },
-    {
-      "id": "hindustan_times_pune",
-      "name": "Hindustan Times Pune",
-      "status": "healthy",
-      "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
-      "lastSuccessfulAt": "2027-01-02T03:23:00.413Z",
+      "sourceCheckedAt": "2027-01-02T10:47:24.301Z",
+      "lastSuccessfulAt": "2027-01-02T10:47:24.301Z",
       "error": null,
       "etag": null,
       "itemsCollected": 1,
       "type": "incidents"
     },
     {
+      "id": "hindustan_times_pune",
+      "name": "Hindustan Times Pune",
+      "status": "healthy",
+      "sourceCheckedAt": "2027-01-02T10:47:24.301Z",
+      "lastSuccessfulAt": "2027-01-02T10:47:24.301Z",
+      "error": null,
+      "etag": null,
+      "itemsCollected": 2,
+      "type": "incidents"
+    },
+    {
       "id": "pune_metro",
       "name": "Pune Metro Official Updates",
       "status": "healthy",
-      "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
-      "lastSuccessfulAt": "2027-01-02T03:23:00.413Z",
+      "sourceCheckedAt": "2027-01-02T10:47:24.301Z",
+      "lastSuccessfulAt": "2027-01-02T10:47:24.301Z",
       "error": null,
       "etag": null,
       "itemsCollected": 0,
@@ -92,8 +92,8 @@
       "id": "free_news_api",
       "name": "FreeNewsAPI trusted-media discovery",
       "status": "healthy",
-      "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
-      "lastSuccessfulAt": "2027-01-02T03:23:00.413Z",
+      "sourceCheckedAt": "2027-01-02T10:47:24.301Z",
+      "lastSuccessfulAt": "2027-01-02T10:47:24.301Z",
       "error": null,
       "etag": null,
       "itemsCollected": 0,
@@ -103,8 +103,8 @@
       "id": "newsdata_io",
       "name": "NewsData.io trusted-media backup",
       "status": "healthy",
-      "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
-      "lastSuccessfulAt": "2027-01-02T03:23:00.413Z",
+      "sourceCheckedAt": "2027-01-02T10:47:24.301Z",
+      "lastSuccessfulAt": "2027-01-02T10:47:24.301Z",
       "error": null,
       "etag": null,
       "itemsCollected": 0,
@@ -114,8 +114,8 @@
       "id": "google_news_discovery",
       "name": "Google News trusted-media discovery",
       "status": "healthy",
-      "sourceCheckedAt": "2027-01-02T03:23:00.413Z",
-      "lastSuccessfulAt": "2027-01-02T03:23:00.413Z",
+      "sourceCheckedAt": "2027-01-02T10:47:24.301Z",
+      "lastSuccessfulAt": "2027-01-02T10:47:24.301Z",
       "error": null,
       "itemsCollected": 10,
       "itemsQualified": 10,
@@ -127,10 +127,10 @@
       "name": "Official River & Dam Intelligence",
       "type": "river",
       "status": "stale",
-      "sourceCheckedAt": "2027-01-02T03:23:11.848Z",
-      "lastSuccessfulAt": "2027-01-02T03:23:11.848Z",
+      "sourceCheckedAt": "2027-01-02T10:47:35.992Z",
+      "lastSuccessfulAt": "2027-01-02T10:47:35.992Z",
       "error": "Pravah: Pravah daily report request timed out."
     }
   ],
-  "generatedAt": "2027-01-02T03:23:47.014Z"
+  "generatedAt": "2027-01-02T10:48:02.699Z"
 }
